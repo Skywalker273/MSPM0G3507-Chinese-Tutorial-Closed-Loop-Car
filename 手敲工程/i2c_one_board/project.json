@@ -1,0 +1,9 @@
+{
+  "title": "软件I2C②：读取GY-521身份与六轴原始数据",
+  "sources": [
+    "empty.c",
+    "soft_i2c.c",
+    "mpu6050.c"
+  ],
+  "defines": []
+}

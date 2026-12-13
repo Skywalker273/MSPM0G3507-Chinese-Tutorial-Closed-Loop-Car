@@ -1,0 +1,13 @@
+{
+  "title": "硬件SPI：W25Q64测试扇区读写",
+  "sources": [
+    "empty.c",
+    "ti_msp_dl_config.c",
+    "hard_spi.c",
+    "w25q64.c"
+  ],
+  "defines": [],
+  "modifications": [
+    "本课教学工程，GPIO PB6 保持片选跨整笔事务；写入需显式启用。源自 TI SPI 示例并保留许可证。"
+  ]
+}

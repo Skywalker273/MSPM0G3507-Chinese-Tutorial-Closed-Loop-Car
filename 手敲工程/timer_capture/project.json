@@ -1,0 +1,12 @@
+{
+  "title": "timer_capture",
+  "sources": [
+    "empty.c",
+    "ti_msp_dl_config.c"
+  ],
+  "defines": [],
+  "officialExample": "timx_timer_mode_capture_duty_and_period",
+  "modifications": [
+    "增加中文逐句注释与本地GNU构建；保留TI原始许可证"
+  ]
+}

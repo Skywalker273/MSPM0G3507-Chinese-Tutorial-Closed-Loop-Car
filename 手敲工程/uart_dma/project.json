@@ -1,0 +1,12 @@
+{
+  "title": "uart_dma",
+  "sources": [
+    "empty.c",
+    "ti_msp_dl_config.c"
+  ],
+  "defines": [],
+  "officialExample": "uart_rx_multibyte_fifo_dma_interrupts",
+  "modifications": [
+    "增加中文逐句注释与本地GNU构建；保留TI原始许可证"
+  ]
+}

@@ -1,0 +1,524 @@
+[
+  {
+    "id": "ADC_ERR_01",
+    "page": 6,
+    "title": "ADC is unable to trigger fast clock in STANDBY1 mode",
+    "zh": "STANDBY1下，ADC可能无法通过事件触发请求快速时钟。"
+  },
+  {
+    "id": "ADC_ERR_02",
+    "page": 6,
+    "title": "ADC does not release the fast clock request in between periodical triggers",
+    "zh": "周期触发的间隔中，ADC可能持续保持快速时钟请求，增加耗电。"
+  },
+  {
+    "id": "ADC_ERR_05",
+    "page": 6,
+    "title": "HW Event generated before enabling IP will stay in queue",
+    "zh": "外设启用之前到达的硬件事件可能保留，启用后才触发转换。"
+  },
+  {
+    "id": "ADC_ERR_06",
+    "page": 7,
+    "title": "ADC Output code jumps degrading DNL/INL specification",
+    "zh": "ADC码值可能出现固定幅度跳变，影响线性度。"
+  },
+  {
+    "id": "BSL_ERR_01",
+    "page": 7,
+    "title": "Invoking the BSL through application software will fail under certain conditions",
+    "zh": "特定条件下，应用软件请求进入BSL可能失败。"
+  },
+  {
+    "id": "CLK_ERR_01",
+    "page": 8,
+    "title": "Hardfault observed when HFXT 4MHz used as MCLK with debugger connected",
+    "zh": "连接调试器时，将4MHz HFXT作为MCLK可能出现HardFault。"
+  },
+  {
+    "id": "COMP_ERR_02",
+    "page": 8,
+    "title": "COMP output toggles when DACCODEx is used for hysteresis",
+    "zh": "使用DACCODEx形成迟滞时，比较器输出可能翻转。"
+  },
+  {
+    "id": "COMP_ERR_03",
+    "page": 8,
+    "title": "COMP hysteresis features are non-functional when using input exchange feature",
+    "zh": "使用输入交换功能时，比较器迟滞功能可能不生效。"
+  },
+  {
+    "id": "COMP_ERR_06",
+    "page": 9,
+    "title": "COMP output will not become ready or generate interrupts if SYSOSC is disabled before output is ready",
+    "zh": "比较器输出就绪前关闭SYSOSC，可能使输出不就绪或无法产生中断。"
+  },
+  {
+    "id": "CPU_ERR_01",
+    "page": 9,
+    "title": "CPU cache content can get corrupted when switching between Main flash and other flash regions.",
+    "zh": "在主Flash与其他Flash区域之间切换访问时，缓存可能受影响。"
+  },
+  {
+    "id": "CPU_ERR_02",
+    "page": 9,
+    "title": "Limitation of disabling prefetch/cache for CPUSS",
+    "zh": "CPUSS预取/缓存关闭存在限制，需按官方顺序处理。"
+  },
+  {
+    "id": "CPU_ERR_03",
+    "page": 10,
+    "title": "Prefetcher can fetch wrong instructions when transitioning into Low power modes",
+    "zh": "进入低功耗模式时，预取器可能取得错误指令。"
+  },
+  {
+    "id": "CPU_ERR_04",
+    "page": 10,
+    "title": "Cache doesn't return correct data from an address in FLASH that caused a hard fault",
+    "zh": "引发HardFault的Flash地址，后续缓存返回值可能不正确。"
+  },
+  {
+    "id": "CRCP_ERR_01",
+    "page": 11,
+    "title": "DMA cannot be triggered to access the CRC/CRCP module in suspended LPM",
+    "zh": "特定挂起的低功耗状态下，DMA无法触发CRC/CRCP访问。"
+  },
+  {
+    "id": "DAC_ERR_01",
+    "page": 11,
+    "title": "DMADONE interrupt not generated when DMA and DAC operate at different frequencies",
+    "zh": "DMA与DAC运行频率不同时，可能不产生DMADONE中断。"
+  },
+  {
+    "id": "DMA_ERR_01",
+    "page": 12,
+    "title": "DMA or CPU may lose operation when simultaneously accessing peripheral register across clock resource",
+    "zh": "CPU与DMA跨时钟资源同时访问外设寄存器时，操作可能丢失。"
+  },
+  {
+    "id": "FCC_ERR_01",
+    "page": 12,
+    "title": "FCC behaves incorrectly when BUSCLK is sourced from LFCLK",
+    "zh": "BUSCLK来自LFCLK时，频率计数器FCC可能异常。"
+  },
+  {
+    "id": "FLASH_ERR_02",
+    "page": 12,
+    "title": "Debug disable in NONMAIN can be re-enabled using the password",
+    "zh": "通过NONMAIN关闭调试后，仍可能使用口令重新启用。"
+  },
+  {
+    "id": "FLASH_ERR_04",
+    "page": 13,
+    "title": "Wrong Address will get reported in the SYSCTL_DEDERRADDR if the error is not in the main flash region.",
+    "zh": "错误不在主Flash区时，DEDERRADDR可能报告错误地址。"
+  },
+  {
+    "id": "FLASH_ERR_05",
+    "page": 13,
+    "title": "DEDERRADDR can have incorrect reset value",
+    "zh": "DEDERRADDR可能具有不正确的复位值。"
+  },
+  {
+    "id": "FLASH_ERR_06",
+    "page": 14,
+    "title": "CPU AND DMA are not able to access the flash at the same time",
+    "zh": "CPU与DMA不能在文档所述条件下同时访问Flash。"
+  },
+  {
+    "id": "FLASH_ERR_08",
+    "page": 14,
+    "title": "Hard fault isn't generated for typical invalid memory region",
+    "zh": "访问特定无效存储区域时，可能不产生预期HardFault。"
+  },
+  {
+    "id": "GPIO_ERR_01",
+    "page": 14,
+    "title": "GPIO wakeup edges can be lost in STANDBY mode",
+    "zh": "STANDBY模式下可能丢失GPIO唤醒边沿。"
+  },
+  {
+    "id": "GPIO_ERR_03",
+    "page": 15,
+    "title": "On a debugger read to GPIO EVENT0 IIDX, interrupt is cleared.",
+    "zh": "调试器读取GPIO EVENT0 IIDX时，可能清除中断。"
+  },
+  {
+    "id": "GPIO_ERR_04",
+    "page": 15,
+    "title": "Configuring global fastwake prevents a GPIO pin from sending data to the DIN register.",
+    "zh": "配置全局FastWake后，GPIO输入可能不再更新DIN。"
+  },
+  {
+    "id": "GPIO_ERR_06",
+    "page": 15,
+    "title": "CPU write access to GPIO DOUT, DOUTSET, and DOUTCLR might get missed when a concurrent DMA access is happening in the system",
+    "zh": "系统中有并发DMA访问时，CPU对DOUT/DOUTSET/DOUTCLR的写入可能丢失。"
+  },
+  {
+    "id": "I2C_ERR_01",
+    "page": 16,
+    "title": "I2C module may hold the SDA line in SBMUS mode when a SMBUS quick command is issued",
+    "zh": "SMBus快速命令的特定条件下，I²C可能保持SDA线。"
+  },
+  {
+    "id": "I2C_ERR_02",
+    "page": 16,
+    "title": "I2C quick command read mode only works with specific conditions",
+    "zh": "I²C快速命令的读模式只能在特定条件下工作。"
+  },
+  {
+    "id": "I2C_ERR_03",
+    "page": 17,
+    "title": "I2C peripheral mode cannot wake up device when sourced from MFCLK",
+    "zh": "I²C使用MFCLK时，目标模式可能无法唤醒器件。"
+  },
+  {
+    "id": "I2C_ERR_04",
+    "page": 18,
+    "title": "When SCL low occurs and target wakeup is enabled, device may clock stretch indefinitely.",
+    "zh": "启用目标唤醒且SCL为低时，可能无限延长时钟。"
+  },
+  {
+    "id": "I2C_ERR_05",
+    "page": 18,
+    "title": "I2C SDA can get stuck to zero if we toggle ACTIVE bit during ongoing transaction",
+    "zh": "传输过程中切换ACTIVE位，可能导致SDA卡在低电平。"
+  },
+  {
+    "id": "I2C_ERR_06",
+    "page": 18,
+    "title": "SMBus High timeout feature fails at I2C clock less than 24KHz onwards",
+    "zh": "I²C时钟低于24kHz等条件下，SMBus高电平超时功能可能失效。"
+  },
+  {
+    "id": "I2C_ERR_07",
+    "page": 19,
+    "title": "Back to back controller control register writes will cause I2C to not start.",
+    "zh": "连续写控制寄存器可能使I²C无法启动。"
+  },
+  {
+    "id": "I2C_ERR_08",
+    "page": 19,
+    "title": "FIFO Read directly after RXDONE interrupt causes erroneous data to be read",
+    "zh": "RXDONE中断后立即读FIFO，可能读到错误数据。"
+  },
+  {
+    "id": "I2C_ERR_09",
+    "page": 19,
+    "title": "Start address match status might not be updated in time for a read through the ISR if running I2C at slow speeds.",
+    "zh": "低速I²C下，在中断中读取地址匹配状态可能过早。"
+  },
+  {
+    "id": "I2C_ERR_10",
+    "page": 19,
+    "title": "I2C Busy status is enabled preventing low power entry",
+    "zh": "I²C Busy状态可能保持，阻止进入低功耗模式。"
+  },
+  {
+    "id": "I2C_ERR_13",
+    "page": 20,
+    "title": "Polling the I2C BUSY bit might not guarantee that the controller transfer has completed",
+    "zh": "仅轮询BUSY位，可能无法保证控制端传输已经完成。"
+  },
+  {
+    "id": "I2C_ERR_15",
+    "page": 20,
+    "title": "Glitch on I2C SDA causes I2C peripheral active in low power mode",
+    "zh": "SDA毛刺可能使I²C在低功耗模式中保持活动。"
+  },
+  {
+    "id": "IOMUX_ERR_02",
+    "page": 21,
+    "title": "IOMUX register reads may return incorrect values when CPU clock exceeds 40MHz.",
+    "zh": "CPU超过40MHz时，IOMUX寄存器读值可能不正确。"
+  },
+  {
+    "id": "MATHACL_ERR_01",
+    "page": 21,
+    "title": "MATHACL status error bit does not get cleared",
+    "zh": "MATHACL状态错误位可能无法按预期清除。"
+  },
+  {
+    "id": "MATHACL_ERR_02",
+    "page": 22,
+    "title": "MATHACL COS(-180) gives 1 instead of -1, SIN(-90) will give 1 instead of -1",
+    "zh": "特定角度下COS(-180°)、SIN(-90°)结果可能符号错误。"
+  },
+  {
+    "id": "PMCU_ERR_06",
+    "page": 22,
+    "title": "CPU AND DMA are not able to access the flash at the same time",
+    "zh": "CPU与DMA同时访问Flash存在限制。"
+  },
+  {
+    "id": "PMCU_ERR_08",
+    "page": 22,
+    "title": "More wakeup time than expected when trigger is given to device while it is transitioning to LPM",
+    "zh": "进入低功耗的过渡期间收到触发，唤醒时间可能增加。"
+  },
+  {
+    "id": "PMCU_ERR_10",
+    "page": 22,
+    "title": "VBOOST might have larger delay under certain operating conditions",
+    "zh": "特定工作条件下VBOOST延迟可能增大。"
+  },
+  {
+    "id": "PWREN_ERR_01",
+    "page": 23,
+    "title": "Peripheral registers are still accessible after disabling PWREN register",
+    "zh": "关闭外设PWREN后，寄存器读值可能仍看似保留，不能据此判断外设有效。"
+  },
+  {
+    "id": "RST_ERR_01",
+    "page": 23,
+    "title": "Device Remains in Reset When NRST Release Edge Coincides with LFOSCGOOD Rising Edge after A Loss of LFXT or LFCLK_IN",
+    "zh": "特定时钟丢失恢复条件下，NRST释放边沿与LFOSCGOOD重合可能导致持续复位。"
+  },
+  {
+    "id": "RST_ERR_02",
+    "page": 24,
+    "title": "Device May Fail to Power Up When NRST deassertion coincides with initial LFOSCGOOD assertion",
+    "zh": "NRST释放与首次LFOSCGOOD有效重合时，器件可能无法上电启动。"
+  },
+  {
+    "id": "RTC_ERR_01",
+    "page": 24,
+    "title": "Some RTC Interrupts are not available in STANDBY1",
+    "zh": "STANDBY1下，部分RTC中断不可用。"
+  },
+  {
+    "id": "SPI_ERR_01",
+    "page": 24,
+    "title": "SPI Parity bit is not functional",
+    "zh": "SPI奇偶校验位功能存在限制。"
+  },
+  {
+    "id": "SPI_ERR_02",
+    "page": 25,
+    "title": "Missing SPI Clock and data bytes after wake-up from low power mode (LPM)",
+    "zh": "低功耗唤醒后，SPI可能缺少时钟或数据字节。"
+  },
+  {
+    "id": "SPI_ERR_03",
+    "page": 25,
+    "title": "When configured as peripheral, enable CSCLR will result in the SPI data having a right shift in SPH=0 mode",
+    "zh": "外设模式、SPH=0且启用CSCLR时，数据可能发生右移。"
+  },
+  {
+    "id": "SPI_ERR_04",
+    "page": 25,
+    "title": "IDLE/BUSY status toggle after each frame receive when SPI peripheral is in only receive mode.",
+    "zh": "SPI仅接收的外设模式中，IDLE/BUSY状态可能每帧切换。"
+  },
+  {
+    "id": "SPI_ERR_05",
+    "page": 26,
+    "title": "SPI Peripheral Receive Timeout interrupt is setting irrespective of RXFIFO data",
+    "zh": "SPI接收超时中断可能与RXFIFO实际数据状态不符。"
+  },
+  {
+    "id": "SPI_ERR_06",
+    "page": 26,
+    "title": "IDLE/BUSY status does not reflect the correct status of SPI IP when debug halt is asserted",
+    "zh": "调试暂停时，SPI IDLE/BUSY状态可能不准确。"
+  },
+  {
+    "id": "SPI_ERR_07",
+    "page": 26,
+    "title": "SPI underflow event may not generate if read/write to TXFIFO happen at the same time for SPI peripheral",
+    "zh": "SPI外设同时读写TXFIFO时，可能不产生下溢事件。"
+  },
+  {
+    "id": "SPI_ERR_10",
+    "page": 27,
+    "title": "DMA is not sampling the latest SPI trigger count",
+    "zh": "DMA可能没有采到最新SPI触发计数。"
+  },
+  {
+    "id": "SRAM_ERR_02",
+    "page": 27,
+    "title": "SRAM Error address returns value with the most significant byte missing",
+    "zh": "SRAM错误地址返回值可能缺失最高有效字节。"
+  },
+  {
+    "id": "SYSCTL_ERR_02",
+    "page": 28,
+    "title": "SYSSTATUS.FLASHSEC is non-zero after a BOOTRST",
+    "zh": "BOOTRST后，SYSSTATUS.FLASHSEC可能不为零。"
+  },
+  {
+    "id": "SYSCTL_ERR_03",
+    "page": 28,
+    "title": "DEDERRADDR persists after a SYSRESET or a write to the SYSSTATUSCLR",
+    "zh": "SYSRESET或写SYSSTATUSCLR后，DEDERRADDR可能仍保留。"
+  },
+  {
+    "id": "SYSCTL_ERR_04",
+    "page": 28,
+    "title": "SYSSTATUS.FLASHSEC is not cleared after a SYSRESET",
+    "zh": "SYSRESET后，SYSSTATUS.FLASHSEC可能不清除。"
+  },
+  {
+    "id": "SYSCTL_ERR_05",
+    "page": 28,
+    "title": "LFCLK not working on exit from shutdown",
+    "zh": "从SHUTDOWN退出后，LFCLK可能不工作。"
+  },
+  {
+    "id": "SYSCTL_ERR_06",
+    "page": 29,
+    "title": "Glitch can occur on External Clock Output (CLK_OUT) when user disables the CLK_OUT while an asynchronous clock was selected as CLK_OUT source",
+    "zh": "异步时钟源用作CLK_OUT时，关闭输出可能产生毛刺。"
+  },
+  {
+    "id": "SYSOSC_ERR_01",
+    "page": 29,
+    "title": "MFCLK drift when using SYSOSC FCL together with STOP1 mode",
+    "zh": "SYSOSC FCL配合STOP1时，MFCLK可能发生周期漂移。"
+  },
+  {
+    "id": "SYSOSC_ERR_02",
+    "page": 29,
+    "title": "MFCLK does not work when Async clock request is received in an LPM where SYSOSC was disabled in FCL mode",
+    "zh": "FCL启用并在低功耗关闭SYSOSC后，异步请求时MFCLK可能不工作。"
+  },
+  {
+    "id": "SYSOSC_ERR_04",
+    "page": 30,
+    "title": "SYSOSC accuracy degrades in FCL ON mode",
+    "zh": "FCL开启时，SYSOSC精度可能降低；与具体PLL频率等条件有关。"
+  },
+  {
+    "id": "SYSOSC_ERR_05",
+    "page": 30,
+    "title": "SYSOSC May Operate Below Base Freq During Async Fast Wakeup from LPM When FCL Is Enabled",
+    "zh": "FCL启用时，从低功耗异步快速唤醒期间SYSOSC可能低于基础频率。"
+  },
+  {
+    "id": "SYSOSC_ERR_06",
+    "page": 31,
+    "title": "MFCLK work with 32MHz instead of 4MHz when async clock request is received in an LPM where SYSOSC was disabled in FCL mode",
+    "zh": "特定FCL和低功耗唤醒条件下，MFCLK可能以32MHz而非4MHz运行。"
+  },
+  {
+    "id": "SYSPLL_ERR_01",
+    "page": 31,
+    "title": "SYSPLL Frequency may not lock to correct frequency when enabled.",
+    "zh": "SYSPLL启用后可能未锁定到正确频率，需要按官方方法核验。"
+  },
+  {
+    "id": "TIMER_ERR_01",
+    "page": 33,
+    "title": "Capture mode captures incorrect value when using hardware event to start timer",
+    "zh": "使用硬件事件启动捕获计时器时，可能捕获到错误值。"
+  },
+  {
+    "id": "TIMER_ERR_04",
+    "page": 33,
+    "title": "TIMER re-enable may be missed if done close to zero event",
+    "zh": "接近零事件时重新启用计时器，动作可能丢失。"
+  },
+  {
+    "id": "TIMER_ERR_06",
+    "page": 34,
+    "title": "Writing 0 to CLKEN bit does not disable counter",
+    "zh": "写CLKEN=0可能不能停止计数器。"
+  },
+  {
+    "id": "TIMER_ERR_07",
+    "page": 34,
+    "title": "Initial repeat counter has 1 less period than next repeats",
+    "zh": "重复计数器的首次重复，周期数比后续重复少一次。"
+  },
+  {
+    "id": "UART_ERR_01",
+    "page": 34,
+    "title": "UART start condition not detected when transitioning to STANDBY1 Mode",
+    "zh": "向STANDBY1过渡时，UART起始条件可能未被检测。"
+  },
+  {
+    "id": "UART_ERR_02",
+    "page": 35,
+    "title": "UART End of Transmission interrupt not set when only TXE is enabled",
+    "zh": "只启用TXE时，可能不置位UART发送结束中断。"
+  },
+  {
+    "id": "UART_ERR_04",
+    "page": 35,
+    "title": "Incorrect UART data received with the fast clock request is disabled when clock transitions from SYSOSC to LFOSC",
+    "zh": "关闭快速时钟请求且SYSOSC切换到LFOSC时，UART接收可能错误。"
+  },
+  {
+    "id": "UART_ERR_05",
+    "page": 35,
+    "title": "Limitation of debug halt feature in UART module",
+    "zh": "UART调试暂停功能存在限制。"
+  },
+  {
+    "id": "UART_ERR_06",
+    "page": 36,
+    "title": "Unexpected behavior RTOUT/Busy/Async in UART 9-bit mode",
+    "zh": "UART九位模式中，RTOUT/Busy/Async可能出现异常行为。"
+  },
+  {
+    "id": "UART_ERR_07",
+    "page": 36,
+    "title": "RTOUT counter not counting as per expectation in IDLE LINE MODE",
+    "zh": "空闲线模式中，接收超时计数可能不符合预期。"
+  },
+  {
+    "id": "UART_ERR_08",
+    "page": 37,
+    "title": "STAT BUSY does not represent the correct status of UART module",
+    "zh": "UART BUSY位可能不能准确代表模块当前状态。"
+  },
+  {
+    "id": "UART_ERR_09",
+    "page": 37,
+    "title": "UART ADDR_MATCH may not be set in time for the read when running at slow UART speeds.",
+    "zh": "低速UART下，ADDR_MATCH可能来不及在读取前置位。"
+  },
+  {
+    "id": "UART_ERR_10",
+    "page": 37,
+    "title": "BUSY bit setting is delayed for UART IrDA mode",
+    "zh": "UART IrDA模式中，BUSY位置位存在延迟。"
+  },
+  {
+    "id": "UART_ERR_11",
+    "page": 38,
+    "title": "UART Receive timeout starts counting earlier than expected during the STOP bit transaction",
+    "zh": "UART接收超时可能在停止位期间比预期更早计数。"
+  },
+  {
+    "id": "VREF_ERR_01",
+    "page": 38,
+    "title": "VREF READY bit does not get cleared after disabling VREF",
+    "zh": "关闭VREF后，READY位可能不清除。"
+  },
+  {
+    "id": "VREF_ERR_02",
+    "page": 38,
+    "title": "Switch VREF from 2.5V to 1.4V mode has a very low slew rate",
+    "zh": "VREF从2.5V切换到1.4V时，下降过程可能很慢。"
+  },
+  {
+    "id": "VREF_ERR_04",
+    "page": 39,
+    "title": "VREF can't be used by ADC when Comparator uses VREF in Sample and Hold mode",
+    "zh": "比较器以采样保持方式使用VREF时，ADC可能无法同时使用VREF。"
+  },
+  {
+    "id": "WWDT_ERR_01",
+    "page": 39,
+    "title": "Watchdog timer 1 (WWDT1) event always does a SYSRST.",
+    "zh": "WWDT1事件可能总是产生SYSRST。"
+  },
+  {
+    "id": "WWDT_ERR_02",
+    "page": 39,
+    "title": "Window Watchdog Timer 1 (WWDT1) does not create a reset cause",
+    "zh": "WWDT1可能不生成预期的复位原因记录。"
+  }
+]

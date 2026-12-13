@@ -1,0 +1,41 @@
+[
+  {
+    "file": "C:\\TI学习教程\\资料\\LP-MSPM0G3507\\lp-mspm0g3507-bottom.png",
+    "url": "https://dam.ti.com/transform/07dfc245-1b04-4c00-a976-5c81aa701f1b/lp-mspm0g3507-bottom-png",
+    "sourcePage": "https://www.ti.com/tool/LP-MSPM0G3507",
+    "sha256": "aa2e803d28f4cb30b5c79c0c5983ed7473cb8d5759ae1df362009795a3a47c48",
+    "pixelSize": [
+      2000,
+      1334
+    ],
+    "mode": "P",
+    "bytes": 912400,
+    "purpose": "Official TI product photograph retained as user-authorized website source asset and for PCB visual verification."
+  },
+  {
+    "file": "C:\\TI学习教程\\资料\\LP-MSPM0G3507\\lp-mspm0g3507-angled.png",
+    "url": "https://dam.ti.com/transform/74e76dbe-09e9-42ce-ba84-7d43734dbc11/lp-mspm0g3507-angled-png",
+    "sourcePage": "https://www.ti.com/tool/LP-MSPM0G3507",
+    "sha256": "077c075cab6b832de1a44840d76a4082778248bdd9cadae797a345511fa1876f",
+    "pixelSize": [
+      2000,
+      1333
+    ],
+    "mode": "P",
+    "bytes": 733554,
+    "purpose": "Official TI product photograph retained as user-authorized website source asset and for PCB visual verification."
+  },
+  {
+    "file": "C:\\TI学习教程\\资料\\LP-MSPM0G3507\\lp-mspm0g3507-top.png",
+    "url": "https://dam.ti.com/transform/bdf835a3-5512-49ab-b42a-25ef1a1eb99d/lp-mspm0g3507-top-png",
+    "sourcePage": "https://www.ti.com/tool/LP-MSPM0G3507",
+    "sha256": "668c26c13a5868a44bde3b8e5945db8159802fb2a5f201a1de5678478ece3bb6",
+    "pixelSize": [
+      2000,
+      1334
+    ],
+    "mode": "P",
+    "bytes": 1198554,
+    "purpose": "Official TI product photograph retained as user-authorized website source asset and for PCB visual verification."
+  }
+]

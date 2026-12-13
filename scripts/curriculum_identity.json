@@ -1,0 +1,3950 @@
+{
+  "courses": [
+    {
+      "id": "f01",
+      "steps": [
+        "f01-s01",
+        "f01-s02",
+        "f01-s03",
+        "f01-s04",
+        "f01-s05",
+        "f01-s06"
+      ],
+      "practice": null,
+      "pre": []
+    },
+    {
+      "id": "f02",
+      "steps": [
+        "f02-s01",
+        "f02-s02",
+        "f02-s03",
+        "f02-s04",
+        "f02-s05",
+        "f02-s06",
+        "f02-s07"
+      ],
+      "practice": null,
+      "pre": [
+        "f01"
+      ]
+    },
+    {
+      "id": "f03",
+      "steps": [
+        "f03-s01",
+        "f03-s02",
+        "f03-s03",
+        "f03-s04",
+        "f03-s05",
+        "f03-s06"
+      ],
+      "practice": null,
+      "pre": [
+        "f01",
+        "f02"
+      ]
+    },
+    {
+      "id": "f04",
+      "steps": [
+        "f04-s01",
+        "f04-s02",
+        "f04-s03",
+        "f04-s04",
+        "f04-s05",
+        "f04-s06",
+        "f04-s07"
+      ],
+      "practice": null,
+      "pre": [
+        "f03"
+      ]
+    },
+    {
+      "id": "f05",
+      "steps": [
+        "f05-s01",
+        "f05-s02",
+        "f05-s03",
+        "f05-s04",
+        "f05-s05",
+        "f05-s06"
+      ],
+      "practice": null,
+      "pre": [
+        "f04"
+      ]
+    },
+    {
+      "id": "f06",
+      "steps": [
+        "f06-s01",
+        "f06-s02",
+        "f06-s03",
+        "f06-s04",
+        "f06-s05",
+        "f06-s06",
+        "f06-s07"
+      ],
+      "practice": null,
+      "pre": [
+        "f05"
+      ]
+    },
+    {
+      "id": "f10",
+      "steps": [
+        "f10-s01",
+        "f10-s02",
+        "f10-s03",
+        "f10-s04",
+        "f10-s05",
+        "f10-s06"
+      ],
+      "practice": null,
+      "pre": [
+        "f02",
+        "f06"
+      ]
+    },
+    {
+      "id": "z01",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-part5",
+        "v2-part6",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "gpio_register",
+      "pre": [
+        "f06",
+        "f02"
+      ]
+    },
+    {
+      "id": "f07",
+      "steps": [
+        "v2-f07-s01",
+        "v2-f07-s02",
+        "v2-f07-s03",
+        "v2-f07-s04",
+        "v2-f07-s05",
+        "v2-f07-s06"
+      ],
+      "practice": "rgb_toggle",
+      "pre": [
+        "z01"
+      ]
+    },
+    {
+      "id": "f09",
+      "steps": [
+        "f09-s01",
+        "f09-s02",
+        "f09-s03",
+        "f09-s04",
+        "f09-s05",
+        "f09-s06"
+      ],
+      "practice": null,
+      "pre": [
+        "z01"
+      ]
+    },
+    {
+      "id": "g01",
+      "steps": [
+        "v2-g01-s01",
+        "v2-g01-s02",
+        "v2-g01-s03",
+        "v2-g01-s04",
+        "v2-g01-s05",
+        "v2-g01-s06",
+        "v2-g01-s07",
+        "v2-g01-s08"
+      ],
+      "practice": "gpio_interrupt",
+      "pre": [
+        "f09",
+        "z01"
+      ]
+    },
+    {
+      "id": "g02",
+      "steps": [
+        "v2-g02-s01",
+        "v2-g02-s02",
+        "v2-g02-s03",
+        "v2-g02-s04",
+        "v2-g02-s05",
+        "v2-g02-s06",
+        "v2-g02-s07",
+        "v2-g02-s08"
+      ],
+      "practice": "timer_periodic",
+      "pre": [
+        "z01"
+      ]
+    },
+    {
+      "id": "g03",
+      "steps": [
+        "v2-g03-s01",
+        "v2-g03-s02",
+        "v2-g03-s03",
+        "v2-g03-s04",
+        "v2-g03-s05",
+        "v2-g03-s06",
+        "v2-g03-s07",
+        "v2-g03-s08"
+      ],
+      "practice": "systick_ticks",
+      "pre": [
+        "g02"
+      ]
+    },
+    {
+      "id": "g04",
+      "steps": [
+        "v2-g04-s01",
+        "v2-g04-s02",
+        "v2-g04-s03",
+        "v2-g04-s04",
+        "v2-g04-s05",
+        "v2-g04-s06",
+        "v2-g04-s07",
+        "v2-g04-s08"
+      ],
+      "practice": "pwm_scope",
+      "pre": [
+        "g02"
+      ]
+    },
+    {
+      "id": "g05",
+      "steps": [
+        "v2-g05-s01",
+        "v2-g05-s02",
+        "v2-g05-s03",
+        "v2-g05-s04",
+        "v2-g05-s05",
+        "v2-g05-s06",
+        "v2-g05-s07",
+        "v2-g05-s08"
+      ],
+      "practice": "timer_capture",
+      "pre": [
+        "g02",
+        "g04"
+      ]
+    },
+    {
+      "id": "g06",
+      "steps": [
+        "v2-g06-s01",
+        "v2-g06-s02",
+        "v2-g06-s03",
+        "v2-g06-s04",
+        "v2-g06-s05",
+        "v2-g06-s06",
+        "v2-g06-s07",
+        "v2-g06-s08"
+      ],
+      "practice": "qei_hardware",
+      "pre": [
+        "g01"
+      ]
+    },
+    {
+      "id": "a01",
+      "steps": [
+        "v2-a01-s01",
+        "v2-a01-s02",
+        "v2-a01-s03",
+        "v2-a01-s04",
+        "v2-a01-s05",
+        "v2-a01-s06",
+        "v2-a01-s07",
+        "v2-a01-s08"
+      ],
+      "practice": "adc_poll",
+      "pre": [
+        "f02",
+        "f06"
+      ]
+    },
+    {
+      "id": "a02",
+      "steps": [
+        "v2-a02-s01",
+        "v2-a02-s02",
+        "v2-a02-s03",
+        "v2-a02-s04",
+        "v2-a02-s05",
+        "v2-a02-s06",
+        "v2-a02-s07",
+        "v2-a02-s08"
+      ],
+      "practice": "adc_reference",
+      "pre": [
+        "a01"
+      ]
+    },
+    {
+      "id": "a03",
+      "steps": [
+        "v2-a03-s01",
+        "v2-a03-s02",
+        "v2-a03-s03",
+        "v2-a03-s04",
+        "v2-a03-s05",
+        "v2-a03-s06",
+        "v2-a03-s07",
+        "v2-a03-s08"
+      ],
+      "practice": "adc_timer",
+      "pre": [
+        "a01",
+        "g02"
+      ]
+    },
+    {
+      "id": "a04",
+      "steps": [
+        "v2-a04-s01",
+        "v2-a04-s02",
+        "v2-a04-s03",
+        "v2-a04-s04",
+        "v2-a04-s05",
+        "v2-a04-s06",
+        "v2-a04-s07",
+        "v2-a04-s08"
+      ],
+      "practice": "dac_voltage",
+      "pre": [
+        "a01"
+      ]
+    },
+    {
+      "id": "a05",
+      "steps": [
+        "v2-a05-s01",
+        "v2-a05-s02",
+        "v2-a05-s03",
+        "v2-a05-s04",
+        "v2-a05-s05",
+        "v2-a05-s06",
+        "v2-a05-s07",
+        "v2-a05-s08"
+      ],
+      "practice": "comparator",
+      "pre": [
+        "a01"
+      ]
+    },
+    {
+      "id": "a06",
+      "steps": [
+        "v2-a06-s01",
+        "v2-a06-s02",
+        "v2-a06-s03",
+        "v2-a06-s04",
+        "v2-a06-s05",
+        "v2-a06-s06",
+        "v2-a06-s07",
+        "v2-a06-s08"
+      ],
+      "practice": "opa_buffer",
+      "pre": [
+        "a01"
+      ]
+    },
+    {
+      "id": "u02",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "uart_register",
+      "pre": [
+        "z01",
+        "g03"
+      ]
+    },
+    {
+      "id": "f08",
+      "steps": [
+        "v2-f08-s01",
+        "v2-f08-s02",
+        "v2-f08-s03",
+        "v2-f08-s04",
+        "v2-f08-s05",
+        "v2-f08-s06",
+        "v2-f08-s07"
+      ],
+      "practice": "uart_echo",
+      "pre": [
+        "u02",
+        "f09"
+      ]
+    },
+    {
+      "id": "u01",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "uart_bitbang",
+      "pre": [
+        "z01",
+        "g03"
+      ]
+    },
+    {
+      "id": "u04",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "uart_bitbang_echo",
+      "pre": [
+        "u01",
+        "f09"
+      ]
+    },
+    {
+      "id": "c01",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "uart_register",
+      "pre": [
+        "u02"
+      ]
+    },
+    {
+      "id": "u03",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "uart_irq_ring",
+      "pre": [
+        "f08",
+        "g01"
+      ]
+    },
+    {
+      "id": "c02",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "uart_dma",
+      "pre": [
+        "u02",
+        "d01"
+      ]
+    },
+    {
+      "id": "i01",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-part5",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "i2c_bitbang",
+      "pre": [
+        "z01",
+        "f08"
+      ]
+    },
+    {
+      "id": "i02",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-part5",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "i2c_one_board",
+      "pre": [
+        "i01"
+      ]
+    },
+    {
+      "id": "c03",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "i2c_controller",
+      "pre": [
+        "i02"
+      ]
+    },
+    {
+      "id": "c04",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "i2c_repeat_start",
+      "pre": [
+        "c03"
+      ]
+    },
+    {
+      "id": "s01",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-part5",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "spi_bitbang",
+      "pre": [
+        "z01",
+        "g03"
+      ]
+    },
+    {
+      "id": "c05",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "spi_register",
+      "pre": [
+        "s01"
+      ]
+    },
+    {
+      "id": "c06",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "spi_controller",
+      "pre": [
+        "c05"
+      ]
+    },
+    {
+      "id": "c07",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "can_loopback",
+      "pre": [
+        "u02"
+      ]
+    },
+    {
+      "id": "c08",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "can_bus",
+      "pre": [
+        "c07"
+      ]
+    },
+    {
+      "id": "d01",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "dma_block",
+      "pre": [
+        "z01"
+      ]
+    },
+    {
+      "id": "d02",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "clock_pll",
+      "pre": [
+        "g02",
+        "u02"
+      ]
+    },
+    {
+      "id": "d03",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "power_stop",
+      "pre": [
+        "d02",
+        "g01"
+      ]
+    },
+    {
+      "id": "d04",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "wwdt_healthy",
+      "pre": [
+        "g02"
+      ]
+    },
+    {
+      "id": "d05",
+      "steps": [
+        "v2-d05-s01",
+        "v2-d05-s02",
+        "v2-d05-s03",
+        "v2-d05-s04",
+        "v2-d05-s05",
+        "v2-d05-s06",
+        "v2-d05-s07",
+        "v2-d05-s08"
+      ],
+      "practice": "flash_write",
+      "pre": [
+        "f06"
+      ]
+    },
+    {
+      "id": "w01",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "wwdt_early",
+      "pre": [
+        "d04"
+      ]
+    },
+    {
+      "id": "w02",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "wwdt_late",
+      "pre": [
+        "d04"
+      ]
+    },
+    {
+      "id": "r01",
+      "steps": [
+        "r01-s01",
+        "r01-s02",
+        "r01-s03",
+        "r01-s04",
+        "r01-s05",
+        "r01-s06",
+        "r01-s07",
+        "r01-s08"
+      ],
+      "practice": null,
+      "pre": [
+        "u03",
+        "g03"
+      ]
+    },
+    {
+      "id": "r02",
+      "steps": [
+        "r02-s01",
+        "r02-s02",
+        "r02-s03",
+        "r02-s04",
+        "r02-s05",
+        "r02-s06",
+        "r02-s07",
+        "r02-s08"
+      ],
+      "practice": null,
+      "pre": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r03",
+      "steps": [
+        "r03-s01",
+        "r03-s02",
+        "r03-s03",
+        "r03-s04",
+        "r03-s05",
+        "r03-s06",
+        "r03-s07",
+        "r03-s08"
+      ],
+      "practice": null,
+      "pre": [
+        "r01",
+        "g03"
+      ]
+    },
+    {
+      "id": "p02",
+      "steps": [
+        "p02-s01",
+        "p02-s02",
+        "p02-s03",
+        "p02-s04",
+        "p02-s05",
+        "p02-s06",
+        "p02-s07",
+        "p02-s08"
+      ],
+      "practice": null,
+      "pre": [
+        "a01",
+        "u03"
+      ]
+    },
+    {
+      "id": "p03",
+      "steps": [
+        "p03-s01",
+        "p03-s02",
+        "p03-s03",
+        "p03-s04",
+        "p03-s05",
+        "p03-s06",
+        "p03-s07",
+        "p03-s08"
+      ],
+      "practice": null,
+      "pre": [
+        "g01",
+        "g04"
+      ]
+    },
+    {
+      "id": "p04",
+      "steps": [
+        "p04-s01",
+        "p04-s02",
+        "p04-s03",
+        "p04-s04",
+        "p04-s05",
+        "p04-s06",
+        "p04-s07",
+        "p04-s08"
+      ],
+      "practice": null,
+      "pre": [
+        "a03",
+        "a04"
+      ]
+    },
+    {
+      "id": "p05",
+      "steps": [
+        "p05-s01",
+        "p05-s02",
+        "p05-s03",
+        "p05-s04",
+        "p05-s05",
+        "p05-s06",
+        "p05-s07",
+        "p05-s08"
+      ],
+      "practice": null,
+      "pre": [
+        "g03",
+        "u03"
+      ]
+    },
+    {
+      "id": "p01",
+      "steps": [
+        "p01-s01",
+        "p01-s02",
+        "p01-s03",
+        "p01-s04",
+        "p01-s05"
+      ],
+      "practice": null,
+      "pre": [
+        "p05"
+      ]
+    },
+    {
+      "id": "car01",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car01",
+      "pre": [
+        "f06",
+        "f02",
+        "z01",
+        "u02"
+      ]
+    },
+    {
+      "id": "car02",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car02",
+      "pre": [
+        "car01",
+        "f06",
+        "f02",
+        "z01",
+        "u02"
+      ]
+    },
+    {
+      "id": "car03",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car03",
+      "pre": [
+        "car02",
+        "f06",
+        "f02",
+        "z01",
+        "u02"
+      ]
+    },
+    {
+      "id": "car04",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car04",
+      "pre": [
+        "car03",
+        "z01",
+        "f09",
+        "g02",
+        "g04"
+      ]
+    },
+    {
+      "id": "car05",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car05",
+      "pre": [
+        "car04",
+        "z01",
+        "f09",
+        "g02",
+        "g04"
+      ]
+    },
+    {
+      "id": "car06",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car06",
+      "pre": [
+        "car05",
+        "z01",
+        "f09",
+        "g02",
+        "g04"
+      ]
+    },
+    {
+      "id": "car07",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car07",
+      "pre": [
+        "car06",
+        "z01",
+        "f09",
+        "g02",
+        "g04"
+      ]
+    },
+    {
+      "id": "car08",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car08",
+      "pre": [
+        "car07",
+        "g01",
+        "g06"
+      ]
+    },
+    {
+      "id": "car09",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car09",
+      "pre": [
+        "car08",
+        "g01",
+        "g06"
+      ]
+    },
+    {
+      "id": "car10",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car10",
+      "pre": [
+        "car09",
+        "g01",
+        "g06"
+      ]
+    },
+    {
+      "id": "car11",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car11",
+      "pre": [
+        "car10",
+        "g02",
+        "u03"
+      ]
+    },
+    {
+      "id": "car12",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car12",
+      "pre": [
+        "car11",
+        "g02",
+        "u03"
+      ]
+    },
+    {
+      "id": "car13",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car13",
+      "pre": [
+        "car12",
+        "car10",
+        "car11"
+      ]
+    },
+    {
+      "id": "car14",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car14",
+      "pre": [
+        "car13",
+        "car10",
+        "car11",
+        "car12"
+      ]
+    },
+    {
+      "id": "car15",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car15",
+      "pre": [
+        "car14",
+        "car12"
+      ]
+    },
+    {
+      "id": "car16",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car16",
+      "pre": [
+        "car15",
+        "car14",
+        "car12"
+      ]
+    },
+    {
+      "id": "car17",
+      "steps": [
+        "v2-goal",
+        "v2-wire",
+        "v2-build",
+        "v2-part1",
+        "v2-part2",
+        "v2-part3",
+        "v2-part4",
+        "v2-part5",
+        "v2-run",
+        "v2-record"
+      ],
+      "practice": "car17",
+      "pre": [
+        "car16",
+        "car11",
+        "car12"
+      ]
+    }
+  ],
+  "projects": {
+    "adc_poll": [
+      {
+        "key": "adc_poll__empty.c",
+        "name": "adc_poll/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "adc_poll__adc12_single_conversion.syscfg",
+        "name": "adc_poll/adc12_single_conversion.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "adc_poll__ti_msp_dl_config.c",
+        "name": "adc_poll/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "adc_poll__ti_msp_dl_config.h",
+        "name": "adc_poll/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "adc_reference": [
+      {
+        "key": "adc_reference__empty.c",
+        "name": "adc_reference/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "adc_reference__adc12_single_conversion_vref_internal.syscfg",
+        "name": "adc_reference/adc12_single_conversion_vref_internal.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "adc_reference__ti_msp_dl_config.c",
+        "name": "adc_reference/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "adc_reference__ti_msp_dl_config.h",
+        "name": "adc_reference/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "adc_timer": [
+      {
+        "key": "adc_timer__empty.c",
+        "name": "adc_timer/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "adc_timer__adc12_triggered_by_timer_event.syscfg",
+        "name": "adc_timer/adc12_triggered_by_timer_event.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "adc_timer__ti_msp_dl_config.c",
+        "name": "adc_timer/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "adc_timer__ti_msp_dl_config.h",
+        "name": "adc_timer/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "can_bus": [
+      {
+        "key": "can_bus__empty.c",
+        "name": "can_bus/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "can_bus__mcan_single_message_tx.syscfg",
+        "name": "can_bus/mcan_single_message_tx.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "can_bus__ti_msp_dl_config.c",
+        "name": "can_bus/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "can_bus__ti_msp_dl_config.h",
+        "name": "can_bus/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "can_loopback": [
+      {
+        "key": "can_loopback__empty.c",
+        "name": "can_loopback/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "can_loopback__mcan_loopback.syscfg",
+        "name": "can_loopback/mcan_loopback.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "can_loopback__ti_msp_dl_config.c",
+        "name": "can_loopback/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "can_loopback__ti_msp_dl_config.h",
+        "name": "can_loopback/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "car01": [
+      {
+        "key": "car01__empty.c",
+        "name": "car01/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car02": [
+      {
+        "key": "car02__empty.c",
+        "name": "car02/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car03": [
+      {
+        "key": "car03__empty.c",
+        "name": "car03/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car04": [
+      {
+        "key": "car04__empty.c",
+        "name": "car04/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car05": [
+      {
+        "key": "car05__empty.c",
+        "name": "car05/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car06": [
+      {
+        "key": "car06__empty.c",
+        "name": "car06/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car07": [
+      {
+        "key": "car07__empty.c",
+        "name": "car07/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car08": [
+      {
+        "key": "car08__empty.c",
+        "name": "car08/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car09": [
+      {
+        "key": "car09__empty.c",
+        "name": "car09/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car10": [
+      {
+        "key": "car10__empty.c",
+        "name": "car10/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car11": [
+      {
+        "key": "car11__empty.c",
+        "name": "car11/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car12": [
+      {
+        "key": "car12__empty.c",
+        "name": "car12/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car13": [
+      {
+        "key": "car13__empty.c",
+        "name": "car13/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car14": [
+      {
+        "key": "car14__empty.c",
+        "name": "car14/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car15": [
+      {
+        "key": "car15__empty.c",
+        "name": "car15/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car16": [
+      {
+        "key": "car16__empty.c",
+        "name": "car16/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共__car.h",
+        "name": "小车公共/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_app.c",
+        "name": "小车公共/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__car_config.h",
+        "name": "小车公共/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__controller.c",
+        "name": "小车公共/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__encoder.c",
+        "name": "小车公共/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__logger.c",
+        "name": "小车公共/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共__motor.c",
+        "name": "小车公共/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "car17": [
+      {
+        "key": "car17__empty.c",
+        "name": "car17/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      },
+      {
+        "key": "小车公共扩展_v1__car.h",
+        "name": "小车公共扩展_v1/car.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共扩展_v1__car_app.c",
+        "name": "小车公共扩展_v1/car_app.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共扩展_v1__car_config.h",
+        "name": "小车公共扩展_v1/car_config.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共扩展_v1__controller.c",
+        "name": "小车公共扩展_v1/controller.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共扩展_v1__encoder.c",
+        "name": "小车公共扩展_v1/encoder.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共扩展_v1__logger.c",
+        "name": "小车公共扩展_v1/logger.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "小车公共扩展_v1__motor.c",
+        "name": "小车公共扩展_v1/motor.c",
+        "role": "handwrite"
+      }
+    ],
+    "clock_pll": [
+      {
+        "key": "clock_pll__empty.c",
+        "name": "clock_pll/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "clock_pll__sysctl_mclk_syspll.syscfg",
+        "name": "clock_pll/sysctl_mclk_syspll.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "clock_pll__ti_msp_dl_config.c",
+        "name": "clock_pll/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "clock_pll__ti_msp_dl_config.h",
+        "name": "clock_pll/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "comparator": [
+      {
+        "key": "comparator__empty.c",
+        "name": "comparator/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "comparator__comp_lp_dac_vref_internal.syscfg",
+        "name": "comparator/comp_lp_dac_vref_internal.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "comparator__ti_msp_dl_config.c",
+        "name": "comparator/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "comparator__ti_msp_dl_config.h",
+        "name": "comparator/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "dac_voltage": [
+      {
+        "key": "dac_voltage__empty.c",
+        "name": "dac_voltage/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "dac_voltage__dac12_fixed_voltage_vref_internal.syscfg",
+        "name": "dac_voltage/dac12_fixed_voltage_vref_internal.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "dac_voltage__ti_msp_dl_config.c",
+        "name": "dac_voltage/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "dac_voltage__ti_msp_dl_config.h",
+        "name": "dac_voltage/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "dma_block": [
+      {
+        "key": "dma_block__empty.c",
+        "name": "dma_block/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "dma_block__dma_block_transfer.syscfg",
+        "name": "dma_block/dma_block_transfer.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "dma_block__ti_msp_dl_config.c",
+        "name": "dma_block/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "dma_block__ti_msp_dl_config.h",
+        "name": "dma_block/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "flash_write": [
+      {
+        "key": "flash_write__empty.c",
+        "name": "flash_write/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "flash_write__application.ld",
+        "name": "flash_write/application.ld",
+        "role": "reference"
+      },
+      {
+        "key": "flash_write__flashctl_multiple_size_write.syscfg",
+        "name": "flash_write/flashctl_multiple_size_write.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "flash_write__ti_msp_dl_config.c",
+        "name": "flash_write/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "flash_write__ti_msp_dl_config.h",
+        "name": "flash_write/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "gpio_interrupt": [
+      {
+        "key": "gpio_interrupt__empty.c",
+        "name": "gpio_interrupt/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "gpio_interrupt__gpio_input_capture.syscfg",
+        "name": "gpio_interrupt/gpio_input_capture.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "gpio_interrupt__ti_msp_dl_config.c",
+        "name": "gpio_interrupt/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "gpio_interrupt__ti_msp_dl_config.h",
+        "name": "gpio_interrupt/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "gpio_register": [
+      {
+        "key": "gpio_register__empty.c",
+        "name": "gpio_register/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "i2c_bitbang": [
+      {
+        "key": "i2c_bitbang__empty.c",
+        "name": "i2c_bitbang/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_bitbang__soft_i2c.c",
+        "name": "i2c_bitbang/soft_i2c.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_bitbang__soft_i2c.h",
+        "name": "i2c_bitbang/soft_i2c.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "i2c_controller": [
+      {
+        "key": "i2c_controller__empty.c",
+        "name": "i2c_controller/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_controller__hard_i2c.c",
+        "name": "i2c_controller/hard_i2c.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_controller__hard_i2c.h",
+        "name": "i2c_controller/hard_i2c.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_controller__i2c_controller_rw_multibyte_fifo_poll.syscfg",
+        "name": "i2c_controller/i2c_controller_rw_multibyte_fifo_poll.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "i2c_controller__mpu6050.c",
+        "name": "i2c_controller/mpu6050.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_controller__mpu6050.h",
+        "name": "i2c_controller/mpu6050.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_controller__ti_msp_dl_config.c",
+        "name": "i2c_controller/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "i2c_controller__ti_msp_dl_config.h",
+        "name": "i2c_controller/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "i2c_one_board": [
+      {
+        "key": "i2c_one_board__empty.c",
+        "name": "i2c_one_board/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_one_board__mpu6050.c",
+        "name": "i2c_one_board/mpu6050.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_one_board__mpu6050.h",
+        "name": "i2c_one_board/mpu6050.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_one_board__soft_i2c.c",
+        "name": "i2c_one_board/soft_i2c.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_one_board__soft_i2c.h",
+        "name": "i2c_one_board/soft_i2c.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "i2c_repeat_start": [
+      {
+        "key": "i2c_repeat_start__empty.c",
+        "name": "i2c_repeat_start/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_repeat_start__hard_i2c.c",
+        "name": "i2c_repeat_start/hard_i2c.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_repeat_start__hard_i2c.h",
+        "name": "i2c_repeat_start/hard_i2c.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_repeat_start__i2c_controller_rw_repeated_start_fifo_interrupts.syscfg",
+        "name": "i2c_repeat_start/i2c_controller_rw_repeated_start_fifo_interrupts.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "i2c_repeat_start__mpu6050.c",
+        "name": "i2c_repeat_start/mpu6050.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_repeat_start__mpu6050.h",
+        "name": "i2c_repeat_start/mpu6050.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "i2c_repeat_start__ti_msp_dl_config.c",
+        "name": "i2c_repeat_start/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "i2c_repeat_start__ti_msp_dl_config.h",
+        "name": "i2c_repeat_start/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "i2c_target": [
+      {
+        "key": "i2c_target__empty.c",
+        "name": "i2c_target/empty.c",
+        "role": "reference"
+      },
+      {
+        "key": "i2c_target__i2c_target_rw_multibyte_fifo_poll.syscfg",
+        "name": "i2c_target/i2c_target_rw_multibyte_fifo_poll.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "i2c_target__ti_msp_dl_config.c",
+        "name": "i2c_target/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "i2c_target__ti_msp_dl_config.h",
+        "name": "i2c_target/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "i2c_target_register": [
+      {
+        "key": "i2c_target_register__empty.c",
+        "name": "i2c_target_register/empty.c",
+        "role": "reference"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "opa_buffer": [
+      {
+        "key": "opa_buffer__empty.c",
+        "name": "opa_buffer/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "opa_buffer__opa_general_purpose_rri.syscfg",
+        "name": "opa_buffer/opa_general_purpose_rri.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "opa_buffer__ti_msp_dl_config.c",
+        "name": "opa_buffer/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "opa_buffer__ti_msp_dl_config.h",
+        "name": "opa_buffer/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "power_stop": [
+      {
+        "key": "power_stop__empty.c",
+        "name": "power_stop/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "power_stop__sysctl_power_policy_sleep_to_stop.syscfg",
+        "name": "power_stop/sysctl_power_policy_sleep_to_stop.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "power_stop__ti_msp_dl_config.c",
+        "name": "power_stop/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "power_stop__ti_msp_dl_config.h",
+        "name": "power_stop/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "pwm_scope": [
+      {
+        "key": "pwm_scope__empty.c",
+        "name": "pwm_scope/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "pwm_scope__ti_msp_dl_config.c",
+        "name": "pwm_scope/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "pwm_scope__ti_msp_dl_config.h",
+        "name": "pwm_scope/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "pwm_scope__timx_timer_mode_pwm_edge_sleep.syscfg",
+        "name": "pwm_scope/timx_timer_mode_pwm_edge_sleep.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "qei_hardware": [
+      {
+        "key": "qei_hardware__empty.c",
+        "name": "qei_hardware/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "qei_hardware__ti_msp_dl_config.c",
+        "name": "qei_hardware/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "qei_hardware__ti_msp_dl_config.h",
+        "name": "qei_hardware/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "qei_hardware__timg_qei_mode.syscfg",
+        "name": "qei_hardware/timg_qei_mode.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "rgb_toggle": [
+      {
+        "key": "rgb_toggle__empty.c",
+        "name": "rgb_toggle/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "rgb_toggle__gpio_toggle_output.syscfg",
+        "name": "rgb_toggle/gpio_toggle_output.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "rgb_toggle__ti_msp_dl_config.c",
+        "name": "rgb_toggle/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "rgb_toggle__ti_msp_dl_config.h",
+        "name": "rgb_toggle/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "spi_bitbang": [
+      {
+        "key": "spi_bitbang__empty.c",
+        "name": "spi_bitbang/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_bitbang__soft_spi.c",
+        "name": "spi_bitbang/soft_spi.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_bitbang__soft_spi.h",
+        "name": "spi_bitbang/soft_spi.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_bitbang__w25q64.c",
+        "name": "spi_bitbang/w25q64.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_bitbang__w25q64.h",
+        "name": "spi_bitbang/w25q64.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "spi_controller": [
+      {
+        "key": "spi_controller__empty.c",
+        "name": "spi_controller/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_controller__hard_spi.c",
+        "name": "spi_controller/hard_spi.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_controller__hard_spi.h",
+        "name": "spi_controller/hard_spi.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_controller__spi_controller_echo_interrupts.syscfg",
+        "name": "spi_controller/spi_controller_echo_interrupts.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "spi_controller__ti_msp_dl_config.c",
+        "name": "spi_controller/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "spi_controller__ti_msp_dl_config.h",
+        "name": "spi_controller/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "spi_controller__w25q64.c",
+        "name": "spi_controller/w25q64.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_controller__w25q64.h",
+        "name": "spi_controller/w25q64.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "spi_register": [
+      {
+        "key": "spi_register__empty.c",
+        "name": "spi_register/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_register__hard_spi.c",
+        "name": "spi_register/hard_spi.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_register__hard_spi.h",
+        "name": "spi_register/hard_spi.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_register__spi_controller_internal_loopback_poll.syscfg",
+        "name": "spi_register/spi_controller_internal_loopback_poll.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "spi_register__ti_msp_dl_config.c",
+        "name": "spi_register/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "spi_register__ti_msp_dl_config.h",
+        "name": "spi_register/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "spi_register__w25q64.c",
+        "name": "spi_register/w25q64.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "spi_register__w25q64.h",
+        "name": "spi_register/w25q64.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "spi_target": [
+      {
+        "key": "spi_target__empty.c",
+        "name": "spi_target/empty.c",
+        "role": "reference"
+      },
+      {
+        "key": "spi_target__spi_peripheral_echo_interrupts.syscfg",
+        "name": "spi_target/spi_peripheral_echo_interrupts.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "spi_target__ti_msp_dl_config.c",
+        "name": "spi_target/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "spi_target__ti_msp_dl_config.h",
+        "name": "spi_target/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "systick_ticks": [
+      {
+        "key": "systick_ticks__empty.c",
+        "name": "systick_ticks/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "systick_ticks__systick_periodic_timer.syscfg",
+        "name": "systick_ticks/systick_periodic_timer.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "systick_ticks__ti_msp_dl_config.c",
+        "name": "systick_ticks/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "systick_ticks__ti_msp_dl_config.h",
+        "name": "systick_ticks/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "timer_capture": [
+      {
+        "key": "timer_capture__empty.c",
+        "name": "timer_capture/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "timer_capture__ti_msp_dl_config.c",
+        "name": "timer_capture/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "timer_capture__ti_msp_dl_config.h",
+        "name": "timer_capture/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "timer_capture__timx_timer_mode_capture_duty_and_period.syscfg",
+        "name": "timer_capture/timx_timer_mode_capture_duty_and_period.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "timer_periodic": [
+      {
+        "key": "timer_periodic__empty.c",
+        "name": "timer_periodic/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "timer_periodic__ti_msp_dl_config.c",
+        "name": "timer_periodic/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "timer_periodic__ti_msp_dl_config.h",
+        "name": "timer_periodic/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "timer_periodic__timx_timer_mode_periodic_sleep.syscfg",
+        "name": "timer_periodic/timx_timer_mode_periodic_sleep.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "uart_bitbang": [
+      {
+        "key": "uart_bitbang__empty.c",
+        "name": "uart_bitbang/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "uart_bitbang_echo": [
+      {
+        "key": "uart_bitbang_echo__empty.c",
+        "name": "uart_bitbang_echo/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "uart_dma": [
+      {
+        "key": "uart_dma__empty.c",
+        "name": "uart_dma/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "uart_dma__ti_msp_dl_config.c",
+        "name": "uart_dma/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "uart_dma__ti_msp_dl_config.h",
+        "name": "uart_dma/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "uart_dma__uart_rx_multibyte_fifo_dma_interrupts.syscfg",
+        "name": "uart_dma/uart_rx_multibyte_fifo_dma_interrupts.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "uart_echo": [
+      {
+        "key": "uart_echo__empty.c",
+        "name": "uart_echo/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "uart_irq_ring": [
+      {
+        "key": "uart_irq_ring__empty.c",
+        "name": "uart_irq_ring/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "uart_register": [
+      {
+        "key": "uart_register__empty.c",
+        "name": "uart_register/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "uart_register__uart0_basic.c",
+        "name": "uart_register/uart0_basic.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "uart_register__uart0_basic.h",
+        "name": "uart_register/uart0_basic.h",
+        "role": "handwrite"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "wwdt_early": [
+      {
+        "key": "wwdt_early__empty.c",
+        "name": "wwdt_early/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "wwdt_early__ti_msp_dl_config.c",
+        "name": "wwdt_early/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "wwdt_early__ti_msp_dl_config.h",
+        "name": "wwdt_early/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "wwdt_early__wwdt_window_mode_periodic_reset.syscfg",
+        "name": "wwdt_early/wwdt_window_mode_periodic_reset.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "wwdt_healthy": [
+      {
+        "key": "wwdt_healthy__empty.c",
+        "name": "wwdt_healthy/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "wwdt_healthy__ti_msp_dl_config.c",
+        "name": "wwdt_healthy/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "wwdt_healthy__ti_msp_dl_config.h",
+        "name": "wwdt_healthy/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "wwdt_healthy__wwdt_window_mode_periodic_reset.syscfg",
+        "name": "wwdt_healthy/wwdt_window_mode_periodic_reset.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ],
+    "wwdt_late": [
+      {
+        "key": "wwdt_late__empty.c",
+        "name": "wwdt_late/empty.c",
+        "role": "handwrite"
+      },
+      {
+        "key": "wwdt_late__ti_msp_dl_config.c",
+        "name": "wwdt_late/ti_msp_dl_config.c",
+        "role": "generated"
+      },
+      {
+        "key": "wwdt_late__ti_msp_dl_config.h",
+        "name": "wwdt_late/ti_msp_dl_config.h",
+        "role": "generated"
+      },
+      {
+        "key": "wwdt_late__wwdt_window_mode_periodic_reset.syscfg",
+        "name": "wwdt_late/wwdt_window_mode_periodic_reset.syscfg",
+        "role": "syscfg"
+      },
+      {
+        "key": "公共__board.c",
+        "name": "公共/board.c",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__board.h",
+        "name": "公共/board.h",
+        "role": "shared_handwrite"
+      },
+      {
+        "key": "公共__mspm0g3507.ld",
+        "name": "公共/mspm0g3507.ld",
+        "role": "reference"
+      },
+      {
+        "key": "公共__startup.c",
+        "name": "公共/startup.c",
+        "role": "reference"
+      }
+    ]
+  }
+}

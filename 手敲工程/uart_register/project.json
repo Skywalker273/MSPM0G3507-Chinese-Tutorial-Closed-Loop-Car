@@ -1,0 +1,8 @@
+{
+  "title": "UART底层：寄存器配置并发送0x55",
+  "sources": [
+    "empty.c",
+    "uart0_basic.c"
+  ],
+  "defines": []
+}

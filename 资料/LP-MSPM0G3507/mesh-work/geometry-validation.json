@@ -1,0 +1,21 @@
+{
+  "boardDimensionsMm": [
+    58.420003,
+    106.553,
+    1.6
+  ],
+  "outlineVertices": 292,
+  "outlineAreaMm2": 6190.21972,
+  "allComponents": 260,
+  "fittedComponents": 202,
+  "bodyCount": 485,
+  "nativeExtrusions": 424,
+  "missingStepEnvelopeCount": 61,
+  "drillHoles": 407,
+  "duplicateDrillHoles": 0,
+  "degenerateBodies": [],
+  "finiteNumbers": true,
+  "targetMcuRef": "MSP1",
+  "debugMcuRef": "XDS1",
+  "limitations": "This verifies source extraction, not full physical mechanical 1:1 detail. Referenced STEP payloads are absent in the official ZIP."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "/assets/ccs-1.png",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/_images/theia_qsg_gettingstarted.png"
+  },
+  {
+    "file": "/assets/ccs-2.png",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/_images/theia_qsg_projectwizard.png"
+  },
+  {
+    "file": "/assets/ccs-3.png",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/_images/theia_qsg_projectwizard_install.png"
+  },
+  {
+    "file": "/assets/ccs-4.png",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/_images/theia_qsg_projectwizard_installdone.png"
+  },
+  {
+    "file": "/assets/ccs-5.png",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/_images/theia_qsg_project.png"
+  },
+  {
+    "file": "/assets/ccs-6.png",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/_images/theia_qsg_sysconfig.png"
+  },
+  {
+    "file": "/assets/ccs-7.png",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/_images/theia_qsg_projectbuild.png"
+  },
+  {
+    "file": "/assets/ccs-8.png",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/_images/theia_qsg_projectdebug.png"
+  },
+  {
+    "file": "/assets/ccs-9.png",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/_images/theia_qsg_tirex_project.png"
+  }
+]

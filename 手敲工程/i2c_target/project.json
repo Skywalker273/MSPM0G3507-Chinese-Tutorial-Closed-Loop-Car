@@ -1,0 +1,12 @@
+{
+  "title": "i2c_target",
+  "sources": [
+    "empty.c",
+    "ti_msp_dl_config.c"
+  ],
+  "defines": [],
+  "officialExample": "i2c_target_rw_multibyte_fifo_poll",
+  "modifications": [
+    "增加中文逐句注释与本地GNU构建；保留TI原始许可证"
+  ]
+}

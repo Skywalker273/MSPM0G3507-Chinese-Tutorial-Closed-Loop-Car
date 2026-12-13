@@ -1,0 +1,13 @@
+{
+  "title": "wwdt_late",
+  "sources": [
+    "empty.c",
+    "ti_msp_dl_config.c"
+  ],
+  "defines": [],
+  "officialExample": "wwdt_window_mode_periodic_reset",
+  "modifications": [
+    "增加中文逐句注释与本地GNU构建；保留TI原始许可证",
+    "timer load=694; healthy load=297; actual LFCLK nominal32768/33Hz"
+  ]
+}

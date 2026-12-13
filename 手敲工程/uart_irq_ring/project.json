@@ -1,0 +1,7 @@
+{
+  "title": "UART中断和64字节环形队列",
+  "sources": [
+    "empty.c"
+  ],
+  "defines": []
+}

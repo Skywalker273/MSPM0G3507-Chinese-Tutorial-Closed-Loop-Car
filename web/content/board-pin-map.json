@@ -1,0 +1,5379 @@
+{
+  "schema": 1,
+  "revision": "MCU098A / Rev A",
+  "coordinateSystem": "[-CADy, height, -CADx] * 0.08",
+  "source": "资料/LP-MSPM0G3507/mesh-work/board-scene.json",
+  "records": [
+    {
+      "name": "PB13",
+      "number": 1,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:35",
+      "locations": [
+        {
+          "id": "J2/J4:35",
+          "label": "J4.35",
+          "ref": "J2/J4",
+          "pad": "35",
+          "padId": 714,
+          "net": "57",
+          "xy": [
+            20.32,
+            -11.3665
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.90932,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.1",
+          "label": "芯片第1脚",
+          "ref": "MSP1",
+          "pad": "1",
+          "padId": 101,
+          "net": "57",
+          "xy": [
+            5.909,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.47272
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.8354170379700073,
+            0.95,
+            -0.5496165687726484
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB14",
+      "number": 2,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J12:3",
+      "locations": [
+        {
+          "id": "J12:3",
+          "label": "J12.3",
+          "ref": "J12",
+          "pad": "3",
+          "padId": 759,
+          "net": "56",
+          "xy": [
+            26.67,
+            -40.5765
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.24612,
+            0.008,
+            -2.1336
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.2",
+          "label": "芯片第2脚",
+          "ref": "MSP1",
+          "pad": "2",
+          "padId": 100,
+          "net": "56",
+          "xy": [
+            5.409001,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.4327201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.8687115915123184,
+            0.95,
+            -0.4953182520078734
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB15",
+      "number": 3,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:17",
+      "locations": [
+        {
+          "id": "J2/J4:17",
+          "label": "J2.17",
+          "ref": "J2/J4",
+          "pad": "17",
+          "padId": 706,
+          "net": "55",
+          "xy": [
+            22.86,
+            -6.2865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.50292,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.3",
+          "label": "芯片第3脚",
+          "ref": "MSP1",
+          "pad": "3",
+          "padId": 99,
+          "net": "55",
+          "xy": [
+            4.909,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.39272
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.9006582401370685,
+            0.95,
+            -0.4345281745447567
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB16",
+      "number": 4,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:11",
+      "locations": [
+        {
+          "id": "J2/J4:11",
+          "label": "J2.11",
+          "ref": "J2/J4",
+          "pad": "11",
+          "padId": 700,
+          "net": "54",
+          "xy": [
+            22.86,
+            -21.5265
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.72212,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.4",
+          "label": "芯片第4脚",
+          "ref": "MSP1",
+          "pad": "4",
+          "padId": 98,
+          "net": "54",
+          "xy": [
+            4.409001,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.3527201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.9301551436008122,
+            0.95,
+            -0.3671667316532812
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA12",
+      "number": 5,
+      "type": "高速 HSIO",
+      "note": "PA12对应J4.32。旧示例README把PA12/PA13重复写到J4_32；原文保留作差异对照。本表按SLAU873E第20页修正。",
+      "defaultTarget": "J2/J4:32",
+      "locations": [
+        {
+          "id": "J2/J4:32",
+          "label": "J4.32",
+          "ref": "J2/J4",
+          "pad": "32",
+          "padId": 711,
+          "net": "167",
+          "xy": [
+            20.32,
+            -18.9865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.51892,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J26:1",
+          "label": "J26.1",
+          "ref": "J26",
+          "pad": "1",
+          "padId": 756,
+          "net": "80",
+          "xy": [
+            10.16,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            -0.8128
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R64（0Ω，Rev A已装）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "80",
+              "b": "167",
+              "ref": "R64",
+              "condition": "经R64（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.5",
+          "label": "芯片第5脚",
+          "ref": "MSP1",
+          "pad": "5",
+          "padId": 97,
+          "net": "167",
+          "xy": [
+            3.908999,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.3127199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.9559601702842986,
+            0.95,
+            -0.293496427286628
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA13",
+      "number": 6,
+      "type": "高速 HSIO",
+      "note": "PA13对应J4.31。旧示例README把PA12/PA13重复写到J4_32；原文保留作差异对照。本表按SLAU873E第20页修正。",
+      "defaultTarget": "J2/J4:31",
+      "locations": [
+        {
+          "id": "J2/J4:31",
+          "label": "J4.31",
+          "ref": "J2/J4",
+          "pad": "31",
+          "padId": 710,
+          "net": "168",
+          "xy": [
+            20.32,
+            -21.5265
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.72212,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J26:3",
+          "label": "J26.3",
+          "ref": "J26",
+          "pad": "3",
+          "padId": 754,
+          "net": "79",
+          "xy": [
+            12.7,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            -1.016
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R65（0Ω，Rev A已装）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "168",
+              "b": "79",
+              "ref": "R65",
+              "condition": "经R65（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.6",
+          "label": "芯片第6脚",
+          "ref": "MSP1",
+          "pad": "6",
+          "padId": 96,
+          "net": "168",
+          "xy": [
+            3.409,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.27272
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.9767880804816746,
+            0.95,
+            -0.21420794996667425
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA14",
+      "number": 7,
+      "type": "高速 HSIO",
+      "note": "",
+      "defaultTarget": "J28:7",
+      "locations": [
+        {
+          "id": "J28:7",
+          "label": "J28.7",
+          "ref": "J28",
+          "pad": "7",
+          "padId": 770,
+          "net": "20",
+          "xy": [
+            0,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            0
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.7",
+          "label": "芯片第7脚",
+          "ref": "MSP1",
+          "pad": "7",
+          "padId": 95,
+          "net": "20",
+          "xy": [
+            2.909001,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.2327201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.991454270085094,
+            0.95,
+            -0.13045470604785908
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA15",
+      "number": 8,
+      "type": "标准 SDIO",
+      "note": "DAC_OUT 与 ADC、OPA、数字功能共享。启用 DAC 输出并连接到 PA15 时，官方不建议在同一脚再施加外部信号，避免输出冲突。",
+      "defaultTarget": "J1/J3:30",
+      "locations": [
+        {
+          "id": "J1/J3:30",
+          "label": "J3.30",
+          "ref": "J1/J3",
+          "pad": "30",
+          "padId": 680,
+          "net": "78",
+          "xy": [
+            -20.32,
+            -21.5265
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.72212,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R55（0Ω，Rev A已装）",
+          "path": [
+            {
+              "a": "78",
+              "b": "19",
+              "ref": "R55",
+              "condition": "经R55（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.8",
+          "label": "芯片第8脚",
+          "ref": "MSP1",
+          "pad": "8",
+          "padId": 94,
+          "net": "19",
+          "xy": [
+            2.408999,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.1927199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.999039558392755,
+            0.95,
+            -0.043817356908068
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA16",
+      "number": 9,
+      "type": "标准 SDIO",
+      "note": "J3.29由J15选择信号：PA16和PA18不是同一个网，核对J15后再测运放输出；PA18还涉及默认BSL启动条件。",
+      "defaultTarget": "MSP1.9",
+      "locations": [
+        {
+          "id": "J1/J3:29",
+          "label": "J3.29",
+          "ref": "J1/J3",
+          "pad": "29",
+          "padId": 681,
+          "net": "77",
+          "xy": [
+            -20.32,
+            -18.9865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.51892,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J15的2–1脚跳帽连接",
+          "path": [
+            {
+              "a": "77",
+              "b": "93",
+              "ref": "J15",
+              "condition": "需确认J15的2–1脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.9",
+          "label": "芯片第9脚",
+          "ref": "MSP1",
+          "pad": "9",
+          "padId": 93,
+          "net": "93",
+          "xy": [
+            1.909001,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.1527201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.999039558392755,
+            0.95,
+            0.04381735690806792
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA17",
+      "number": 10,
+      "type": "带 SHUTDOWN 唤醒",
+      "note": "表6-2 标为 Standard with wake，支持最低功耗 SHUTDOWN 的专用唤醒能力。仍需正确配置，不能仅因接入信号就认为自动唤醒。",
+      "defaultTarget": "J1/J3:28",
+      "locations": [
+        {
+          "id": "J1/J3:28",
+          "label": "J3.28",
+          "ref": "J1/J3",
+          "pad": "28",
+          "padId": 682,
+          "net": "76",
+          "xy": [
+            -20.32,
+            -16.4465
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.31572,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R82（0Ω，Rev A已装）；经R81（0Ω，Rev A已装）",
+          "path": [
+            {
+              "a": "94",
+              "b": "24",
+              "ref": "R82",
+              "condition": "经R82（0Ω，Rev A已装）",
+              "conditional": false
+            },
+            {
+              "a": "24",
+              "b": "76",
+              "ref": "R81",
+              "condition": "经R81（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.10",
+          "label": "芯片第10脚",
+          "ref": "MSP1",
+          "pad": "10",
+          "padId": 92,
+          "net": "94",
+          "xy": [
+            1.408999,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.1127199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.991454270085094,
+            0.95,
+            0.13045470604785905
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA18",
+      "number": 11,
+      "type": "带 SHUTDOWN 唤醒",
+      "note": "默认 BSL 触发脚。GPIO 触发启用且启动检查执行时，启动阶段的有效高电平可能进入 BSL。外接电路必须兼顾上电/复位电平；引脚与极性可通过 NONMAIN 配置修改。不能概括为永远不能接东西。",
+      "defaultTarget": "J1/J3:26",
+      "locations": [
+        {
+          "id": "J1/J3:26",
+          "label": "J3.26",
+          "ref": "J1/J3",
+          "pad": "26",
+          "padId": 684,
+          "net": "125",
+          "xy": [
+            -20.32,
+            -11.3665
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.90932,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R58（0Ω，Rev A已装）",
+          "path": [
+            {
+              "a": "172",
+              "b": "125",
+              "ref": "R58",
+              "condition": "经R58（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J101:18",
+          "label": "J101.18",
+          "ref": "J101",
+          "pad": "18",
+          "padId": 679,
+          "net": "11",
+          "xy": [
+            2.667,
+            12.3825
+          ],
+          "heightMm": 8.2,
+          "anchor": [
+            -0.9906,
+            0.656,
+            -0.21336
+          ],
+          "side": "top",
+          "kind": "header",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R23（0Ω，Rev A已装）；调试器隔离接口，核对跳帽状态",
+          "path": [
+            {
+              "a": "172",
+              "b": "11",
+              "ref": "R23",
+              "condition": "经R23（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J1/J3:29",
+          "label": "J3.29",
+          "ref": "J1/J3",
+          "pad": "29",
+          "padId": 681,
+          "net": "77",
+          "xy": [
+            -20.32,
+            -18.9865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.51892,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J15的2–3脚跳帽连接",
+          "path": [
+            {
+              "a": "77",
+              "b": "172",
+              "ref": "J15",
+              "condition": "需确认J15的2–3脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.11",
+          "label": "芯片第11脚",
+          "ref": "MSP1",
+          "pad": "11",
+          "padId": 91,
+          "net": "172",
+          "xy": [
+            0.909,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.07272
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.9767880804816746,
+            0.95,
+            0.21420794996667422
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA19",
+      "number": 12,
+      "type": "高速 HSIO",
+      "note": "SWDIO 调试数据脚。连接 XDS110 调试时保留其调试用途；重用前规划如何恢复调试连接。J101 13:14 对应 SWDIO。",
+      "defaultTarget": "J101:14",
+      "locations": [
+        {
+          "id": "J101:14",
+          "label": "J101.14",
+          "ref": "J101",
+          "pad": "14",
+          "padId": 677,
+          "net": "75",
+          "xy": [
+            -2.413,
+            12.3825
+          ],
+          "heightMm": 8.2,
+          "anchor": [
+            -0.9906,
+            0.656,
+            0.19304
+          ],
+          "side": "top",
+          "kind": "header",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "调试器隔离接口，核对跳帽状态",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.12",
+          "label": "芯片第12脚",
+          "ref": "MSP1",
+          "pad": "12",
+          "padId": 90,
+          "net": "75",
+          "xy": [
+            0.409001,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            -0.0327201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.9559601702842986,
+            0.95,
+            0.29349642728662795
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA20",
+      "number": 13,
+      "type": "标准 SDIO",
+      "note": "SWCLK 调试时钟脚。调试过程中额外负载或冲突驱动可能影响连接；J101 15:16 对应 SWCLK。",
+      "defaultTarget": "J101:16",
+      "locations": [
+        {
+          "id": "J101:16",
+          "label": "J101.16",
+          "ref": "J101",
+          "pad": "16",
+          "padId": 678,
+          "net": "74",
+          "xy": [
+            0.127,
+            12.3825
+          ],
+          "heightMm": 8.2,
+          "anchor": [
+            -0.9906,
+            0.656,
+            -0.01016
+          ],
+          "side": "top",
+          "kind": "header",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "调试器隔离接口，核对跳帽状态",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.13",
+          "label": "芯片第13脚",
+          "ref": "MSP1",
+          "pad": "13",
+          "padId": 89,
+          "net": "74",
+          "xy": [
+            -0.091001,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            0.0072801
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.9301551436008122,
+            0.95,
+            0.3671667316532811
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB17",
+      "number": 14,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:18",
+      "locations": [
+        {
+          "id": "J2/J4:18",
+          "label": "J2.18",
+          "ref": "J2/J4",
+          "pad": "18",
+          "padId": 707,
+          "net": "8",
+          "xy": [
+            22.86,
+            -3.7465
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.29972,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.14",
+          "label": "芯片第14脚",
+          "ref": "MSP1",
+          "pad": "14",
+          "padId": 88,
+          "net": "8",
+          "xy": [
+            -0.591,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            0.04728
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.9006582401370685,
+            0.95,
+            0.4345281745447567
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB18",
+      "number": 15,
+      "type": "标准 SDIO",
+      "note": "PB18 不是默认 BSL 触发脚，默认是 PA18。PB18 具有 ADC1_5、UART2_RX、SPI0_SCK 等复用；若人为重配 BSL 引脚，须以实际 NONMAIN 配置为准。",
+      "defaultTarget": "J1/J3:25",
+      "locations": [
+        {
+          "id": "J1/J3:25",
+          "label": "J3.25",
+          "ref": "J1/J3",
+          "pad": "25",
+          "padId": 685,
+          "net": "53",
+          "xy": [
+            -20.32,
+            -8.8265
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.70612,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R76（0Ω，Rev A已装）；经R75（0Ω，Rev A已装）",
+          "path": [
+            {
+              "a": "52",
+              "b": "137",
+              "ref": "R76",
+              "condition": "经R76（0Ω，Rev A已装）",
+              "conditional": false
+            },
+            {
+              "a": "137",
+              "b": "53",
+              "ref": "R75",
+              "condition": "经R75（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.15",
+          "label": "芯片第15脚",
+          "ref": "MSP1",
+          "pad": "15",
+          "padId": 87,
+          "net": "52",
+          "xy": [
+            -1.091001,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            0.0872801
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.8687115915123184,
+            0.95,
+            0.4953182520078734
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB19",
+      "number": 16,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J1/J3:23",
+      "locations": [
+        {
+          "id": "J1/J3:23",
+          "label": "J3.23",
+          "ref": "J1/J3",
+          "pad": "23",
+          "padId": 687,
+          "net": "51",
+          "xy": [
+            -20.32,
+            -3.7465
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.29972,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R78（0Ω，Rev A已装）；经R77（0Ω，Rev A已装）",
+          "path": [
+            {
+              "a": "96",
+              "b": "134",
+              "ref": "R78",
+              "condition": "经R78（0Ω，Rev A已装）",
+              "conditional": false
+            },
+            {
+              "a": "134",
+              "b": "51",
+              "ref": "R77",
+              "condition": "经R77（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.16",
+          "label": "芯片第16脚",
+          "ref": "MSP1",
+          "pad": "16",
+          "padId": 86,
+          "net": "96",
+          "xy": [
+            -1.591,
+            -6.987301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.5589841,
+            0.016,
+            0.12728
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.8354170379700073,
+            0.95,
+            0.5496165687726484
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA21",
+      "number": 17,
+      "type": "标准 SDIO",
+      "note": "保留VREF−与板载接地条件；不要将其他网络的焊孔当作默认直通。",
+      "defaultTarget": "MSP1.17",
+      "locations": [
+        {
+          "id": "J28:8",
+          "label": "J28.8",
+          "ref": "J28",
+          "pad": "8",
+          "padId": 766,
+          "net": "14",
+          "xy": [
+            0,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            0
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R20（0Ω，Rev A未焊，须确认装配）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "14",
+              "b": "18",
+              "ref": "R20",
+              "condition": "经R20（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.17",
+          "label": "芯片第17脚",
+          "ref": "MSP1",
+          "pad": "17",
+          "padId": 69,
+          "net": "18",
+          "xy": [
+            -3.540999,
+            -8.9373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.714984,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.5496165687726484,
+            0.95,
+            0.8354170379700073
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA22",
+      "number": 18,
+      "type": "标准 SDIO",
+      "note": "OPA0_OUT / GPAMP_OUT 复用；官方板光传感器相关电路通过 J16 接入。测外部信号前核对 J16。",
+      "defaultTarget": "J1/J3:24",
+      "locations": [
+        {
+          "id": "J1/J3:24",
+          "label": "J3.24",
+          "ref": "J1/J3",
+          "pad": "24",
+          "padId": 686,
+          "net": "73",
+          "xy": [
+            -20.32,
+            -6.2865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.50292,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R84（0Ω，Rev A已装）；经R83（0Ω，Rev A已装）",
+          "path": [
+            {
+              "a": "162",
+              "b": "135",
+              "ref": "R84",
+              "condition": "经R84（0Ω，Rev A已装）",
+              "conditional": false
+            },
+            {
+              "a": "135",
+              "b": "73",
+              "ref": "R83",
+              "condition": "经R83（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J1/J3:26",
+          "label": "J3.26",
+          "ref": "J1/J3",
+          "pad": "26",
+          "padId": 684,
+          "net": "125",
+          "xy": [
+            -20.32,
+            -11.3665
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.90932,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R61（0Ω，Rev A未焊，须确认装配）；经R58（0Ω，Rev A已装）",
+          "path": [
+            {
+              "a": "172",
+              "b": "162",
+              "ref": "R61",
+              "condition": "经R61（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            },
+            {
+              "a": "172",
+              "b": "125",
+              "ref": "R58",
+              "condition": "经R58（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J1/J3:29",
+          "label": "J3.29",
+          "ref": "J1/J3",
+          "pad": "29",
+          "padId": 681,
+          "net": "77",
+          "xy": [
+            -20.32,
+            -18.9865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.51892,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R61（0Ω，Rev A未焊，须确认装配）；需确认J15的2–3脚跳帽连接",
+          "path": [
+            {
+              "a": "172",
+              "b": "162",
+              "ref": "R61",
+              "condition": "经R61（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            },
+            {
+              "a": "77",
+              "b": "172",
+              "ref": "J15",
+              "condition": "需确认J15的2–3脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J101:18",
+          "label": "J101.18",
+          "ref": "J101",
+          "pad": "18",
+          "padId": 679,
+          "net": "11",
+          "xy": [
+            2.667,
+            12.3825
+          ],
+          "heightMm": 8.2,
+          "anchor": [
+            -0.9906,
+            0.656,
+            -0.21336
+          ],
+          "side": "top",
+          "kind": "header",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R61（0Ω，Rev A未焊，须确认装配）；经R23（0Ω，Rev A已装）；调试器隔离接口，核对跳帽状态",
+          "path": [
+            {
+              "a": "172",
+              "b": "162",
+              "ref": "R61",
+              "condition": "经R61（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            },
+            {
+              "a": "172",
+              "b": "11",
+              "ref": "R23",
+              "condition": "经R23（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.18",
+          "label": "芯片第18脚",
+          "ref": "MSP1",
+          "pad": "18",
+          "padId": 68,
+          "net": "162",
+          "xy": [
+            -3.540999,
+            -9.437299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.7549839,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.4953182520078734,
+            0.95,
+            0.8687115915123181
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB20",
+      "number": 19,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:36",
+      "locations": [
+        {
+          "id": "J2/J4:36",
+          "label": "J4.36",
+          "ref": "J2/J4",
+          "pad": "36",
+          "padId": 715,
+          "net": "95",
+          "xy": [
+            20.32,
+            -8.8265
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.70612,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.19",
+          "label": "芯片第19脚",
+          "ref": "MSP1",
+          "pad": "19",
+          "padId": 67,
+          "net": "95",
+          "xy": [
+            -3.540999,
+            -9.9373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.794984,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.4345281745447567,
+            0.95,
+            0.9006582401370685
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB21",
+      "number": 20,
+      "type": "标准 SDIO",
+      "note": "官方示例将 PB21 接 S2 按键到 GND，使用内部上拉；按下为低。不要把它按下时的低电平误认为输入故障。",
+      "defaultTarget": "J27:4",
+      "locations": [
+        {
+          "id": "J27:4",
+          "label": "J27.4",
+          "ref": "J27",
+          "pad": "4",
+          "padId": 784,
+          "net": "50",
+          "xy": [
+            -7.62,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            0.6096
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.20",
+          "label": "芯片第20脚",
+          "ref": "MSP1",
+          "pad": "20",
+          "padId": 66,
+          "net": "50",
+          "xy": [
+            -3.540999,
+            -10.437299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.8349839,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.36716673165328134,
+            0.95,
+            0.9301551436008122
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB22",
+      "number": 21,
+      "type": "标准 SDIO",
+      "note": "通过 J5 接 RGB 蓝色通道；作为其他功能使用时核对 LED 负载与 J5。",
+      "defaultTarget": "J27:5",
+      "locations": [
+        {
+          "id": "J27:5",
+          "label": "J27.5",
+          "ref": "J27",
+          "pad": "5",
+          "padId": 789,
+          "net": "49",
+          "xy": [
+            -10.16,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            0.8128
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.21",
+          "label": "芯片第21脚",
+          "ref": "MSP1",
+          "pad": "21",
+          "padId": 65,
+          "net": "49",
+          "xy": [
+            -3.540999,
+            -10.937301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.8749841,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.2934964272866281,
+            0.95,
+            0.9559601702842986
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB23",
+      "number": 22,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J27:6",
+      "locations": [
+        {
+          "id": "J27:6",
+          "label": "J27.6",
+          "ref": "J27",
+          "pad": "6",
+          "padId": 785,
+          "net": "15",
+          "xy": [
+            -10.16,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            0.8128
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J1/J3:3",
+          "label": "J1.3",
+          "ref": "J1/J3",
+          "pad": "3",
+          "padId": 697,
+          "net": "83",
+          "xy": [
+            -22.86,
+            -3.7465
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.29972,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J14的2–1脚跳帽连接",
+          "path": [
+            {
+              "a": "83",
+              "b": "15",
+              "ref": "J14",
+              "condition": "需确认J14的2–1脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.22",
+          "label": "芯片第22脚",
+          "ref": "MSP1",
+          "pad": "22",
+          "padId": 64,
+          "net": "15",
+          "xy": [
+            -3.540999,
+            -11.4373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.914984,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.21420794996667425,
+            0.95,
+            0.9767880804816746
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB24",
+      "number": 23,
+      "type": "标准 SDIO",
+      "note": "J9 默认将 PB24 接热敏电阻电路。读外部模拟量时先隔离或核对这个信号来源。",
+      "defaultTarget": "J1/J3:6",
+      "locations": [
+        {
+          "id": "J1/J3:6",
+          "label": "J1.6",
+          "ref": "J1/J3",
+          "pad": "6",
+          "padId": 694,
+          "net": "163",
+          "xy": [
+            -22.86,
+            -11.3665
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.90932,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.23",
+          "label": "芯片第23脚",
+          "ref": "MSP1",
+          "pad": "23",
+          "padId": 63,
+          "net": "163",
+          "xy": [
+            -3.540999,
+            -11.937299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.9549839,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.13045470604785925,
+            0.95,
+            0.991454270085094
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA23",
+      "number": 24,
+      "type": "标准 SDIO",
+      "note": "保留VREF+去耦；经未焊电阻的出口不是默认直通。",
+      "defaultTarget": "MSP1.24",
+      "locations": [
+        {
+          "id": "J28:10",
+          "label": "J28.10",
+          "ref": "J28",
+          "pad": "10",
+          "padId": 767,
+          "net": "13",
+          "xy": [
+            -2.54,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            0.2032
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R22（0Ω，Rev A未焊，须确认装配）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "17",
+              "b": "13",
+              "ref": "R22",
+              "condition": "经R22（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.24",
+          "label": "芯片第24脚",
+          "ref": "MSP1",
+          "pad": "24",
+          "padId": 62,
+          "net": "17",
+          "xy": [
+            -3.540999,
+            -12.4373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.994984,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.04381753184168287,
+            0.95,
+            0.999039550720242
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA24",
+      "number": 25,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J1/J3:27",
+      "locations": [
+        {
+          "id": "J1/J3:27",
+          "label": "J3.27",
+          "ref": "J1/J3",
+          "pad": "27",
+          "padId": 683,
+          "net": "72",
+          "xy": [
+            -20.32,
+            -13.9065
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.11252,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R80（0Ω，Rev A已装）；经R79（0Ω，Rev A已装）",
+          "path": [
+            {
+              "a": "97",
+              "b": "136",
+              "ref": "R80",
+              "condition": "经R80（0Ω，Rev A已装）",
+              "conditional": false
+            },
+            {
+              "a": "136",
+              "b": "72",
+              "ref": "R79",
+              "condition": "经R79（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.25",
+          "label": "芯片第25脚",
+          "ref": "MSP1",
+          "pad": "25",
+          "padId": 61,
+          "net": "97",
+          "xy": [
+            -3.540999,
+            -12.9373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.034984,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.04381753184168287,
+            0.95,
+            0.999039550720242
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA25",
+      "number": 26,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J1/J3:2",
+      "locations": [
+        {
+          "id": "J1/J3:2",
+          "label": "J1.2",
+          "ref": "J1/J3",
+          "pad": "2",
+          "padId": 698,
+          "net": "164",
+          "xy": [
+            -22.86,
+            -1.2065
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.09652,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.26",
+          "label": "芯片第26脚",
+          "ref": "MSP1",
+          "pad": "26",
+          "padId": 60,
+          "net": "164",
+          "xy": [
+            -3.540999,
+            -13.437301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.0749841,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.13045470604785891,
+            0.95,
+            0.991454270085094
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB25",
+      "number": 27,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "MSP1.27",
+      "locations": [
+        {
+          "id": "J27:7",
+          "label": "J27.7",
+          "ref": "J27",
+          "pad": "7",
+          "padId": 790,
+          "net": "48",
+          "xy": [
+            -12.7,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            1.016
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "经R74（0Ω，Rev A未焊，须确认装配）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "47",
+              "b": "48",
+              "ref": "R74",
+              "condition": "经R74（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.27",
+          "label": "芯片第27脚",
+          "ref": "MSP1",
+          "pad": "27",
+          "padId": 59,
+          "net": "47",
+          "xy": [
+            -3.540999,
+            -13.9373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.114984,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.21420794996667425,
+            0.95,
+            0.9767880804816746
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB26",
+      "number": 28,
+      "type": "标准 SDIO",
+      "note": "通过 J6 接 RGB 红色通道。复用其他外设时核对 LED 和跳线。",
+      "defaultTarget": "J27:8",
+      "locations": [
+        {
+          "id": "J27:8",
+          "label": "J27.8",
+          "ref": "J27",
+          "pad": "8",
+          "padId": 786,
+          "net": "46",
+          "xy": [
+            -12.7,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            1.016
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.28",
+          "label": "芯片第28脚",
+          "ref": "MSP1",
+          "pad": "28",
+          "padId": 58,
+          "net": "46",
+          "xy": [
+            -3.540999,
+            -14.437299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.1549839,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.2934964272866278,
+            0.95,
+            0.9559601702842986
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB27",
+      "number": 29,
+      "type": "标准 SDIO",
+      "note": "通过 J7 接 RGB 绿色通道。复用其他外设时核对 LED 和跳线。",
+      "defaultTarget": "J27:10",
+      "locations": [
+        {
+          "id": "J27:10",
+          "label": "J27.10",
+          "ref": "J27",
+          "pad": "10",
+          "padId": 787,
+          "net": "45",
+          "xy": [
+            -15.24,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            1.2192
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.29",
+          "label": "芯片第29脚",
+          "ref": "MSP1",
+          "pad": "29",
+          "padId": 57,
+          "net": "45",
+          "xy": [
+            -3.540999,
+            -14.937301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.1949841,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.36716673165328106,
+            0.95,
+            0.9301551436008122
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA26",
+      "number": 30,
+      "type": "标准 SDIO",
+      "note": "光传感器相关电路通过 J18 接到 OPA0_IN0+。该脚也可复用 CAN_TX；换用途时核对 J18 和模拟配置。",
+      "defaultTarget": "J1/J3:5",
+      "locations": [
+        {
+          "id": "J1/J3:5",
+          "label": "J1.5",
+          "ref": "J1/J3",
+          "pad": "5",
+          "padId": 695,
+          "net": "166",
+          "xy": [
+            -22.86,
+            -8.8265
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.70612,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.30",
+          "label": "芯片第30脚",
+          "ref": "MSP1",
+          "pad": "30",
+          "padId": 56,
+          "net": "166",
+          "xy": [
+            -3.540999,
+            -15.4373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.234984,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.4345281745447567,
+            0.95,
+            0.9006582401370685
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA27",
+      "number": 31,
+      "type": "标准 SDIO",
+      "note": "光传感器相关电路通过 J17 接到 OPA0_IN0-。该脚也可复用 CAN_RX；换用途时核对 J17 和模拟配置。",
+      "defaultTarget": "J1/J3:8",
+      "locations": [
+        {
+          "id": "J1/J3:8",
+          "label": "J1.8",
+          "ref": "J1/J3",
+          "pad": "8",
+          "padId": 692,
+          "net": "165",
+          "xy": [
+            -22.86,
+            -16.4465
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.31572,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.31",
+          "label": "芯片第31脚",
+          "ref": "MSP1",
+          "pad": "31",
+          "padId": 55,
+          "net": "165",
+          "xy": [
+            -3.540999,
+            -15.937301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.2749841,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.49531825200787327,
+            0.95,
+            0.8687115915123184
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "VCORE",
+      "number": 32,
+      "type": "电源/复位",
+      "note": "专用内核去耦节点，不作为外部供电输出。",
+      "defaultTarget": "MSP1.32",
+      "locations": [
+        {
+          "id": "MSP1.32",
+          "label": "芯片第32脚",
+          "ref": "MSP1",
+          "pad": "32",
+          "padId": 54,
+          "net": "140",
+          "xy": [
+            -3.540999,
+            -16.4373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.314984,
+            0.016,
+            0.2832799
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.5496165687726484,
+            0.95,
+            0.8354170379700073
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA0",
+      "number": 33,
+      "type": "开漏 ODIO",
+      "note": "5V 容忍开漏 IO；输出高需要外部上拉。作为 UART TX 时也需要上拉。板载 J19 选择上拉电压，J4 接红色 LED1；先保持本课程 3.3V 上拉。",
+      "defaultTarget": "MSP1.33",
+      "locations": [
+        {
+          "id": "MSP1.33",
+          "label": "芯片第33脚",
+          "ref": "MSP1",
+          "pad": "33",
+          "padId": 85,
+          "net": "92",
+          "xy": [
+            -1.591,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            0.12728
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.8354170379700071,
+            0.95,
+            0.5496165687726485
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA1",
+      "number": 34,
+      "type": "开漏 ODIO",
+      "note": "5V 容忍开漏 IO；输出高需要外部上拉。板载 J20 选择上拉电压。不要以为该脚能像推挽输出一样主动拉高。",
+      "defaultTarget": "MSP1.34",
+      "locations": [
+        {
+          "id": "MSP1.34",
+          "label": "芯片第34脚",
+          "ref": "MSP1",
+          "pad": "34",
+          "padId": 84,
+          "net": "91",
+          "xy": [
+            -1.091001,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            0.0872801
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.8687115915123181,
+            0.95,
+            0.4953182520078734
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA28",
+      "number": 35,
+      "type": "高驱动 HDIO",
+      "note": "DRV=1高驱动配置时，官方要求串联电阻限制信号边沿速率。表中20mA等电流条件带有VDD/DRV/输出电平要求，不能当成任意负载的供电额定值。",
+      "defaultTarget": "J2/J4:38",
+      "locations": [
+        {
+          "id": "J2/J4:38",
+          "label": "J4.38",
+          "ref": "J2/J4",
+          "pad": "38",
+          "padId": 717,
+          "net": "71",
+          "xy": [
+            20.32,
+            -3.7465
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.29972,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.35",
+          "label": "芯片第35脚",
+          "ref": "MSP1",
+          "pad": "35",
+          "padId": 83,
+          "net": "71",
+          "xy": [
+            -0.591,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            0.04728
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.9006582401370685,
+            0.95,
+            0.4345281745447568
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA29",
+      "number": 36,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J12:1",
+      "locations": [
+        {
+          "id": "J12:1",
+          "label": "J12.1",
+          "ref": "J12",
+          "pad": "1",
+          "padId": 761,
+          "net": "70",
+          "xy": [
+            26.67,
+            -45.6565
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.65252,
+            0.008,
+            -2.1336
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.36",
+          "label": "芯片第36脚",
+          "ref": "MSP1",
+          "pad": "36",
+          "padId": 82,
+          "net": "70",
+          "xy": [
+            -0.091001,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            0.0072801
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.9301551436008122,
+            0.95,
+            0.36716673165328123
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA30",
+      "number": 37,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J12:2",
+      "locations": [
+        {
+          "id": "J12:2",
+          "label": "J12.2",
+          "ref": "J12",
+          "pad": "2",
+          "padId": 760,
+          "net": "69",
+          "xy": [
+            26.67,
+            -43.1165
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.44932,
+            0.008,
+            -2.1336
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.37",
+          "label": "芯片第37脚",
+          "ref": "MSP1",
+          "pad": "37",
+          "padId": 81,
+          "net": "69",
+          "xy": [
+            0.409001,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.0327201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.9559601702842985,
+            0.95,
+            0.29349642728662806
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "NRST",
+      "number": 38,
+      "type": "电源/复位",
+      "note": "低有效复位。芯片启动要求 NRST 拉高至 VDD。复位信号和 BSL 触发信号共同影响启动过程。",
+      "defaultTarget": "J2/J4:16",
+      "locations": [
+        {
+          "id": "J2/J4:16",
+          "label": "J2.16",
+          "ref": "J2/J4",
+          "pad": "16",
+          "padId": 705,
+          "net": "181",
+          "xy": [
+            22.86,
+            -8.8265
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.70612,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J101:12",
+          "label": "J101.12",
+          "ref": "J101",
+          "pad": "12",
+          "padId": 676,
+          "net": "181",
+          "xy": [
+            -4.953,
+            12.3825
+          ],
+          "heightMm": 8.2,
+          "anchor": [
+            -0.9906,
+            0.656,
+            0.39624
+          ],
+          "side": "top",
+          "kind": "header",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "调试器隔离接口，核对跳帽状态",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.38",
+          "label": "芯片第38脚",
+          "ref": "MSP1",
+          "pad": "38",
+          "padId": 80,
+          "net": "181",
+          "xy": [
+            0.909,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.07272
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.9767880804816746,
+            0.95,
+            0.21420794996667428
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA31",
+      "number": 39,
+      "type": "高驱动 HDIO",
+      "note": "DRV=1高驱动配置时，官方要求串联电阻限制信号边沿速率。表中20mA等电流条件带有VDD/DRV/输出电平要求，不能当成任意负载的供电额定值。",
+      "defaultTarget": "J2/J4:37",
+      "locations": [
+        {
+          "id": "J2/J4:37",
+          "label": "J4.37",
+          "ref": "J2/J4",
+          "pad": "37",
+          "padId": 716,
+          "net": "68",
+          "xy": [
+            20.32,
+            -6.2865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.50292,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.39",
+          "label": "芯片第39脚",
+          "ref": "MSP1",
+          "pad": "39",
+          "padId": 79,
+          "net": "68",
+          "xy": [
+            1.408999,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.1127199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.991454270085094,
+            0.95,
+            0.13045470604785908
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "VDD",
+      "number": 40,
+      "type": "电源/复位",
+      "note": "芯片推荐供电 1.62–3.6V；官方板外部 3.3V 电源接入要求另见板卡手册。USB 的 5V 与芯片 VDD 不是同一电源节点。",
+      "defaultTarget": "J1/J3:1",
+      "locations": [
+        {
+          "id": "J1/J3:1",
+          "label": "J1.1",
+          "ref": "J1/J3",
+          "pad": "1",
+          "padId": 699,
+          "net": "174",
+          "xy": [
+            -22.86,
+            1.3335
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            -0.10668,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J101:6",
+          "label": "J101.6",
+          "ref": "J101",
+          "pad": "6",
+          "padId": 673,
+          "net": "174",
+          "xy": [
+            -12.573,
+            12.3825
+          ],
+          "heightMm": 8.2,
+          "anchor": [
+            -0.9906,
+            0.656,
+            1.00584
+          ],
+          "side": "top",
+          "kind": "header",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "调试器隔离接口，核对跳帽状态",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J12:4",
+          "label": "J12.4",
+          "ref": "J12",
+          "pad": "4",
+          "padId": 758,
+          "net": "174",
+          "xy": [
+            26.67,
+            -38.0365
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.04292,
+            0.008,
+            -2.1336
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.40",
+          "label": "芯片第40脚",
+          "ref": "MSP1",
+          "pad": "40",
+          "padId": 78,
+          "net": "174",
+          "xy": [
+            1.909001,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.1527201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.999039558392755,
+            0.95,
+            0.043817356908067935
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "VSS",
+      "number": 41,
+      "type": "电源/复位",
+      "note": "芯片地。外部信号电平必须以适当的共同地参考判断；核对电源与信号连接图。",
+      "defaultTarget": "J2/J4:20",
+      "locations": [
+        {
+          "id": "J2/J4:20",
+          "label": "J2.20",
+          "ref": "J2/J4",
+          "pad": "20",
+          "padId": 709,
+          "net": "175",
+          "xy": [
+            22.86,
+            1.3335
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            -0.10668,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J1/J3:22",
+          "label": "J3.22",
+          "ref": "J1/J3",
+          "pad": "22",
+          "padId": 688,
+          "net": "175",
+          "xy": [
+            -20.32,
+            -1.2065
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.09652,
+            -0.8112,
+            1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J101:2",
+          "label": "J101.2",
+          "ref": "J101",
+          "pad": "2",
+          "padId": 671,
+          "net": "175",
+          "xy": [
+            -17.653,
+            12.3825
+          ],
+          "heightMm": 8.2,
+          "anchor": [
+            -0.9906,
+            0.656,
+            1.41224
+          ],
+          "side": "top",
+          "kind": "header",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "调试器隔离接口，核对跳帽状态",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J12:5",
+          "label": "J12.5",
+          "ref": "J12",
+          "pad": "5",
+          "padId": 757,
+          "net": "175",
+          "xy": [
+            26.67,
+            -35.4965
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            2.83972,
+            0.008,
+            -2.1336
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J26:2",
+          "label": "J26.2",
+          "ref": "J26",
+          "pad": "2",
+          "padId": 755,
+          "net": "175",
+          "xy": [
+            10.16,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            -0.8128
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J26:4",
+          "label": "J26.4",
+          "ref": "J26",
+          "pad": "4",
+          "padId": 753,
+          "net": "175",
+          "xy": [
+            12.7,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            -1.016
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.41",
+          "label": "芯片第41脚",
+          "ref": "MSP1",
+          "pad": "41",
+          "padId": 77,
+          "net": "175",
+          "xy": [
+            2.408999,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.1927199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.999039558392755,
+            0.95,
+            -0.04381735690806801
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA2",
+      "number": 42,
+      "type": "标准 SDIO",
+      "note": "ROSC 用于频率校正回路 FCL 的外部参考电阻。未使用 FCL 时可以作数字 IO；使用前核对时钟方案和板上参考电阻连接。",
+      "defaultTarget": "MSP1.42",
+      "locations": [
+        {
+          "id": "J28:1",
+          "label": "J28.1",
+          "ref": "J28",
+          "pad": "1",
+          "padId": 762,
+          "net": "90",
+          "xy": [
+            7.62,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            -0.6096
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R9（0Ω，Rev A未焊，须确认装配）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "89",
+              "b": "90",
+              "ref": "R9",
+              "condition": "经R9（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.42",
+          "label": "芯片第42脚",
+          "ref": "MSP1",
+          "pad": "42",
+          "padId": 76,
+          "net": "89",
+          "xy": [
+            2.909001,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.2327201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.991454270085094,
+            0.95,
+            -0.1304547060478591
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA3",
+      "number": 43,
+      "type": "标准 SDIO",
+      "note": "LFXIN 复用。板载低频晶体电路会占用相关脚；启用 LFXT 时按官方晶体连接使用，不能同时接入相冲突的普通信号。",
+      "defaultTarget": "MSP1.43",
+      "locations": [
+        {
+          "id": "J28:2",
+          "label": "J28.2",
+          "ref": "J28",
+          "pad": "2",
+          "padId": 763,
+          "net": "88",
+          "xy": [
+            7.62,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            -0.6096
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R10（0Ω，Rev A未焊，须确认装配）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "142",
+              "b": "88",
+              "ref": "R10",
+              "condition": "经R10（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.43",
+          "label": "芯片第43脚",
+          "ref": "MSP1",
+          "pad": "43",
+          "padId": 75,
+          "net": "142",
+          "xy": [
+            3.409,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.27272
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.9767880804816746,
+            0.95,
+            -0.21420794996667433
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA4",
+      "number": 44,
+      "type": "标准 SDIO",
+      "note": "LFXOUT / LFCLK_IN 复用。使用低频晶体或外部时钟时先核对信号方向和板上电路。",
+      "defaultTarget": "MSP1.44",
+      "locations": [
+        {
+          "id": "J28:3",
+          "label": "J28.3",
+          "ref": "J28",
+          "pad": "3",
+          "padId": 768,
+          "net": "87",
+          "xy": [
+            5.08,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            -0.4064
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R11（0Ω，Rev A未焊，须确认装配）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "141",
+              "b": "87",
+              "ref": "R11",
+              "condition": "经R11（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.44",
+          "label": "芯片第44脚",
+          "ref": "MSP1",
+          "pad": "44",
+          "padId": 74,
+          "net": "141",
+          "xy": [
+            3.908999,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.3127199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.9559601702842985,
+            0.95,
+            -0.2934964272866281
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA5",
+      "number": 45,
+      "type": "标准 SDIO",
+      "note": "HFXIN 复用。官方 MCAN 示例可能使用板载高频晶体；先查 SysConfig 时钟源与晶体电路。",
+      "defaultTarget": "MSP1.45",
+      "locations": [
+        {
+          "id": "J28:4",
+          "label": "J28.4",
+          "ref": "J28",
+          "pad": "4",
+          "padId": 764,
+          "net": "86",
+          "xy": [
+            5.08,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            -0.4064
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R15（0Ω，Rev A未焊，须确认装配）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "153",
+              "b": "86",
+              "ref": "R15",
+              "condition": "经R15（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.45",
+          "label": "芯片第45脚",
+          "ref": "MSP1",
+          "pad": "45",
+          "padId": 73,
+          "net": "153",
+          "xy": [
+            4.409001,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.3527201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.9301551436008122,
+            0.95,
+            -0.3671667316532813
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA6",
+      "number": 46,
+      "type": "标准 SDIO",
+      "note": "HFXOUT / HFCLK_IN 复用。晶体输出与外部数字时钟输入是不同用法，按所选时钟模式核对。",
+      "defaultTarget": "MSP1.46",
+      "locations": [
+        {
+          "id": "J28:5",
+          "label": "J28.5",
+          "ref": "J28",
+          "pad": "5",
+          "padId": 769,
+          "net": "85",
+          "xy": [
+            2.54,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            -0.2032
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "经R17（0Ω，Rev A未焊，须确认装配）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "152",
+              "b": "85",
+              "ref": "R17",
+              "condition": "经R17（0Ω，Rev A未焊，须确认装配）",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.46",
+          "label": "芯片第46脚",
+          "ref": "MSP1",
+          "pad": "46",
+          "padId": 72,
+          "net": "152",
+          "xy": [
+            4.909,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.39272
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.9006582401370685,
+            0.95,
+            -0.4345281745447568
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB0",
+      "number": 47,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:12",
+      "locations": [
+        {
+          "id": "J2/J4:12",
+          "label": "J2.12",
+          "ref": "J2/J4",
+          "pad": "12",
+          "padId": 701,
+          "net": "67",
+          "xy": [
+            22.86,
+            -18.9865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.51892,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.47",
+          "label": "芯片第47脚",
+          "ref": "MSP1",
+          "pad": "47",
+          "padId": 71,
+          "net": "67",
+          "xy": [
+            5.409001,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.4327201
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.8687115915123181,
+            0.95,
+            -0.4953182520078734
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB1",
+      "number": 48,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:39",
+      "locations": [
+        {
+          "id": "J2/J4:39",
+          "label": "J4.39",
+          "ref": "J2/J4",
+          "pad": "39",
+          "padId": 718,
+          "net": "66",
+          "xy": [
+            20.32,
+            -1.2065
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.09652,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.48",
+          "label": "芯片第48脚",
+          "ref": "MSP1",
+          "pad": "48",
+          "padId": 70,
+          "net": "66",
+          "xy": [
+            5.909,
+            -18.387299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.4709839,
+            0.016,
+            -0.47272
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.8354170379700071,
+            0.95,
+            -0.5496165687726485
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA7",
+      "number": 49,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J28:6",
+      "locations": [
+        {
+          "id": "J28:6",
+          "label": "J28.6",
+          "ref": "J28",
+          "pad": "6",
+          "padId": 765,
+          "net": "22",
+          "xy": [
+            2.54,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            -0.2032
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.49",
+          "label": "芯片第49脚",
+          "ref": "MSP1",
+          "pad": "49",
+          "padId": 53,
+          "net": "22",
+          "xy": [
+            7.858999,
+            -16.4373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.314984,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.5496165687726484,
+            0.95,
+            -0.8354170379700073
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB2",
+      "number": 50,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J1/J3:9",
+      "locations": [
+        {
+          "id": "J1/J3:9",
+          "label": "J1.9",
+          "ref": "J1/J3",
+          "pad": "9",
+          "padId": 691,
+          "net": "149",
+          "xy": [
+            -22.86,
+            -18.9865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.51892,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.50",
+          "label": "芯片第50脚",
+          "ref": "MSP1",
+          "pad": "50",
+          "padId": 52,
+          "net": "149",
+          "xy": [
+            7.858999,
+            -15.937301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.2749841,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.49531825200787327,
+            0.95,
+            -0.8687115915123184
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB3",
+      "number": 51,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J1/J3:10",
+      "locations": [
+        {
+          "id": "J1/J3:10",
+          "label": "J1.10",
+          "ref": "J1/J3",
+          "pad": "10",
+          "padId": 690,
+          "net": "148",
+          "xy": [
+            -22.86,
+            -21.5265
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.72212,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.51",
+          "label": "芯片第51脚",
+          "ref": "MSP1",
+          "pad": "51",
+          "padId": 51,
+          "net": "148",
+          "xy": [
+            7.858999,
+            -15.4373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.234984,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.4345281745447567,
+            0.95,
+            -0.9006582401370685
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB4",
+      "number": 52,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:40",
+      "locations": [
+        {
+          "id": "J2/J4:40",
+          "label": "J4.40",
+          "ref": "J2/J4",
+          "pad": "40",
+          "padId": 719,
+          "net": "65",
+          "xy": [
+            20.32,
+            1.3335
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            -0.10668,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.52",
+          "label": "芯片第52脚",
+          "ref": "MSP1",
+          "pad": "52",
+          "padId": 50,
+          "net": "65",
+          "xy": [
+            7.858999,
+            -14.937301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.1949841,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.36716673165328106,
+            0.95,
+            -0.9301551436008122
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB5",
+      "number": 53,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J27:1",
+      "locations": [
+        {
+          "id": "J27:1",
+          "label": "J27.1",
+          "ref": "J27",
+          "pad": "1",
+          "padId": 782,
+          "net": "64",
+          "xy": [
+            -5.08,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            0.4064
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.53",
+          "label": "芯片第53脚",
+          "ref": "MSP1",
+          "pad": "53",
+          "padId": 49,
+          "net": "64",
+          "xy": [
+            7.858999,
+            -14.437299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.1549839,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.2934964272866278,
+            0.95,
+            -0.9559601702842986
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA8",
+      "number": 54,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J1/J3:4",
+      "locations": [
+        {
+          "id": "J1/J3:4",
+          "label": "J1.4",
+          "ref": "J1/J3",
+          "pad": "4",
+          "padId": 696,
+          "net": "84",
+          "xy": [
+            -22.86,
+            -6.2865
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.50292,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.54",
+          "label": "芯片第54脚",
+          "ref": "MSP1",
+          "pad": "54",
+          "padId": 48,
+          "net": "84",
+          "xy": [
+            7.858999,
+            -13.9373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.114984,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.21420794996667425,
+            0.95,
+            -0.9767880804816746
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA9",
+      "number": 55,
+      "type": "高速 HSIO",
+      "note": "",
+      "defaultTarget": "MSP1.55",
+      "locations": [
+        {
+          "id": "J1/J3:3",
+          "label": "J1.3",
+          "ref": "J1/J3",
+          "pad": "3",
+          "padId": 697,
+          "net": "83",
+          "xy": [
+            -22.86,
+            -3.7465
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.29972,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J14的2–3脚跳帽连接",
+          "path": [
+            {
+              "a": "83",
+              "b": "21",
+              "ref": "J14",
+              "condition": "需确认J14的2–3脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J27:6",
+          "label": "J27.6",
+          "ref": "J27",
+          "pad": "6",
+          "padId": 785,
+          "net": "15",
+          "xy": [
+            -10.16,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            0.8128
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J14的2–3脚跳帽连接；需确认J14的2–1脚跳帽连接；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "83",
+              "b": "21",
+              "ref": "J14",
+              "condition": "需确认J14的2–3脚跳帽连接",
+              "conditional": true
+            },
+            {
+              "a": "83",
+              "b": "15",
+              "ref": "J14",
+              "condition": "需确认J14的2–1脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.55",
+          "label": "芯片第55脚",
+          "ref": "MSP1",
+          "pad": "55",
+          "padId": 47,
+          "net": "21",
+          "xy": [
+            7.858999,
+            -13.437301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.0749841,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.13045470604785891,
+            0.95,
+            -0.991454270085094
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA10",
+      "number": 56,
+      "type": "高驱动 HDIO",
+      "note": "默认 BSL UART_TX，也是板载 XDS110 回传串口 TX。J21 1:2 选 XDS 通路；重用时先核对 J21、J101 和外部线路。",
+      "defaultTarget": "MSP1.56",
+      "locations": [
+        {
+          "id": "J2/J4:34",
+          "label": "J4.34",
+          "ref": "J2/J4",
+          "pad": "34",
+          "padId": 713,
+          "net": "7",
+          "xy": [
+            20.32,
+            -13.9065
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.11252,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J21的2–3脚跳帽连接",
+          "path": [
+            {
+              "a": "169",
+              "b": "7",
+              "ref": "J21",
+              "condition": "需确认J21的2–3脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J101:10",
+          "label": "J101.10",
+          "ref": "J101",
+          "pad": "10",
+          "padId": 675,
+          "net": "6",
+          "xy": [
+            -7.493,
+            12.3825
+          ],
+          "heightMm": 8.2,
+          "anchor": [
+            -0.9906,
+            0.656,
+            0.59944
+          ],
+          "side": "top",
+          "kind": "header",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J21的2–1脚跳帽连接；调试器隔离接口，核对跳帽状态",
+          "path": [
+            {
+              "a": "169",
+              "b": "6",
+              "ref": "J21",
+              "condition": "需确认J21的2–1脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J26:5",
+          "label": "J26.5",
+          "ref": "J26",
+          "pad": "5",
+          "padId": 752,
+          "net": "82",
+          "xy": [
+            15.24,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            -1.2192
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J21的2–3脚跳帽连接；经R62（0Ω，Rev A已装）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "169",
+              "b": "7",
+              "ref": "J21",
+              "condition": "需确认J21的2–3脚跳帽连接",
+              "conditional": true
+            },
+            {
+              "a": "7",
+              "b": "82",
+              "ref": "R62",
+              "condition": "经R62（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.56",
+          "label": "芯片第56脚",
+          "ref": "MSP1",
+          "pad": "56",
+          "padId": 46,
+          "net": "169",
+          "xy": [
+            7.858999,
+            -12.9373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            1.034984,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            0.04381753184168287,
+            0.95,
+            -0.999039550720242
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PA11",
+      "number": 57,
+      "type": "高驱动 HDIO",
+      "note": "默认 BSL UART_RX，也是板载 XDS110 回传串口 RX。J22 1:2 选 XDS 通路；它是数据接口脚，不是默认 BSL 触发脚。",
+      "defaultTarget": "MSP1.57",
+      "locations": [
+        {
+          "id": "J2/J4:33",
+          "label": "J4.33",
+          "ref": "J2/J4",
+          "pad": "33",
+          "padId": 712,
+          "net": "5",
+          "xy": [
+            20.32,
+            -16.4465
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.31572,
+            -0.8112,
+            -1.6256
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J22的2–3脚跳帽连接",
+          "path": [
+            {
+              "a": "170",
+              "b": "5",
+              "ref": "J22",
+              "condition": "需确认J22的2–3脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J101:8",
+          "label": "J101.8",
+          "ref": "J101",
+          "pad": "8",
+          "padId": 674,
+          "net": "4",
+          "xy": [
+            -10.033,
+            12.3825
+          ],
+          "heightMm": 8.2,
+          "anchor": [
+            -0.9906,
+            0.656,
+            0.80264
+          ],
+          "side": "top",
+          "kind": "header",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J22的2–1脚跳帽连接；调试器隔离接口，核对跳帽状态",
+          "path": [
+            {
+              "a": "170",
+              "b": "4",
+              "ref": "J22",
+              "condition": "需确认J22的2–1脚跳帽连接",
+              "conditional": true
+            }
+          ],
+          "conditional": true,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "J26:6",
+          "label": "J26.6",
+          "ref": "J26",
+          "pad": "6",
+          "padId": 751,
+          "net": "81",
+          "xy": [
+            15.24,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            -1.2192
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "需确认J22的2–3脚跳帽连接；经R63（0Ω，Rev A已装）；预留焊孔；Rev A未装排针",
+          "path": [
+            {
+              "a": "170",
+              "b": "5",
+              "ref": "J22",
+              "condition": "需确认J22的2–3脚跳帽连接",
+              "conditional": true
+            },
+            {
+              "a": "5",
+              "b": "81",
+              "ref": "R63",
+              "condition": "经R63（0Ω，Rev A已装）",
+              "conditional": false
+            }
+          ],
+          "conditional": true,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.57",
+          "label": "芯片第57脚",
+          "ref": "MSP1",
+          "pad": "57",
+          "padId": 45,
+          "net": "170",
+          "xy": [
+            7.858999,
+            -12.4373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.994984,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.04381753184168287,
+            0.95,
+            -0.999039550720242
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB6",
+      "number": 58,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:13",
+      "locations": [
+        {
+          "id": "J2/J4:13",
+          "label": "J2.13",
+          "ref": "J2/J4",
+          "pad": "13",
+          "padId": 702,
+          "net": "63",
+          "xy": [
+            22.86,
+            -16.4465
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.31572,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.58",
+          "label": "芯片第58脚",
+          "ref": "MSP1",
+          "pad": "58",
+          "padId": 44,
+          "net": "63",
+          "xy": [
+            7.858999,
+            -11.937299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.9549839,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.13045470604785925,
+            0.95,
+            -0.991454270085094
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB7",
+      "number": 59,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:14",
+      "locations": [
+        {
+          "id": "J2/J4:14",
+          "label": "J2.14",
+          "ref": "J2/J4",
+          "pad": "14",
+          "padId": 703,
+          "net": "62",
+          "xy": [
+            22.86,
+            -13.9065
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.11252,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.59",
+          "label": "芯片第59脚",
+          "ref": "MSP1",
+          "pad": "59",
+          "padId": 43,
+          "net": "62",
+          "xy": [
+            7.858999,
+            -11.4373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.914984,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.21420794996667425,
+            0.95,
+            -0.9767880804816746
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB8",
+      "number": 60,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:15",
+      "locations": [
+        {
+          "id": "J2/J4:15",
+          "label": "J2.15",
+          "ref": "J2/J4",
+          "pad": "15",
+          "padId": 704,
+          "net": "61",
+          "xy": [
+            22.86,
+            -11.3665
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.90932,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.60",
+          "label": "芯片第60脚",
+          "ref": "MSP1",
+          "pad": "60",
+          "padId": 42,
+          "net": "61",
+          "xy": [
+            7.858999,
+            -10.937301
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.8749841,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.2934964272866281,
+            0.95,
+            -0.9559601702842986
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB9",
+      "number": 61,
+      "type": "标准 SDIO",
+      "note": "LP板上PB9/SPI1 SCLK在J1.7，不能按SPI其他信号所在的J2推断孔号。本车用它作BIN2时，SPI1必须停用。",
+      "defaultTarget": "J1/J3:7",
+      "locations": [
+        {
+          "id": "J1/J3:7",
+          "label": "J1.7",
+          "ref": "J1/J3",
+          "pad": "7",
+          "padId": 693,
+          "net": "60",
+          "xy": [
+            -22.86,
+            -13.9065
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            1.11252,
+            -0.8112,
+            1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.61",
+          "label": "芯片第61脚",
+          "ref": "MSP1",
+          "pad": "61",
+          "padId": 41,
+          "net": "60",
+          "xy": [
+            7.858999,
+            -10.437299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.8349839,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.36716673165328134,
+            0.95,
+            -0.9301551436008122
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB10",
+      "number": 62,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J27:2",
+      "locations": [
+        {
+          "id": "J27:2",
+          "label": "J27.2",
+          "ref": "J27",
+          "pad": "2",
+          "padId": 783,
+          "net": "16",
+          "xy": [
+            -5.08,
+            -52.0065
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            4.16052,
+            0.008,
+            0.4064
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.62",
+          "label": "芯片第62脚",
+          "ref": "MSP1",
+          "pad": "62",
+          "padId": 40,
+          "net": "16",
+          "xy": [
+            7.858999,
+            -9.9373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.794984,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.4345281745447567,
+            0.95,
+            -0.9006582401370685
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB11",
+      "number": 63,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J27:3",
+      "locations": [
+        {
+          "id": "J27:3",
+          "label": "J27.3",
+          "ref": "J27",
+          "pad": "3",
+          "padId": 788,
+          "net": "59",
+          "xy": [
+            -7.62,
+            -49.4665
+          ],
+          "heightMm": 0.1,
+          "anchor": [
+            3.95732,
+            0.008,
+            0.6096
+          ],
+          "side": "top",
+          "kind": "hole",
+          "direction": [
+            0.28,
+            1.6,
+            0.6
+          ],
+          "span": 3.1,
+          "condition": "预留焊孔；Rev A未装排针",
+          "path": [],
+          "conditional": false,
+          "fitted": false,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.63",
+          "label": "芯片第63脚",
+          "ref": "MSP1",
+          "pad": "63",
+          "padId": 39,
+          "net": "59",
+          "xy": [
+            7.858999,
+            -9.437299
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.7549839,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.4953182520078734,
+            0.95,
+            -0.8687115915123181
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    },
+    {
+      "name": "PB12",
+      "number": 64,
+      "type": "标准 SDIO",
+      "note": "",
+      "defaultTarget": "J2/J4:19",
+      "locations": [
+        {
+          "id": "J2/J4:19",
+          "label": "J2.19",
+          "ref": "J2/J4",
+          "pad": "19",
+          "padId": 708,
+          "net": "58",
+          "xy": [
+            22.86,
+            -1.2065
+          ],
+          "heightMm": -10.14,
+          "anchor": [
+            0.09652,
+            -0.8112,
+            -1.8288
+          ],
+          "side": "bottom",
+          "kind": "header",
+          "direction": [
+            0.28,
+            -1.6,
+            -0.6
+          ],
+          "span": 3.1,
+          "condition": "与芯片脚同一PCB网络；按实物核对接口",
+          "path": [],
+          "conditional": false,
+          "fitted": true,
+          "source": "官方Rev A PCB焊盘与BOM；连接条件按沿途器件逐项保留"
+        },
+        {
+          "id": "MSP1.64",
+          "label": "芯片第64脚",
+          "ref": "MSP1",
+          "pad": "64",
+          "padId": 38,
+          "net": "58",
+          "xy": [
+            7.858999,
+            -8.9373
+          ],
+          "heightMm": 0.2,
+          "anchor": [
+            0.714984,
+            0.016,
+            -0.6287199
+          ],
+          "side": "top",
+          "kind": "chip",
+          "direction": [
+            -0.5496165687726484,
+            0.95,
+            -0.8354170379700073
+          ],
+          "span": 1.65,
+          "condition": "主控 MSP1 的真实封装脚位",
+          "path": [],
+          "conditional": false,
+          "source": "Rev A PCB / MSP1焊盘；芯片脚号对应现有64脚档案"
+        }
+      ]
+    }
+  ]
+}

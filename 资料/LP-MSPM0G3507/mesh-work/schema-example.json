@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "units": "mm",
+  "coordinateSystem": {
+    "points": "CAD XY, centered on nominal PCB rectangle",
+    "three": "[x, height, -y]",
+    "topSurfaceHeightMm": 0,
+    "bottomSurfaceHeightMm": -1.6,
+    "note": "All exported contours are already in board-global coordinates. Do not apply component placement again."
+  },
+  "board": {
+    "nominalWidthMm": 58.42,
+    "nominalHeightMm": 106.553,
+    "nominalThicknessMm": 1.6,
+    "sourceOriginMil": [
+      741.9999,
+      2199.0
+    ],
+    "sourceCenterMil": [
+      1891.9999,
+      4296.5
+    ],
+    "outlineStatus": "Official ODB m1_board_outline r10 centerline, stitched closed within0.001mm; curved segments sampled with max0.12mm chord length",
+    "substrate": "FR-4 High Tg",
+    "solderMask": "matte red"
+  },
+  "outlineFirstPoints": [
+    [
+      -29.21,
+      -53.2765
+    ],
+    [
+      -29.209997,
+      3.4925
+    ],
+    [
+      -29.208516,
+      3.609433
+    ],
+    [
+      -29.204071,
+      3.726292
+    ],
+    [
+      -29.196666,
+      3.843
+    ]
+  ],
+  "componentExample": {
+    "id": 42,
+    "ref": "MSP1",
+    "sourceRef": "U1",
+    "side": "TOP",
+    "xy": [
+      2.159,
+      -12.6873
+    ],
+    "rotation": 270.0,
+    "heightMm": 0.0,
+    "footprint": "PM0064A-MFG",
+    "fitted": true,
+    "bom": {
+      "fitted": true,
+      "description": "Mixed-Signal Microcontrollers With CAN-FD Interface LQFP64",
+      "partNumber": "MSPM0G3507SPM",
+      "manufacturer": "Texas Instruments",
+      "package": "LQFP64",
+      "value": null
+    },
+    "description": "Mixed-Signal Microcontrollers With CAN-FD Interface LQFP64",
+    "bboxMm": [
+      -4.391,
+      -19.2373,
+      0.0,
+      8.709,
+      -6.1373,
+      0.254
+    ],
+    "bodyCenterMm": [
+      2.159,
+      -12.6873,
+      0.127
+    ],
+    "bodyCount": 1,
+    "hasMissingStep": true
+  },
+  "bodyExample": {
+    "componentId": 42,
+    "ref": "MSP1",
+    "sourceIndex": 532,
+    "side": "TOP",
+    "contour": [
+      [
+        8.709,
+        -6.1373
+      ],
+      [
+        8.709,
+        -19.2373
+      ],
+      [
+        -4.391,
+        -19.2373
+      ],
+      [
+        -4.391,
+        -6.1373
+      ]
+    ],
+    "holes": [],
+    "minZMm": 0.0,
+    "maxZMm": 0.254,
+    "color": "#808080",
+    "opacity": 1.0,
+    "modelType": "referencedSTEPEnvelope",
+    "isStepEnvelope": true,
+    "sourceModelName": "IC_MSPM0G1507SPM_LQFP64.STEP",
+    "sourceModelId": "{4C36935B-5E26-4BC3-8E59-4CDD877600C0}",
+    "projection": 0,
+    "sourceTransform": {
+      "MODEL.2D.X": "1976.9999mil",
+      "MODEL.2D.Y": "3797mil",
+      "MODEL.2D.ROTATION": "0.000",
+      "MODEL.3D.ROTX": "0.000",
+      "MODEL.3D.ROTY": "0.000",
+      "MODEL.3D.ROTZ": "270.000",
+      "MODEL.3D.DZ": "0mil"
+    }
+  },
+  "padExample": {
+    "id": 0,
+    "componentId": "0",
+    "ref": "Y2",
+    "pin": "3",
+    "layer": "TOP",
+    "xy": [
+      7.7392,
+      -23.317101
+    ],
+    "sizeMm": [
+      1.4,
+      1.15
+    ],
+    "shape": "ROUNDEDRECTANGLE",
+    "topShape": "ROUNDEDRECTANGLE",
+    "bottomShape": "ROUNDEDRECTANGLE",
+    "roundRectCornerPercent": 9.0,
+    "rotation": 180.0,
+    "holeDiameterMm": 0.0,
+    "holeWidthMm": 0.0,
+    "holeType": 0,
+    "holeRotation": 0.0,
+    "plated": true,
+    "net": "153"
+  },
+  "trackExample": [
+    "TOP",
+    -8.733086,
+    -11.5435,
+    -8.231886,
+    -12.0447,
+    0.2032,
+    null,
+    "172"
+  ],
+  "silkExample": {
+    "layer": "TOPOVERLAY",
+    "xy": [
+      -1.896811,
+      -5.845274
+    ],
+    "text": "MSPM0G3507",
+    "heightMm": 1.27,
+    "strokeWidthMm": 0.254,
+    "rotation": 0.0,
+    "mirror": false,
+    "font": "Arial",
+    "componentId": null,
+    "bounds": [
+      [
+        -1.896811,
+        -5.859356
+      ],
+      [
+        5.411622,
+        -5.019144
+      ]
+    ]
+  },
+  "trackTuple": [
+    "layer",
+    "x1",
+    "y1",
+    "x2",
+    "y2",
+    "widthMm",
+    "componentId",
+    "net"
+  ]
+}

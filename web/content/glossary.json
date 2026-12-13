@@ -1,0 +1,100 @@
+[
+  {
+    "term": "GPIO",
+    "short": "通用输入输出",
+    "text": "把一个引脚配置为读取高低电平，或输出高低电平。具体可用电平、驱动能力由 IO 类型决定。",
+    "source": "datasheet",
+    "page": 11
+  },
+  {
+    "term": "高电平 / 低电平",
+    "short": "电压区间，不是抽象的“有没有电”",
+    "text": "输入识别要满足数据手册中的 VIH/VIL；接线要有正确地参考。",
+    "source": "datasheet",
+    "page": 25
+  },
+  {
+    "term": "开漏",
+    "short": "只能主动拉低的一类输出",
+    "text": "想得到高电平要通过上拉电阻。PA0/PA1 的开漏特点在 UART 功能下同样需要注意。",
+    "source": "datasheet",
+    "page": 76
+  },
+  {
+    "term": "复用",
+    "short": "一只引脚有多种可选用途",
+    "text": "在 SysConfig/IOMUX 中选择本次用途；同脚多个功能不代表能同时任意启用。",
+    "source": "datasheet",
+    "page": 14
+  },
+  {
+    "term": "烧录",
+    "short": "把程序写入芯片非易失存储",
+    "text": "CCS 编译得到程序文件，再通过调试器下载到 Flash。和复制代码到网页不是一回事。",
+    "source": "board",
+    "page": 3
+  },
+  {
+    "term": "BSL",
+    "short": "芯片内的串行加载程序",
+    "text": "可通过 UART/I2C 写入存储；有规定的进入条件。默认 PA18 是本器件的触发脚。",
+    "source": "bsl",
+    "page": 6
+  },
+  {
+    "term": "SWD",
+    "short": "两线调试接口",
+    "text": "SWDIO 和 SWCLK 分别是数据与时钟；配合电源参考、地和复位完成调试连接。",
+    "source": "board",
+    "page": 9
+  },
+  {
+    "term": "跳线帽",
+    "short": "短接两个指定排针的连接件",
+    "text": "ON 表示接通，OFF 表示移除；三针选择器的1:2与2:3指不同通路。先看丝印和官方图再移动。",
+    "source": "board",
+    "page": 6
+  },
+  {
+    "term": "工作区",
+    "short": "CCS 存放你工作内容的位置",
+    "text": "导入工程后在项目树中编辑；保留官方原始工程，练习时用副本。",
+    "source": "board",
+    "page": 3
+  },
+  {
+    "term": "中断",
+    "short": "事件发生时进入相应处理函数",
+    "text": "主程序不用不停检查每个外设；需配置外设事件、NVIC和处理函数。",
+    "source": "trm",
+    "page": 1
+  },
+  {
+    "term": "PWM",
+    "short": "周期性的高低电平输出",
+    "text": "频率描述重复速度，占空比描述一个周期内有效电平所占比例。实际极性由外设配置决定。",
+    "source": "datasheet",
+    "page": 1
+  },
+  {
+    "term": "ADC",
+    "short": "把模拟电压转换为数字码",
+    "text": "结果依赖参考电压、采样时间、输入范围和分辨率；数字码不是天然的伏特值。",
+    "source": "datasheet",
+    "page": 1
+  },
+  {
+    "term": "FIFO",
+    "short": "按先入先出顺序暂存数据",
+    "text": "硬件 FIFO 深度有限；发送接收代码必须检查状态，不能把缓冲区当成无限长。",
+    "source": "trm",
+    "page": 1
+  },
+  {
+    "term": "NONMAIN",
+    "short": "保存启动和安全配置的非主Flash区域",
+    "text": "它会影响启动、BSL和调试权限；初学主线先阅读，实验不随意改写。",
+    "source": "hardware",
+    "page": 32
+  }
+]

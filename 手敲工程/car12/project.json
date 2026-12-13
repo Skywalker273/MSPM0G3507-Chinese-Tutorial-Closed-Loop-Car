@@ -1,0 +1,11 @@
+{
+  "title": "MG310小车第12关",
+  "sources": [
+    "empty.c",
+    "../小车公共/motor.c",
+    "../小车公共/encoder.c",
+    "../小车公共/controller.c",
+    "../小车公共/logger.c"
+  ],
+  "defines": []
+}

@@ -1,0 +1,41 @@
+/* Only the approved wiring artwork and its image viewer. */
+.lesson-wiring{margin:22px 0;border:1px solid #6f293c;border-radius:14px;overflow:hidden;background:#09080e;min-width:0}
+.lesson-wiring-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid #48202d;background:#180e16}
+.lesson-wiring-heading h3{margin:0;color:#ff8097;font-size:16px;line-height:1.5}
+.lesson-wiring-heading span{color:#d0a0ad;font-size:12px;white-space:nowrap}
+.lesson-wiring-images{display:grid;gap:18px;padding:14px}
+.lesson-wiring-images figure{margin:0;min-width:0}
+.lesson-wiring-open{display:block;width:100%;padding:0;border:0;border-radius:8px;overflow:hidden;background:#09080e;cursor:zoom-in}
+.lesson-wiring-open:hover{background:#09080e}
+.lesson-wiring-open:focus-visible{outline:2px solid #ff7899;outline-offset:4px}
+.lesson-wiring-open img{display:block;width:100%;height:auto;max-width:100%;max-height:min(72vh,720px);object-fit:contain}
+.lesson-wiring-images figcaption{padding:9px 4px 0;text-align:center;color:#d0a0ad;font-size:12px}
+#lesson-wiring-viewer{width:96vw;max-width:1600px;height:92vh;max-height:92vh;padding:0;overflow:hidden;border:1px solid #96334d;border-radius:14px;background:#09080e;color:#ffd3dd;box-sizing:border-box}
+#lesson-wiring-viewer::backdrop{background:#030206e8}
+#lesson-wiring-viewer[open]{display:flex;flex-direction:column}
+.lesson-wiring-toolbar{display:flex;align-items:center;justify-content:space-between;flex:none;gap:10px;padding:12px 16px;background:#1b0e18;border-bottom:1px solid #68283d}
+.lesson-wiring-toolbar h2{margin:0;min-width:0;color:#ff8ca3;font-size:16px;line-height:1.5}
+.lesson-wiring-tools{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:7px}
+.lesson-wiring-tools button{padding:7px 11px;border:1px solid #6e2c40;border-radius:6px;background:#25121d;color:#ffd3dd;white-space:nowrap;font-size:13px}
+.lesson-wiring-tools button:hover{background:#482033}
+.lesson-wiring-tools output{min-width:44px;text-align:center;color:#ffb8c8;font-size:12px;font-variant-numeric:tabular-nums}
+.lesson-wiring-viewport{flex:1;min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain;cursor:grab;scrollbar-color:#86334b #140d15}
+.lesson-wiring-viewport.is-dragging{cursor:grabbing;user-select:none}
+.lesson-wiring-viewport:focus-visible{outline:2px solid #ff7899;outline-offset:-3px}
+.lesson-wiring-stage{display:grid;place-items:center;min-width:100%;min-height:100%}
+.lesson-wiring-stage img{display:block;max-width:none;max-height:none;flex:none;user-select:none}
+.image-zoom-trigger,.term-diagram-zoom{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}
+.image-zoom-trigger:hover,.term-diagram-zoom:hover{background:transparent}
+.image-zoom-trigger:focus-visible,.term-diagram-zoom:focus-visible,#fallback-photo:focus-visible{outline:2px solid #ff7899;outline-offset:3px}
+.attachment:has(img),#fallback-photo{cursor:zoom-in}
+@media(max-width:650px){
+ .lesson-wiring-heading{padding:12px;gap:8px}
+ .lesson-wiring-heading h3{font-size:15px}
+ .lesson-wiring-heading span{font-size:11px}
+ .lesson-wiring-images{padding:8px;gap:14px}
+ #lesson-wiring-viewer{width:98vw;height:94vh;max-height:94vh;border-radius:10px}
+ .lesson-wiring-toolbar{flex-wrap:wrap;padding:10px;gap:8px}
+ .lesson-wiring-toolbar h2{width:100%;font-size:15px}
+ .lesson-wiring-tools{width:100%;justify-content:flex-start;gap:5px}
+ .lesson-wiring-tools button{padding:7px 8px;font-size:12px}
+}

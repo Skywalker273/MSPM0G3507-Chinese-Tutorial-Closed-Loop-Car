@@ -1,0 +1,175 @@
+.pin-hero{margin:0 0 28px;border:1px solid #6b243e;border-radius:17px;background:linear-gradient(120deg,#25141d,#17151c 60%);overflow:hidden;box-shadow:0 0 35px #ff285609;scroll-margin-top:90px}.pin-hero-head{padding:24px 26px;display:flex;gap:20px;justify-content:space-between;align-items:center;background:linear-gradient(90deg,#3b1727,#1c151e)}.pin-hero h2{font-size:23px;margin:5px 0 9px}.pin-hero p{font-size:12px;line-height:1.9;color:#b5a9be}.pin-hero-head .actions{flex-shrink:0}.pin-table-wrap{overflow:auto;max-height:390px}.pin-table{width:100%;border-collapse:collapse;font-size:12px;min-width:940px}.pin-table th{background:#291723;position:sticky;top:0;text-align:left;padding:13px 15px;color:#f4c3d1;font-size:11px;z-index:1}.pin-table td{padding:13px 15px;border-bottom:1px solid #392332;vertical-align:top;line-height:1.8}.pin-table td:nth-child(2){min-width:110px}.pin-table td:last-child{min-width:250px}.pin-table .big-pin{color:#ff688a;font:700 19px Consolas,monospace;display:block}.pin-table small{display:block;font-size:10px;color:#94849e}.pin-table .pin-caution{color:#d8a7b8;margin-top:4px}.pin-baseline{display:flex;gap:20px;flex-wrap:wrap;background:#21151e;padding:13px 24px;font-size:10px;color:#b8a5c1}.pin-baseline a{color:#ff7797}.resource-strip{padding:17px 24px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}.resource-strip strong{font-size:12px;margin-right:8px}.resource-strip span{border:1px solid #493142;background:#281e2a;padding:5px 9px;border-radius:5px;font-size:10px;color:#c7b4d0}.pin-no-wire{padding:26px;color:#d4c0dc;font-size:13px}.config-alert,.preflight,.pin-variants{margin:0 22px 15px;background:#19131c;border:1px solid #4b2940;padding:14px 18px;border-radius:8px;font-size:12px}.config-alert summary{color:#ff9db6}.preflight summary,.pin-variants summary{color:#ddd0e7}.preflight summary{display:flex;justify-content:space-between;cursor:pointer}.preflight label{display:flex;gap:10px;line-height:1.8;margin:16px 0;color:#bfadc9;cursor:pointer}.preflight input{accent-color:#ff365f;margin-top:5px;flex-shrink:0}.pin-cloud{display:flex;flex-wrap:wrap;gap:7px}.pin-cloud a{border:1px solid #5c3043;border-radius:4px;padding:4px 8px;color:#f3a5be;font:11px Consolas,monospace}.workbench{background:#18151e;border:1px solid #463044;border-radius:14px;margin:27px 0;overflow:hidden;scroll-margin-top:90px}.workbench-head{padding:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid #3b293b;background:linear-gradient(120deg,#281622,#18151e)}.workbench h2{font-size:24px;margin:8px 0}.workbench p{font-size:12px;line-height:1.8;color:#a99ab4}.workbench-head>a{font-size:12px;padding:12px 18px;flex-shrink:0}.code-guide{padding:17px 40px;font-size:12px;color:#b5a5bf;line-height:2}.file-tabs{display:flex;overflow:auto;padding:0 18px;gap:4px;scrollbar-width:thin;border-bottom:1px solid #413047}.file-tabs button{border:0;background:#201a27;border-radius:5px 5px 0 0;white-space:nowrap;padding:11px 15px;color:#a68eaf;font:11px Consolas,monospace}.file-tabs button[aria-selected=true]{color:#ffe7ef;background:#3b1e30;box-shadow:inset 0 2px #ff486e}.code-grid{display:grid;grid-template-columns:1fr 1fr}.reference-pane{min-width:0;border-right:1px solid #3b293e}.draft-pane{min-width:0;background:#15131a}.pane-heading{padding:14px 17px;display:flex;align-items:center;justify-content:space-between;gap:8px;background:#211a28;font-size:11px;min-height:53px}.pane-heading strong{overflow-wrap:anywhere;max-width:70%;font-weight:500}.pane-heading button{font-size:10px;padding:4px 8px}.pane-heading #draft-status{font-size:10px;color:#c29aa9}.reference-code{height:480px;overflow:auto;padding:17px 0;background:#100f15;tab-size:4;font:11px/1.95 Consolas,'Cascadia Code',monospace;white-space:pre}.code-line{display:flex;min-width:max-content;padding-right:20px}.code-line:hover{background:#ff355a0b}.line-number{color:#5e526d;display:inline-block;min-width:43px;padding:0 12px 0 5px;text-align:right;user-select:none;flex-shrink:0}.syntax-comment{color:#7c978c}.syntax-keyword{color:#f57a9b}.syntax-string{color:#cabb83}.syntax-number{color:#8ec6d8}#code-draft{resize:vertical;display:block;width:100%;height:480px;min-height:250px;border:0;border-radius:0;background:#14111b;color:#ecdeed;font:12px/1.9 Consolas,'Cascadia Code',monospace;padding:17px;white-space:pre;tab-size:4;outline-offset:-3px}.draft-tools{display:flex;gap:6px;padding:10px 14px;flex-wrap:wrap}.draft-tools button{font-size:10px;padding:6px 9px}.code-foot{font-size:10px!important;padding:0 17px;line-height:1.8;color:#8b7b98!important;overflow-wrap:anywhere}.project-proof{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:18px 24px;border-top:1px solid #352239;font-size:10px}.workbench>.notice,.workbench>.engineering{margin:0 22px 20px}.signal-lab{border:1px solid #543049;border-radius:14px;background:linear-gradient(145deg,#211622,#16151d);padding:25px;margin:25px 0;scroll-margin-top:90px}.signal-heading{display:flex;justify-content:space-between;align-items:center;gap:18px}.signal-heading h2{font-size:23px;margin:8px 0 17px}.model-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 18px}.model-controls button{font-size:11px;padding:8px 13px}.model-controls label{display:flex;align-items:center;gap:7px;font-size:11px;color:#bca6ca}.model-controls input[type=text]{width:65px;background:#130f1a;border:1px solid #573449;color:#fff;border-radius:5px;padding:7px;font-family:Consolas,monospace}.model-controls input[type=range]{width:90px;accent-color:#ff3f6e}.model-controls input[type=checkbox]{accent-color:#ff3f6e}.model-controls select{background:#271e30;border:1px solid #4d2b40;color:#e4d4ea;padding:7px;border-radius:5px}.model-canvas{border:1px solid #352536;border-radius:12px;overflow:hidden;background:#111015}.model-canvas svg{display:block;width:100%;min-height:150px}.model-explanation{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start;margin-top:19px;min-height:140px}.model-explanation h3{font-size:16px;margin:7px 0}.model-explanation p,.model-disclaimer{font-size:11px;line-height:1.9;color:#a892b4}.model-explanation pre{font-size:11px;margin:0;padding:17px;background:#120f18;color:#dcbdcc;border:1px solid #40263a;white-space:pre-wrap;line-height:1.8;border-radius:7px}.model-disclaimer{border-top:1px solid #372138;margin:10px 0 0;padding-top:13px;color:#887395}.practice-overview{padding:28px;border:1px solid #663047;border-radius:16px;background:radial-gradient(ellipse at 80% 10%,#681c3c55,transparent 60%),#21151e;display:grid;grid-template-columns:1fr 180px;gap:30px;margin-bottom:35px}.practice-overview h2{font-size:25px;margin:12px 0}.practice-overview p{font-size:13px;line-height:1.9;color:#bba4c5;max-width:760px}.practice-metrics{border-left:1px solid #59324b;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}.practice-metrics strong{font:600 54px Consolas,monospace;color:#ff527c}.practice-metrics span{font-size:12px;color:#bba7c7}.practice-metrics a{font-size:11px;color:#ff7d9f;margin-top:10px}.practice-group{margin-bottom:30px}.practice-group .section-head>span{font-size:11px;color:#957e9e}.practice-card{position:relative;overflow:hidden}.practice-card:before{content:'';position:absolute;right:-45px;top:-45px;width:100px;height:100px;border:1px solid #ff3d6720;transform:rotate(35deg);transition:transform .35s}.practice-card:hover:before{transform:rotate(95deg);border-color:#ff3d6770}.pin-preview{display:flex;gap:5px;flex-wrap:wrap;margin:17px 0}.pin-preview span{padding:4px 7px;border:1px solid #513044;color:#d89ab5;border-radius:4px;font:10px Consolas,monospace}.v2-home{display:flex;justify-content:space-between;gap:25px;align-items:center;background:linear-gradient(100deg,#331626,#1c1722);border:1px solid #613047;border-radius:13px;padding:23px 27px;margin:25px 0}.v2-home h3{font-size:19px;margin:5px 0}.v2-home p{font-size:12px;color:#bba1c6;line-height:1.9}.v2-home .actions{flex-shrink:0}.page-enter{animation:laser-page .42s ease both}@keyframes laser-page{from{opacity:0;transform:translateY(12px);filter:blur(3px);clip-path:inset(0 0 6% 0)}to{opacity:1;transform:none;filter:blur(0);clip-path:inset(0)}}.reduce-motion .page-enter{animation:none}.reduce-motion .practice-card:before{transition:none}@media(prefers-reduced-motion:reduce){.page-enter{animation:none}.practice-card:before{transition:none}}@media(max-width:1100px){.code-grid{grid-template-columns:1fr}.reference-pane{border-right:0;border-bottom:1px solid #493043}.reference-code,#code-draft{height:360px}.pin-hero-head,.workbench-head{align-items:flex-start;flex-direction:column}.model-explanation{grid-template-columns:1fr}.model-explanation pre{font-size:11px}.v2-home{align-items:flex-start;flex-direction:column}}@media(max-width:650px){.pin-hero-head,.signal-lab,.workbench-head{padding:18px}.pin-hero h2,.signal-heading h2,.workbench h2{font-size:19px}.signal-heading{align-items:flex-start;flex-direction:column;gap:0}.pin-table-wrap{max-height:350px}.pin-baseline{padding:12px 17px;gap:7px}.config-alert,.preflight,.pin-variants{margin:0 13px 13px}.resource-strip{padding:15px}.practice-overview{grid-template-columns:1fr;padding:22px;gap:20px}.practice-metrics{border-left:0;border-top:1px solid #59324b;padding-top:15px}.practice-overview h2{font-size:22px}.model-canvas{overflow-x:auto}.model-canvas svg{min-width:650px}.pane-heading strong{max-width:55%}.v2-home{padding:20px}.code-guide{padding:15px 30px}.project-proof{padding:15px}.file-tabs{padding:0 10px}}
+.legacy-process{margin:12px 0 18px;background:#141117;border:1px solid #3d2d3a;border-radius:11px;overflow:hidden}.legacy-process svg{display:block;width:100%;min-width:600px}.legacy-context{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #362634;color:#a595ad;font:11px/1.7 Consolas,'Microsoft Yahei',sans-serif}.legacy-context button{font-size:10px;background:transparent;border:0;color:#f4a0b7;white-space:nowrap}.legacy-predict{border-top:1px solid #45313f;margin-top:18px;padding:15px 0;color:#c6adcc;font-size:12px}.legacy-predict summary{cursor:pointer}.legacy-predict p{font-size:12px;color:#a594ae;line-height:1.9}.legacy-predict button{font-size:11px}@media(max-width:650px){.legacy-process{overflow-x:auto}.legacy-context{flex-wrap:wrap}}
+
+/* Keep full-size nodes readable on a small screen, inside their own scroll area. */
+.legacy-process{overflow-x:auto;max-width:100%}.legacy-process>p,.legacy-process>.ss-inspect{margin:12px 16px;overflow-wrap:anywhere}.legacy-process [role=button]{cursor:pointer}.legacy-process [role=button]:focus rect{stroke:#fff;stroke-width:3}.legacy-process .ss-inspect{min-width:0}.signal-lab,.model-controls,.model-explanation{min-width:0}.model-explanation pre{overflow-x:auto;white-space:pre;word-break:normal;overflow-wrap:normal}.signal-lab>label{display:inline-flex;flex-wrap:wrap;gap:8px;margin:8px 12px 10px 0;max-width:100%;font-size:12px}.signal-lab select,.signal-lab input[type=number]{max-width:100%;border:1px solid #573449;background:#211824;color:#eee;border-radius:7px;padding:7px}.signal-lab input[type=number]{width:90px}
+
+/* Wiring pictures preserve their full canvas; long content grows the diagram. */
+.wiring-figure{overflow:hidden;border-radius:14px}.wiring-figure>button{display:block;width:100%;max-width:100%;border-radius:12px;overflow:hidden}.wiring-figure img,.lesson-section .wiring-figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}.legacy-context{min-width:0;flex-wrap:wrap;overflow-wrap:anywhere}.legacy-context>span{min-width:0;flex:1 1 260px}.legacy-config{margin:15px 0;color:#c3adca;font-size:12px}.legacy-config summary{cursor:pointer}.legacy-config table{display:block;max-width:100%;overflow-x:auto}.model-explanation>div,.model-explanation>pre{min-width:0;overflow-wrap:anywhere}.model-explanation pre{max-width:100%;white-space:pre-wrap;word-break:break-word}
+.workbench [hidden]{display:none!important}
+.file-tabs button small{display:block;margin-top:4px;font:10px/1.3 'Microsoft YaHei',sans-serif;color:#c7a9ba}
+.pane-heading #file-origin,.pane-heading #draft-origin{display:block;margin-top:4px;font-size:10px;line-height:1.6;color:#d69db1;height:16px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+/* 两条说明用同一套盒模型：文字相同、宽度相同，所以行数相同、高度相同。
+   再锁一个最小高度，避免"某一边正好压掉换行"造成的 1 行误差。 */
+.file-role-note{min-height:calc(2 * 1.9 * 11px + 20px)}
+.file-role-note,.readonly-file-note{margin:0!important;padding:10px 17px;border-bottom:1px solid #493043;color:#ddbbca!important;background:#2c1c2a;font-size:11px!important}
+.readonly-file-note{border-bottom:0;min-height:120px;line-height:2!important}
+.handwrite-plan{padding:18px 25px;background:#201925;border-bottom:1px solid #493043;font-size:12px;line-height:1.75;color:#dbc8d8}
+.handwrite-plan h3{margin:0 0 12px;font-size:17px;color:#ffe4ec}
+.handwrite-plan>ol{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:9px}
+.handwrite-plan>ol>li{display:grid;grid-template-columns:minmax(170px,250px) 1fr;gap:16px;align-items:start;padding:12px;border:1px solid #553348;border-radius:8px;background:#281d2b}
+.handwrite-plan button{border:0;background:transparent;color:#ff99b5;text-align:left;padding:0;font:600 12px/1.6 'Microsoft YaHei',sans-serif;cursor:pointer;overflow-wrap:anywhere}
+.handwrite-plan strong{display:block;color:#f5e4ee;overflow-wrap:anywhere}
+.handwrite-plan li p{margin:3px 0 0;color:#c6b4c8}
+.handwrite-plan>p{margin:8px 0;overflow-wrap:anywhere}
+.handwrite-plan .plan-special{border-left:3px solid #ff7496;padding:8px 12px;background:#34202e;color:#f4c6d3}
+.handwrite-plan .plan-workflow{color:#c9d7cf;background:#1b2925;border:1px solid #345c50;border-radius:7px;padding:10px 13px}
+.provided-list{margin:12px 0;padding:9px 12px;border:1px solid #4b3746;border-radius:7px}
+.provided-list summary{cursor:pointer;color:#d8b9cd}
+.provided-list ul{margin:10px 0 0;padding-left:20px;max-height:250px;overflow:auto}
+.provided-list li{margin:7px 0;overflow-wrap:anywhere}
+@media(max-width:650px){.handwrite-plan{padding:15px}.handwrite-plan>ol>li{grid-template-columns:1fr;gap:4px}}
+
+/* ── 三栏手敲清单：本课新敲 / 照抄生成 / 只读懂 ─────────────────────────────
+   排版红线：任何一格里都不允许文字越出它的圆角框。做法是三条——
+   1. 所有网格子项 min-width:0，否则 grid/flex 子项不会收缩，长词会把框撑破；
+   2. 所有文本 overflow-wrap:anywhere + word-break:break-word，长宏名也能断行；
+   3. 代码片段用 white-space:pre-wrap（绝不 nowrap、绝不用省略号藏字），
+      表格 table-layout:fixed 并给每列百分比宽度，列宽从不随内容变化。 */
+.handwrite-plan>ol>li>div{min-width:0}
+.handwrite-plan .plan-badge{display:inline-block;margin:0 0 5px;padding:1px 7px;border:1px solid #7a4a68;border-radius:5px;background:#33202e;color:#ffb3c9;font:600 10px/1.6 'Microsoft YaHei',sans-serif;font-style:normal;white-space:normal;overflow-wrap:anywhere}
+.handwrite-plan .plan-anchors{margin:7px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.handwrite-plan .plan-anchors>li{min-width:0;padding:7px 9px;border:1px solid #4a3346;border-radius:6px;background:#1e1721;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-line{display:inline-block;margin-right:7px;padding:0 6px;border-radius:4px;background:#3a2334;color:#ffc07a;font:600 10px/1.8 Consolas,monospace;white-space:nowrap}
+.handwrite-plan .plan-anchors code,.handwrite-plan .plan-col code{display:block;margin-top:3px;color:#ffd9a8;font:11px/1.7 Consolas,'Microsoft YaHei',sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-anchors em{display:block;margin-top:4px;color:#c9b6c4;font-size:11px;font-style:normal;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:4px 0 14px}
+.handwrite-plan .plan-col{min-width:0;border:1px solid #4b3746;border-radius:8px;background:#241a26;padding:12px 14px}
+.handwrite-plan .plan-col>h4{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:0 0 10px;font-size:13px;color:#ffe4ec}
+.handwrite-plan .plan-col>h4 small{padding:1px 6px;border:1px solid #553348;border-radius:5px;color:#c7a9ba;font:600 10px/1.6 'Microsoft YaHei',sans-serif;font-weight:600;white-space:normal;overflow-wrap:anywhere}
+.handwrite-plan .plan-col>ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.handwrite-plan .plan-col>ul>li{min-width:0;border-left:3px solid #553348;padding-left:10px}
+.handwrite-plan .plan-col>ul>li>b{display:block;color:#f5e4ee;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-col>ul>li>small{display:block;color:#a594ae;font:10px/1.6 Consolas,'Microsoft YaHei',sans-serif;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-col>ul>li>p{margin:3px 0 0;color:#c6b4c8;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-col-copy{border-color:#5a4a2a;background:#251f18}
+.handwrite-plan .plan-col-copy>ul>li{border-left-color:#6b5527}
+.handwrite-plan .plan-col-copy code{color:#ffd9a8}
+.handwrite-plan .plan-col-read{border-color:#2f4a44;background:#182523}
+.handwrite-plan .plan-col-read>ul>li{border-left-color:#2f4a44}
+.handwrite-plan .plan-fold{margin:0 0 12px;padding:9px 12px;border:1px solid #4b3746;border-radius:7px;background:#1d1720;min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-fold>summary{cursor:pointer;color:#d8b9cd;font-weight:600;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-fold-note{margin:8px 0;color:#bda9c6;font-size:11px;line-height:1.8;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-table-wrap{max-width:100%;overflow-x:auto}
+.handwrite-plan .plan-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11px}
+.handwrite-plan .plan-table th,.handwrite-plan .plan-table td{padding:7px 8px;border-bottom:1px solid #3b2a37;text-align:left;vertical-align:top;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-table th{background:#291723;color:#f4c3d1;font-size:10px}
+.handwrite-plan .plan-table code{display:inline;color:#ffd9a8;font:11px/1.7 Consolas,'Microsoft YaHei',sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-table--tokens th:nth-child(1){width:34%}
+.handwrite-plan .plan-table--tokens th:nth-child(2){width:22%}
+.handwrite-plan .plan-table--tokens th:nth-child(3){width:14%}
+.handwrite-plan .plan-table--tokens th:nth-child(4){width:30%}
+.handwrite-plan .plan-table--pins th:nth-child(1){width:40%}
+.handwrite-plan .plan-table--pins th:nth-child(2){width:16%}
+.handwrite-plan .plan-table--pins th:nth-child(3){width:20%}
+.handwrite-plan .plan-table--pins th:nth-child(4){width:24%}
+.handwrite-plan .plan-linked{margin:8px 0;color:#c9d7cf;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-linked code{color:#ffd9a8;font:11px/1.7 Consolas,'Microsoft YaHei',sans-serif;overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:650px){.handwrite-plan .plan-columns{grid-template-columns:1fr}}
+/* 窄屏把四列表格改成竖排卡片：固定列宽在 320px 上会把单元格挤到只剩几个像素，
+   虽然 overflow-wrap 能保证不溢出，但读不成句。改成“标签：值”就不会有列宽压力。 */
+@media(max-width:650px){
+ .handwrite-plan .plan-table,.handwrite-plan .plan-table thead,.handwrite-plan .plan-table tbody,.handwrite-plan .plan-table tr,.handwrite-plan .plan-table th,.handwrite-plan .plan-table td{display:block;width:auto}
+ .handwrite-plan .plan-table thead{display:none}
+ .handwrite-plan .plan-table tr{margin:0 0 8px;padding:8px 10px;border:1px solid #3b2a37;border-radius:6px;background:#1a141d}
+ .handwrite-plan .plan-table tr:last-child{margin-bottom:0}
+ .handwrite-plan .plan-table td{border:0;padding:2px 0}
+ .handwrite-plan .plan-table td[data-th]:before{content:attr(data-th) '：';color:#f4c3d1;font-size:10px;font-weight:600}
+}
+/* ── 手敲清单重排版：左侧不再挂整文件链接，改成右侧逐符号跳转 ────────────
+   排版红线不变：任何一格都不许把字挤出去。符号按钮、行号按钮都允许在任意
+   字符处折行，文件名同理；跳转目标只用背景/边框/阴影标记，不动字号行高。 */
+.handwrite-plan>ol>li{display:block;grid-template-columns:none;min-width:0}
+.handwrite-plan .plan-file{margin:0 0 7px;color:#a594ae;font:11px/1.7 Consolas,'Microsoft YaHei',sans-serif;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-file:before{content:"文件 ";color:#7f6f8c}
+.handwrite-plan .plan-syms{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 7px;min-width:0}
+.handwrite-plan .plan-syms-label{flex:0 0 auto;color:#f5e4ee;font:600 12px/1.6 'Microsoft YaHei',sans-serif}
+.handwrite-plan .plan-measure{color:#c6b4c8;font-size:12px}
+.handwrite-plan .plan-instruction{margin:0;color:#c6b4c8;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-jump{display:inline-block;max-width:100%;margin:0;padding:2px 9px;border:1px solid #6a4460;border-radius:6px;background:#2e2030;color:#ffb3c9;font:600 12px/1.7 Consolas,'Microsoft YaHei',sans-serif;text-align:left;cursor:pointer;white-space:normal;overflow-wrap:anywhere;word-break:break-word;transition:border-color .15s,background .15s}
+.handwrite-plan .plan-jump:hover{border-color:#ff7496;background:#3b2233;color:#ffd9e6}
+.handwrite-plan .plan-jump:focus-visible{outline:2px solid #ff7496;outline-offset:1px}
+.handwrite-plan .plan-jump:disabled{opacity:.5;cursor:default}
+.handwrite-plan .plan-jump.plan-symbol{font-family:Consolas,'Microsoft YaHei',sans-serif;color:#d3e3f7;border-color:#40566f;background:#1d2530}
+.handwrite-plan .plan-jump.plan-symbol:hover{color:#f2f8ff;border-color:#7fa8cf;background:#24303e}
+.handwrite-plan .plan-jump.plan-line{font:600 10px/1.8 Consolas,monospace;color:#ffc07a;background:#3a2334;border-color:#553348;padding:0 6px;border-radius:4px}
+.handwrite-plan .plan-jump.plan-line:hover{color:#ffe0b3;border-color:#ff9a4d;background:#4a2c42}
+.handwrite-plan .plan-anchors .plan-jump.plan-line{margin-right:7px}
+
+/* ── 跳转落点：激光红 ──────────────────────────────────────────────────
+   只用背景、内阴影和外发光，绝不改 font-size / line-height / padding，
+   所以不会把 .code-line 的排版挤变形。reduce-motion 时 site 的全局规则会把
+   animation 关掉，只留下静态红条。 */
+.reference-code.code-spotting{outline:2px solid #ff2d5599;outline-offset:-2px}
+.code-line.code-spot{background:linear-gradient(90deg,#ff1f4a45,#ff1f4a1c 62%,#ff1f4a08);box-shadow:inset 3px 0 0 #ff2d55,inset 0 0 0 1px #ff2d5566}
+.code-line.code-spot,.code-line.code-spot span,.code-line.code-spot .syntax-comment,.code-line.code-spot .syntax-keyword,.code-line.code-spot .syntax-string,.code-line.code-spot .syntax-number{color:#ff3b5c!important;text-shadow:0 0 6px #ff2d5570,0 0 14px #ff2d5533}
+.code-line.code-spot .line-number{color:#ff8fa8!important;font-weight:700;text-shadow:none}
+@media(prefers-reduced-motion:no-preference){
+ .code-line.code-spot{animation:codeSpotPulse 1.05s ease-in-out 2}
+}
+@keyframes codeSpotPulse{
+ 0%,100%{box-shadow:inset 3px 0 0 #ff2d55,inset 0 0 0 1px #ff2d5544}
+ 50%{box-shadow:inset 3px 0 0 #ff2d55,inset 0 0 0 1px #ff2d5588,0 0 16px #ff2d5577}
+}
+.spot-hint{margin:0;padding:0 17px;color:#ffb3c9;font:11px/1.8 'Microsoft YaHei',sans-serif;overflow-wrap:anywhere;word-break:break-word;min-width:0}
+.spot-hint:not(:empty){padding:8px 17px;background:#33131f;border-top:1px solid #6b243e;border-bottom:1px solid #6b243e}
+/* ── 逐行注释版：一行真实源码 + 一行完整注释 ─────────────────────────────
+   刻意占满 .handwrite-plan 全宽（不塞进 plan-columns 的窄列），否则 11px 中文
+   在 200px 里会碎成一条竖线。注释允许在任意字符处折行；行号与代码块都设
+   min-width:0，长宏名不会把卡片撑破。 */
+.handwrite-plan .plan-annotated{margin:10px 0 0;padding:0;border:1px solid #3a5145;border-radius:8px;background:#141d1a;min-width:0}
+.handwrite-plan .plan-annotated>summary{cursor:pointer;padding:9px 12px;color:#bfe3cf;font:600 12px/1.7 'Microsoft YaHei',sans-serif;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .plan-annotated>summary span{margin-left:8px;color:#8fb3a2;font-weight:400;font-size:11px}
+.handwrite-plan .plan-annotated[open]>summary{border-bottom:1px solid #2c3f38}
+.handwrite-plan .ano-list{margin:0;padding:10px 12px;list-style:none;display:grid;gap:0;min-width:0}
+.handwrite-plan .ano-row{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:10px;min-width:0;padding:5px 0}
+.handwrite-plan .ano-row+.ano-row{padding-top:11px;border-top:1px dashed #26382f}
+.handwrite-plan .ano-no{grid-row:1;color:#6f8b7d;font:11px/1.9 Consolas,monospace;text-align:right;user-select:none}
+.handwrite-plan .ano-code{grid-row:1;grid-column:2;display:block;min-width:0;color:#d8e6dd;font:11.5px/1.9 Consolas,'Microsoft YaHei',sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .ano-note{grid-row:2;grid-column:2;margin:2px 0 0;min-width:0;color:#8fbfa4;font:12px/1.95 'Microsoft YaHei',sans-serif;overflow-wrap:anywhere;word-break:break-word}
+.handwrite-plan .ano-note:before{content:"↳ ";color:#5f8a74}
+.handwrite-plan .ano-row.is-anchor{background:linear-gradient(90deg,#1d3a2c,#141d1a 70%);border-radius:6px}
+.handwrite-plan .ano-row.is-anchor .ano-no{color:#ffc07a;font-weight:700}
+.handwrite-plan .ano-row.is-anchor .ano-code{color:#fff2d6}
+.handwrite-plan .ano-row.is-anchor .ano-note{color:#c8e6d4}
+.handwrite-plan .plan-ano-gap{margin:10px 0 0;padding:9px 12px;border:1px dashed #4b3746;border-radius:7px;color:#b7a6bf;font-size:11px;line-height:1.9;overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:650px){
+ .handwrite-plan .ano-row{grid-template-columns:32px minmax(0,1fr);column-gap:8px}
+ .handwrite-plan .ano-list{padding:9px 10px}
+}
+/* ── 手敲区：叠层语法高亮 + 补全弹层 ─────────────────────────────────────
+   做法是经典的「透明文字 textarea + 背后同尺寸 <pre>」：
+   <pre> 负责上色，textarea 负责光标、选区、输入法、撤销。
+   两层必须逐项一致，否则文字和光标会错位——下面这组度量是硬约束：
+     font: 12px/1.9 Consolas,'Cascadia Code',monospace
+     padding: 17px   border: 0   box-sizing: border-box
+     white-space: pre   tab-size: 4
+   改任何一条都要同步改另一层。颜色体系直接复用 .syntax-*，和右侧参考区同源。 */
+/* 手敲区与参考区逐项同度量：11px/1.95 -> 行盒 21.45px，行号列 43px，
+   上内距 17px，代码左起点 43px。两边各自独立滚动，行号由高亮层 sticky 绘制。 */
+.draft-editor{position:relative;display:block;min-width:0;--draft-gutter:60px}
+.draft-editor>.draft-highlight{position:absolute;top:0;right:0;bottom:0;left:0;inset:0;width:100%;height:100%;z-index:0;margin:0;border:0;box-sizing:border-box;overflow:hidden;pointer-events:none;background:#14111b;color:#ecdeed;font:11px/1.95 Consolas,'Cascadia Code',monospace;padding:17px 0;white-space:pre;tab-size:4}
+.draft-editor>.draft-highlight>.ano-gutter{position:sticky;left:0;z-index:1;display:inline-block;box-sizing:border-box;width:var(--draft-gutter);padding:0 12px 0 5px;text-align:right;color:#5e526d;background:#14111b;user-select:none}
+.draft-editor>#code-draft{position:relative;z-index:1;box-sizing:border-box;background:transparent!important;color:transparent!important;caret-color:#ecdeed!important;font:11px/1.95 Consolas,'Cascadia Code',monospace!important;padding:17px 17px 17px var(--draft-gutter)!important;white-space:pre}
+#code-draft::selection{background:#4b3358;color:transparent}
+#code-draft:disabled{color:transparent!important}
+.draft-editor.is-plain>.draft-highlight{display:none}
+.draft-editor.is-plain>#code-draft{color:#ecdeed!important;background:#14111b!important}
+/* 自检降级：叠层不可用时整块退回普通可见文字，绝不留下看不见的代码 */
+.draft-editor.is-plain-fallback>.draft-highlight{display:none}
+.draft-editor.is-plain-fallback>#code-draft{color:#ecdeed!important;background:#14111b!important}
+.draft-suggest{position:absolute;z-index:6;min-width:160px;max-width:min(340px,92%);max-height:210px;overflow:auto;margin:0;padding:4px;border:1px solid #6a4460;border-radius:7px;background:#211a26;box-shadow:0 10px 24px #00000088}
+.draft-suggest[hidden]{display:none}
+.draft-suggest>li{list-style:none;padding:4px 8px;border-radius:5px;color:#d6c8dc;font:12px/1.6 Consolas,'Microsoft YaHei',sans-serif;white-space:normal;overflow-wrap:anywhere;word-break:break-word;cursor:pointer}
+.draft-suggest>li[aria-selected="true"]{background:#3b2233;color:#ffd9e6}
+.draft-suggest>li>small{margin-left:8px;color:#9a8aa2;font-size:10px}

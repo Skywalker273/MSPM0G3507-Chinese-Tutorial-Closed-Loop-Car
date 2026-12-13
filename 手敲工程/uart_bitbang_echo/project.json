@@ -1,0 +1,7 @@
+{
+  "title": "软件UART位中心接收与单字节回显",
+  "sources": [
+    "empty.c"
+  ],
+  "defines": []
+}

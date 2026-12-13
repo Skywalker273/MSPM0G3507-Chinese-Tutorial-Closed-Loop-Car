@@ -1,0 +1,7 @@
+{
+  "title": "软件UART：手工发0x55",
+  "sources": [
+    "empty.c"
+  ],
+  "defines": []
+}

@@ -1,0 +1,9 @@
+{
+  "title": "软件SPI：GPIO逐位读取W25Q64 JEDEC ID",
+  "sources": [
+    "empty.c",
+    "soft_spi.c",
+    "w25q64.c"
+  ],
+  "defines": []
+}

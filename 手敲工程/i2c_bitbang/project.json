@@ -1,0 +1,8 @@
+{
+  "title": "软件I2C①：GPIO发送GY-521地址并读ACK",
+  "sources": [
+    "empty.c",
+    "soft_i2c.c"
+  ],
+  "defines": []
+}

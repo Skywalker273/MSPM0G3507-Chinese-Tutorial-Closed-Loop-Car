@@ -1,0 +1,63 @@
+{
+  "sourceURL": "https://www.ti.com/lit/zip/SLAR172",
+  "resolvedZIP": "https://www.ti.com/lit/df/slar172a/slar172a.zip",
+  "zipSHA256": "6fb5f6cf6eee496171a5f19e9117de267836ca0c915722e1a493386d67c7048a",
+  "pcbSHA256": "7bf45cef92d1815bfc4e364ee4d511d56f308348ef2d9424dcb44179a2e7924f",
+  "pcbSource": "C:\\TI学习教程\\资料\\LP-MSPM0G3507\\design\\LP-MSPM0G3507 Hardware Design Files\\Production_Files_RevA\\Project Outputs\\MCU098_MSPM0G3507_PCB_ASCII.PcbDoc",
+  "bomSource": "C:\\TI学习教程\\资料\\LP-MSPM0G3507\\design\\LP-MSPM0G3507 Hardware Design Files\\Production_Files_RevA\\Project Outputs\\MCU098A(Variant 1)_BOM.xlsx",
+  "sourceRecordCounts": {
+    "Board": 27,
+    "EngineeringChangeOrderOptions": 1,
+    "OutputOptions": 2,
+    "PrinterOptions": 24,
+    "GerberOptions": 1,
+    "AdvancedPlacerOptions": 1,
+    "DesignRuleCheckerOptions": 1,
+    "PinSwapOptions": 1,
+    "TestpointOptions": 1,
+    "Class": 24,
+    "Net": 182,
+    "Component": 260,
+    "ParamItem": 10657,
+    "Polygon": 13,
+    "DXPRule": 74,
+    "Rule": 74,
+    "Embedded": 3,
+    "Arc": 146,
+    "Pad": 835,
+    "Via": 237,
+    "Track": 61865,
+    "Text": 1281,
+    "Fill": 32,
+    "Region": 173,
+    "ComponentBody": 595
+  },
+  "exportCounts": {
+    "components": 260,
+    "componentBodies": 485,
+    "pads": 808,
+    "vias": 237,
+    "tracks": 57533,
+    "arcs": 49,
+    "fills": 10,
+    "regions": 139,
+    "silkscreenText": 279,
+    "missingSTEP": 61,
+    "excludedBodies": 110
+  },
+  "unitConversion": "1 mil = 0.0254 mm; raw MVX/HVX region coordinates = 0.0001 mil; transform Three=[CAD_x,height,-CAD_y]",
+  "assemblyFilter": "Actual DESIGNATOR Text joined via COMPONENT id, then matched to Fitted rows of official Variant 1 BOM. SOURCEDESIGNATOR is not reliable for MSP1/XDS1.",
+  "missingSTEP": {
+    "referenceBodies": 61,
+    "uniqueModels": 21,
+    "actualPayloadFound": false,
+    "scope": "Full native STEP mechanical detail unavailable; only the manufacturer-authored projected contours and height envelopes are exportable."
+  },
+  "renderingLimits": [
+    "Not a scan or complete physical 1:1 mechanical model. Source-authored footprints/body envelopes must not be presented as detailed STEP surfaces.",
+    "Red mask material and lighting are presentation choices based on fab notes; no random component geometry was added.",
+    "Copper regions and via/pad holes are provided; solder fillets and manufacturing variation are not modelled.",
+    "Silkscreen font rendering can differ; geometry follows source positions and strings.",
+    "Board nominal size is 58.42x106.553 mm and nominal thickness1.6mm; expanded Board polygon is kept separate from nominal outline."
+  ]
+}

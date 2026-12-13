@@ -1,0 +1,3545 @@
+[
+  {
+    "name": "PB13",
+    "number": 1,
+    "pincm": "30",
+    "analog": "",
+    "digital": "UART3_RX [2] / TIMA0_C3 [3] / TIMG12_C0 [4] / TIMA0_C1N [5]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.35（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J4.35"
+  },
+  {
+    "name": "PB14",
+    "number": 2,
+    "pincm": "31",
+    "analog": "",
+    "digital": "SPI1_CS3 [2] / SPI1_POCI [3] / SPI0_CS3 [4] / TIMG12_C1 [5] / TIMG8_IDX [6] / TIMA0_C0 [7]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J12.3（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J12.3"
+  },
+  {
+    "name": "PB15",
+    "number": 3,
+    "pincm": "32",
+    "analog": "",
+    "digital": "UART2_TX [2] / SPI1_PICO [3] / UART3_CTS [4] / TIMG8_C0 [5] / TIMG7_C0 [6]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J2.17（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "timx_timer_mode_capture_duty_and_period",
+        "location": "J2_17"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J2_17"
+    ],
+    "verifiedBoardHeader": "J2.17"
+  },
+  {
+    "name": "PB16",
+    "number": 4,
+    "pincm": "33",
+    "analog": "",
+    "digital": "UART2_RX [2] / SPI1_SCK [3] / UART3_RTS [4] / TIMG8_C1 [5] / TIMG7_C1 [6]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J2.11（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "gpio_toggle_output",
+        "location": "J2_11"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J2_11"
+    ],
+    "verifiedBoardHeader": "J2.11"
+  },
+  {
+    "name": "PA12",
+    "number": 5,
+    "pincm": "34",
+    "analog": "",
+    "digital": "UART3_CTS [2] / SPI0_SCK [3] / TIMG0_C0 [4] / CAN_TX [5] / TIMA0_C3 [6] / FCC_IN [7]",
+    "page": 12,
+    "type": "高速 HSIO",
+    "rules": [
+      {
+        "label": "LaunchPad排针纠错",
+        "text": "PA12对应J4.32。旧示例README把PA12/PA13重复写到J4_32；原文保留作差异对照。本表按SLAU873E第20页修正。",
+        "source": "board",
+        "page": 20
+      },
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 12
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "HSIO在VDD≥2.7V、CL=20pF时，DRV=0/1对应表列32/40MHz；实际还要满足负载和信号完整性条件。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.32（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "mcan_loopback",
+        "location": "J4_32/J26_1"
+      },
+      {
+        "example": "mcan_single_message_tx",
+        "location": "J4_32/J26_1"
+      },
+      {
+        "example": "timx_timer_mode_capture_duty_and_period",
+        "location": "J4_32/J26_1"
+      },
+      {
+        "example": "timx_timer_mode_pwm_edge_sleep",
+        "location": "J4_32/J26_1"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J4_32/J26_1"
+    ],
+    "verifiedBoardHeader": "J4.32"
+  },
+  {
+    "name": "PA13",
+    "number": 6,
+    "pincm": "35",
+    "analog": "COMP0_IN2-",
+    "digital": "UART3_RTS [2] / SPI0_POCI [3] / UART3_RX [4] / TIMG0_C1 [5] / CAN_RX [6] / TIMA0_C3N [7]",
+    "page": 12,
+    "type": "高速 HSIO",
+    "rules": [
+      {
+        "label": "LaunchPad排针纠错",
+        "text": "PA13对应J4.31。旧示例README把PA12/PA13重复写到J4_32；原文保留作差异对照。本表按SLAU873E第20页修正。",
+        "source": "board",
+        "page": 20
+      },
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 12
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "HSIO在VDD≥2.7V、CL=20pF时，DRV=0/1对应表列32/40MHz；实际还要满足负载和信号完整性条件。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.31（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "mcan_loopback",
+        "location": "J4_32/J26_3"
+      },
+      {
+        "example": "mcan_single_message_tx",
+        "location": "J4_32/J26_3"
+      },
+      {
+        "example": "timx_timer_mode_pwm_edge_sleep",
+        "location": "J4_32/J26_3"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J4_32/J26_3"
+    ],
+    "verifiedBoardHeader": "J4.31"
+  },
+  {
+    "name": "PA14",
+    "number": 7,
+    "pincm": "36",
+    "analog": "COMP0_IN2+ / A0_12",
+    "digital": "UART0_CTS [2] / SPI0_PICO [3] / UART3_TX [4] / TIMG12_C0 [5] / CLK_OUT [6]",
+    "page": 12,
+    "type": "高速 HSIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 12
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "HSIO在VDD≥2.7V、CL=20pF时，DRV=0/1对应表列32/40MHz；实际还要满足负载和信号完整性条件。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J28_7"
+    ],
+    "locationRefs": [
+      {
+        "example": "sysctl_mclk_syspll",
+        "location": "J28_7"
+      }
+    ],
+    "bookmark": false
+  },
+  {
+    "name": "PA15",
+    "number": 8,
+    "pincm": "37",
+    "analog": "A1_0 / DAC_OUT / OPA0_IN2+ / OPA1_IN2+/ COMP0_IN3+ / COMP1_IN3+",
+    "digital": "UART0_RTS [2] / SPI1_CS2 [3] / I2C1_SCL [4] / TIMA1_C0 [5] / TIMG8_IDX [6] / TIMA1_C0N [7] / TIMA0_C2 [8]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "模拟输出复用",
+        "text": "DAC_OUT 与 ADC、OPA、数字功能共享。启用 DAC 输出并连接到 PA15 时，官方不建议在同一脚再施加外部信号，避免输出冲突。",
+        "source": "datasheet",
+        "page": 72
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J3.30（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "dac12_fixed_voltage_vref_internal",
+        "location": "J3_30"
+      },
+      {
+        "example": "dma_block_transfer",
+        "location": "J3_30"
+      },
+      {
+        "example": "flashctl_multiple_size_write",
+        "location": "J3_30"
+      },
+      {
+        "example": "i2c_controller_rw_multibyte_fifo_poll",
+        "location": "J3_30"
+      },
+      {
+        "example": "mcan_loopback",
+        "location": "J3_30"
+      },
+      {
+        "example": "spi_controller_internal_loopback_poll",
+        "location": "J3_30"
+      },
+      {
+        "example": "spi_peripheral_echo_interrupts",
+        "location": "J3_30"
+      },
+      {
+        "example": "systick_periodic_timer",
+        "location": "J3_30"
+      },
+      {
+        "example": "timx_timer_mode_periodic_sleep",
+        "location": "J3_30"
+      },
+      {
+        "example": "uart_echo_interrupts_standby",
+        "location": "J3_30"
+      },
+      {
+        "example": "uart_rw_multibyte_fifo_poll",
+        "location": "J3_30"
+      },
+      {
+        "example": "uart_rx_multibyte_fifo_dma_interrupts",
+        "location": "J3_30"
+      },
+      {
+        "example": "wwdt_window_mode_periodic_reset",
+        "location": "J3_30"
+      },
+      {
+        "example": "subsystems/fir_low_pass_filter",
+        "location": "J3_30"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J3_30"
+    ],
+    "verifiedBoardHeader": "J3.30"
+  },
+  {
+    "name": "PA16",
+    "number": 9,
+    "pincm": "38",
+    "analog": "A1_1 / OPA1_OUT",
+    "digital": "COMP2_OUT [2] / SPI1_POCI [3] / I2C1_SDA [4] / TIMA1_C1 [5] / TIMA1_C1N [6] / TIMA0_C2N [7] / FCC_IN [8]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "本版板载接线核对",
+        "text": "J3.29由J15选择信号：PA16和PA18不是同一个网，核对J15后再测运放输出；PA18还涉及默认BSL启动条件。",
+        "source": "board",
+        "page": 20
+      },
+      {
+        "label": "模拟输出复用",
+        "text": "包含 ADC1 通道1 与 OPA1_OUT；用作模拟输出时先核对外接信号是否也在驱动该脚。J15 可把它连接到 BoosterPack。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "经J15选择后到J3.29（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "opa_general_purpose_rri",
+        "location": "J3_29"
+      },
+      {
+        "example": "spi_controller_internal_loopback_poll",
+        "location": "J3_29"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J3_29"
+    ],
+    "verifiedBoardHeader": "经J15选择后到J3.29"
+  },
+  {
+    "name": "PA17",
+    "number": 10,
+    "pincm": "39",
+    "analog": "A1_2 / OPA1_IN1- / COMP0_IN1-",
+    "digital": "UART1_TX [2] / SPI1_SCK [3] / I2C1_SCL [4] / TIMA0_C3 [5] / TIMG7_C0 [6] / TIMA1_C0 [7]",
+    "page": 12,
+    "type": "带 SHUTDOWN 唤醒",
+    "rules": [
+      {
+        "label": "SHUTDOWN 唤醒",
+        "text": "表6-2 标为 Standard with wake，支持最低功耗 SHUTDOWN 的专用唤醒能力。仍需正确配置，不能仅因接入信号就认为自动唤醒。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J3.28（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "opa_general_purpose_rri",
+        "location": "J3_28"
+      },
+      {
+        "example": "spi_controller_internal_loopback_poll",
+        "location": "J3_28"
+      },
+      {
+        "example": "rtos/drivers/adc_singlechannel",
+        "location": "J3_28"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J3_28"
+    ],
+    "verifiedBoardHeader": "J3.28"
+  },
+  {
+    "name": "PA18",
+    "number": 11,
+    "pincm": "40",
+    "analog": "A1_3 / OPA1_IN1+ / COMP0_IN1+ / GPAMP_IN-",
+    "digital": "UART1_RX [2] / SPI1_PICO [3] / I2C1_SDA [4] / TIMA0_C3N [5] / TIMG7_C1 [6] / TIMA1_C1 [7]/Default BSL_Invoke",
+    "page": 12,
+    "type": "带 SHUTDOWN 唤醒",
+    "rules": [
+      {
+        "label": "启动复用",
+        "text": "默认 BSL 触发脚。GPIO 触发启用且启动检查执行时，启动阶段的有效高电平可能进入 BSL。外接电路必须兼顾上电/复位电平；引脚与极性可通过 NONMAIN 配置修改。不能概括为永远不能接东西。",
+        "source": "bootloader",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J3_26/J3_29"
+    ],
+    "locationRefs": [
+      {
+        "example": "spi_controller_echo_interrupts",
+        "location": "J3_26/J3_29"
+      },
+      {
+        "example": "spi_controller_internal_loopback_poll",
+        "location": "J3_26/J3_29"
+      },
+      {
+        "example": "rtos/drivers/gpio_interrupt",
+        "location": "J3_26/J3_29"
+      },
+      {
+        "example": "subsystems/pushbutton_change_pwm",
+        "location": "J3_26/J3_29"
+      }
+    ],
+    "bookmark": true
+  },
+  {
+    "name": "PA19",
+    "number": 12,
+    "pincm": "41",
+    "analog": "",
+    "digital": "SWDIO [2]",
+    "page": 12,
+    "type": "高速 HSIO",
+    "rules": [
+      {
+        "label": "调试复用",
+        "text": "SWDIO 调试数据脚。连接 XDS110 调试时保留其调试用途；重用前规划如何恢复调试连接。J101 13:14 对应 SWDIO。",
+        "source": "board",
+        "page": 9
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "HSIO在VDD≥2.7V、CL=20pF时，DRV=0/1对应表列32/40MHz；实际还要满足负载和信号完整性条件。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J101 SWDIO通路（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": true,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J101 SWDIO通路"
+  },
+  {
+    "name": "PA20",
+    "number": 13,
+    "pincm": "42",
+    "analog": "",
+    "digital": "SWCLK [2]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "调试复用",
+        "text": "SWCLK 调试时钟脚。调试过程中额外负载或冲突驱动可能影响连接；J101 15:16 对应 SWCLK。",
+        "source": "board",
+        "page": 9
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J101 SWCLK通路（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": true,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J101 SWCLK通路"
+  },
+  {
+    "name": "PB17",
+    "number": 14,
+    "pincm": "43",
+    "analog": "A1_4 / COMP1_IN2-",
+    "digital": "UART2_TX [2] / SPI0_PICO [3] / SPI1_CS1 [4] / TIMA1_C0 [5] / TIMA0_C2 [6]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J2.18（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "spi_peripheral_echo_interrupts",
+        "location": "J2_18"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J2_18"
+    ],
+    "verifiedBoardHeader": "J2.18"
+  },
+  {
+    "name": "PB18",
+    "number": 15,
+    "pincm": "44",
+    "analog": "A1_5 / COMP1_IN2+",
+    "digital": "UART2_RX [2] / SPI0_SCK [3] / SPI1_CS2 [4] / TIMA1_C1 [5] / TIMA0_C2N [6]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "纠正常见混淆",
+        "text": "PB18 不是默认 BSL 触发脚，默认是 PA18。PB18 具有 ADC1_5、UART2_RX、SPI0_SCK 等复用；若人为重配 BSL 引脚，须以实际 NONMAIN 配置为准。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J3.25（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": true,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J3.25"
+  },
+  {
+    "name": "PB19",
+    "number": 16,
+    "pincm": "45",
+    "analog": "A1_6 / COMP2_IN1+ / OPA1_IN0+",
+    "digital": "COMP2_OUT [2] / SPI0_POCI [3] / TIMG8_C1 [4] / UART0_CTS [5] / TIMG7_C1 [6]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J3.23（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "opa_general_purpose_rri",
+        "location": "J3_23"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J3_23"
+    ],
+    "verifiedBoardHeader": "J3.23"
+  },
+  {
+    "name": "PA21",
+    "number": 17,
+    "pincm": "46",
+    "analog": "A1_7 / COMP2_IN1- / VREF-",
+    "digital": "UART2_TX [2] / TIMG8_C0 [3] / UART1_CTS [4] / TIMA0_C0 [5] / TIMG6_C0 [6]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "本版板载接线核对",
+        "text": "LP板上R3默认把VREF−/PA21接GND；R10默认未焊，不是无条件直通J28.8。未处理该接地支路前，不把PA21设为输出高。使用参考时保留正确模拟地与去耦。",
+        "source": "board",
+        "page": 20
+      },
+      {
+        "label": "参考电压复用",
+        "text": "与 VREF- 共享。选择外部参考电压时要遵循参考电压输入条件；不能同时按普通 GPIO 任意接线。",
+        "source": "datasheet",
+        "page": 12
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "R3默认接GND；R10未焊，非默认直通J28.8（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "comp_lp_dac_vref_internal",
+        "location": "J28_8"
+      },
+      {
+        "example": "dac12_fixed_voltage_vref_internal",
+        "location": "J28_8"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J28_8"
+    ],
+    "verifiedBoardHeader": "R3默认接GND；R10未焊，非默认直通J28.8"
+  },
+  {
+    "name": "PA22",
+    "number": 18,
+    "pincm": "47",
+    "analog": "A0_7 / GPAMP_OUT / OPA0_OUT",
+    "digital": "UART2_RX [2] / TIMG8_C1 [3] / UART1_RTS [4] / TIMA0_C1 [5] / CLK_OUT [6] / TIMA0_C0N [7] / TIMG6_C1 [8]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "板载模拟电路",
+        "text": "OPA0_OUT / GPAMP_OUT 复用；官方板光传感器相关电路通过 J16 接入。测外部信号前核对 J16。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J3.24；J16 出厂接光传感器支路（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "rtos/drivers/adc_singlechannel",
+        "location": "J3_24"
+      },
+      {
+        "example": "subsystems/task_scheduler",
+        "location": "J3_24"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J3_24"
+    ],
+    "verifiedBoardHeader": "J3.24；J16 出厂接光传感器支路"
+  },
+  {
+    "name": "PB20",
+    "number": 19,
+    "pincm": "48",
+    "analog": "A0_6 / OPA1_IN0-",
+    "digital": "SPI0_CS2 [2] / SPI1_CS0 [3] / TIMA0_C2 [4] / TIMG12_C0 [5] / TIMA_FAL1 [6] / TIMA0_C1 [7] / TIMA1_C1N [8]",
+    "page": 14,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.36（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J4.36"
+  },
+  {
+    "name": "PB21",
+    "number": 20,
+    "pincm": "49",
+    "analog": "COMP2_IN0+",
+    "digital": "SPI1_POCI [2] / TIMG8_C0 [3]",
+    "page": 14,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "板载按键",
+        "text": "官方示例将 PB21 接 S2 按键到 GND，使用内部上拉；按下为低。不要把它按下时的低电平误认为输入故障。",
+        "source": "board",
+        "page": 11
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "板载S2 / 下侧排针J27：须按20页核对孔号（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "gpio_input_capture",
+        "location": "J27_4"
+      },
+      {
+        "example": "gpio_software_poll",
+        "location": "J27_4"
+      },
+      {
+        "example": "mcan_single_message_tx",
+        "location": "J27_4"
+      },
+      {
+        "example": "rtos/drivers/gpio_interrupt",
+        "location": "J27_4"
+      },
+      {
+        "example": "subsystems/pushbutton_change_pwm",
+        "location": "J27_4"
+      },
+      {
+        "example": "subsystems/task_scheduler",
+        "location": "J27_4"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J27_4"
+    ],
+    "verifiedBoardHeader": "板载S2 / 下侧排针J27：须按20页核对孔号"
+  },
+  {
+    "name": "PB22",
+    "number": 21,
+    "pincm": "50",
+    "analog": "COMP2_IN0-",
+    "digital": "SPI1_PICO [2] / TIMG8_C1 [3]",
+    "page": 14,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "板载 LED",
+        "text": "通过 J5 接 RGB 蓝色通道；作为其他功能使用时核对 LED 负载与 J5。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "板载蓝灯 / J5 出厂已接通（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "gpio_toggle_output",
+        "location": "J27_5"
+      },
+      {
+        "example": "spi_controller_echo_interrupts",
+        "location": "J27_5"
+      },
+      {
+        "example": "sysctl_power_policy_sleep_to_stop",
+        "location": "J27_5"
+      },
+      {
+        "example": "rtos/drivers/gpio_interrupt",
+        "location": "J27_5"
+      },
+      {
+        "example": "subsystems/pushbutton_change_pwm",
+        "location": "J27_5"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J27_5"
+    ],
+    "verifiedBoardHeader": "板载蓝灯 / J5 出厂已接通"
+  },
+  {
+    "name": "PB23",
+    "number": 22,
+    "pincm": "51",
+    "analog": "",
+    "digital": "SPI1_SCK [2] / COMP0_OUT [3] / TIMA_FAL0 [4]",
+    "page": 14,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": false
+  },
+  {
+    "name": "PB24",
+    "number": 23,
+    "pincm": "52",
+    "analog": "A0_5 / COMP1_IN1+",
+    "digital": "SPI0_CS3 [2] / SPI0_CS1 [3] / TIMA0_C3 [4] / TIMG12_C1 [5] / TIMA0_C1N [6] / TIMA1_C0N [7]",
+    "page": 14,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "板载传感器",
+        "text": "J9 默认将 PB24 接热敏电阻电路。读外部模拟量时先隔离或核对这个信号来源。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J1.6（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": true,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J1.6"
+  },
+  {
+    "name": "PA23",
+    "number": 24,
+    "pincm": "53",
+    "analog": "COMP1_IN1- / VREF+",
+    "digital": "UART2_TX [2] / SPI0_CS3 [3] / TIMA0_C3 [4] / TIMG0_C0 [5] / UART3_CTS [6] / TIMG7_C0 [7]/ TIMG8_C0 [8]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "本版板载接线核对",
+        "text": "VREF+/PA23默认由C8向VREF−去耦，C7默认未焊；R22默认未焊，J28.10不是默认直通测试点。内部参考不是模块电源，不向此脚外加5V。",
+        "source": "board",
+        "page": 20
+      },
+      {
+        "label": "参考电压复用",
+        "text": "与 VREF+ 共享。外部参考、比较器和数字功能需要按实际配置避免冲突。",
+        "source": "datasheet",
+        "page": 12
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "R22未焊，非默认直通J28.10；VREF+保留去耦（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": true,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "R22未焊，非默认直通J28.10；VREF+保留去耦"
+  },
+  {
+    "name": "PA24",
+    "number": 25,
+    "pincm": "54",
+    "analog": "A0_3 / OPA0_IN1-",
+    "digital": "UART2_RX [2] / SPI0_CS2 [3] / TIMA0_C3N [4] / TIMG0_C1 [5] / UART3_RTS [6] / TIMG7_C1 [7] / TIMA1_C1 [8]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 12
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J3.27（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J3.27"
+  },
+  {
+    "name": "PA25",
+    "number": 26,
+    "pincm": "55",
+    "analog": "A0_2 / OPA0_IN1+",
+    "digital": "UART3_RX [2] / SPI1_CS3 [3] / TIMG12_C1 [4] / TIMA0_C3 [5] / TIMA0_C1N [6]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 12
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J1.2（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "adc12_single_conversion",
+        "location": "J1_2"
+      },
+      {
+        "example": "adc12_single_conversion_vref_internal",
+        "location": "J1_2"
+      },
+      {
+        "example": "adc12_triggered_by_timer_event",
+        "location": "J1_2"
+      },
+      {
+        "example": "subsystems/adc_to_uart",
+        "location": "J1_2"
+      },
+      {
+        "example": "subsystems/fir_low_pass_filter",
+        "location": "J1_2"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J1_2"
+    ],
+    "verifiedBoardHeader": "J1.2"
+  },
+  {
+    "name": "PB25",
+    "number": 27,
+    "pincm": "56",
+    "analog": "A0_4",
+    "digital": "UART0_CTS [2] / SPI0_CS0 [3] / TIMA_FAL2 [4]",
+    "page": 14,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": false
+  },
+  {
+    "name": "PB26",
+    "number": 28,
+    "pincm": "57",
+    "analog": "COMP1_IN0+",
+    "digital": "UART0_RTS [2] / SPI0_CS1 [3] / TIMA0_C3 [4] / TIMG6_C0 [5] / TIMA1_C0 [6]",
+    "page": 14,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "板载 LED",
+        "text": "通过 J6 接 RGB 红色通道。复用其他外设时核对 LED 和跳线。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "板载 RGB 红灯 / J6 出厂已接通（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "gpio_toggle_output",
+        "location": "J27_8"
+      },
+      {
+        "example": "i2c_controller_rw_repeated_start_fifo_interrupts",
+        "location": "J27_8"
+      },
+      {
+        "example": "i2c_target_rw_multibyte_fifo_poll",
+        "location": "J27_8"
+      },
+      {
+        "example": "subsystems/pushbutton_change_pwm",
+        "location": "J27_8"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J27_8"
+    ],
+    "verifiedBoardHeader": "板载 RGB 红灯 / J6 出厂已接通"
+  },
+  {
+    "name": "PB27",
+    "number": 29,
+    "pincm": "58",
+    "analog": "COMP1_IN0-",
+    "digital": "COMP2_OUT [2] / SPI1_CS1 [3] / TIMA0_C3N [4] / TIMG6_C1 [5] / TIMA1_C1 [6]",
+    "page": 14,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "板载 LED",
+        "text": "通过 J7 接 RGB 绿色通道。复用其他外设时核对 LED 和跳线。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "板载 RGB 绿灯 / J7 出厂已接通（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "gpio_toggle_output",
+        "location": "J27_10"
+      },
+      {
+        "example": "subsystems/pushbutton_change_pwm",
+        "location": "J27_10"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J27_10"
+    ],
+    "verifiedBoardHeader": "板载 RGB 绿灯 / J7 出厂已接通"
+  },
+  {
+    "name": "PA26",
+    "number": 30,
+    "pincm": "59",
+    "analog": "A0_1 / COMP0_IN0+ / OPA0_IN0+ / GPAMP_IN+",
+    "digital": "UART3_TX [2] / SPI1_CS0 [3] / TIMG8_C0 [4] / TIMA_FAL0 [5] / CAN_TX [6] / TIMG7_C0 [7]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "板载模拟电路",
+        "text": "光传感器相关电路通过 J18 接到 OPA0_IN0+。该脚也可复用 CAN_TX；换用途时核对 J18 和模拟配置。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J1.5（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "comp_lp_dac_vref_internal",
+        "location": "J1_5"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J1_5"
+    ],
+    "verifiedBoardHeader": "J1.5"
+  },
+  {
+    "name": "PA27",
+    "number": 31,
+    "pincm": "60",
+    "analog": "A0_0 / COMP0_IN0- / OPA0_IN0-",
+    "digital": "RTC_OUT [2] / SPI1_CS1 [3] / TIMG8_C1 [4] / TIMA_FAL2 [5] / CAN_RX [6] / TIMG7_C1 [7]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "板载模拟电路",
+        "text": "光传感器相关电路通过 J17 接到 OPA0_IN0-。该脚也可复用 CAN_RX；换用途时核对 J17 和模拟配置。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J1.8（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": true,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J1.8"
+  },
+  {
+    "name": "VCORE",
+    "number": 32,
+    "pincm": "N/A",
+    "analog": "",
+    "digital": "",
+    "page": 11,
+    "type": "电源/复位",
+    "rules": [
+      {
+        "label": "禁止外接负载",
+        "text": "只连接规定的 CVCORE 电容；不得外加电压，也不得连接外部负载。它不能用作模块电源。",
+        "source": "datasheet",
+        "page": 26
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": true
+  },
+  {
+    "name": "PA0",
+    "number": 33,
+    "pincm": "1",
+    "analog": "",
+    "digital": "UART0_TX [2] / I2C0_SDA [3] / TIMA0_C0 [4] / TIMA_FAL1 [5] / TIMG8_C1 [6] / FCC_IN [7] /(Default BSL I2C_SDA)",
+    "page": 11,
+    "type": "开漏 ODIO",
+    "rules": [
+      {
+        "label": "开漏输出",
+        "text": "5V 容忍开漏 IO；输出高需要外部上拉。作为 UART TX 时也需要上拉。板载 J19 选择上拉电压，J4 接红色 LED1；先保持本课程 3.3V 上拉。",
+        "source": "datasheet",
+        "page": 76
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "VDD≥2.7V时，ODIO输入高电平阈值最低2.0V，低电平上限0.8V；其他供电条件见表。不要将门限值与推荐上拉电压混为一谈。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "ODIO切换特性按FM+、CL=20–100pF等条件给出；上升过程受上拉与负载影响。不能套用推挽GPIO的速度结论。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "板载红灯 LED1 / J4 出厂已接通；PA0 为开漏（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "adc12_single_conversion",
+        "location": "J27_9"
+      },
+      {
+        "example": "adc12_single_conversion_vref_internal",
+        "location": "J27_9"
+      },
+      {
+        "example": "comp_lp_dac_vref_internal",
+        "location": "J27_9"
+      },
+      {
+        "example": "dma_block_transfer",
+        "location": "J27_9"
+      },
+      {
+        "example": "flashctl_multiple_size_write",
+        "location": "J27_9"
+      },
+      {
+        "example": "gpio_input_capture",
+        "location": "J27_9"
+      },
+      {
+        "example": "gpio_software_poll",
+        "location": "J27_9"
+      },
+      {
+        "example": "i2c_controller_rw_multibyte_fifo_poll",
+        "location": "J27_9"
+      },
+      {
+        "example": "mcan_loopback",
+        "location": "J27_9"
+      },
+      {
+        "example": "spi_controller_internal_loopback_poll",
+        "location": "J27_9"
+      },
+      {
+        "example": "spi_peripheral_echo_interrupts",
+        "location": "J27_9"
+      },
+      {
+        "example": "sysctl_mclk_syspll",
+        "location": "J27_9"
+      },
+      {
+        "example": "sysctl_power_policy_sleep_to_stop",
+        "location": "J27_9"
+      },
+      {
+        "example": "systick_periodic_timer",
+        "location": "J27_9"
+      },
+      {
+        "example": "timg_qei_mode",
+        "location": "J27_9"
+      },
+      {
+        "example": "timx_timer_mode_periodic_sleep",
+        "location": "J27_9"
+      },
+      {
+        "example": "uart_echo_interrupts_standby",
+        "location": "J27_9"
+      },
+      {
+        "example": "uart_rw_multibyte_fifo_poll",
+        "location": "J27_9"
+      },
+      {
+        "example": "uart_rx_multibyte_fifo_dma_interrupts",
+        "location": "J27_9"
+      },
+      {
+        "example": "wwdt_window_mode_periodic_reset",
+        "location": "J27_9"
+      },
+      {
+        "example": "rtos/drivers/adc_singlechannel",
+        "location": "J27_9"
+      },
+      {
+        "example": "rtos/drivers/empty_freertos",
+        "location": "J27_9"
+      },
+      {
+        "example": "rtos/drivers/gpio_interrupt",
+        "location": "J27_9"
+      },
+      {
+        "example": "rtos/drivers/uart_echo",
+        "location": "J27_9"
+      },
+      {
+        "example": "rtos/kernel/blink_led",
+        "location": "J27_9"
+      },
+      {
+        "example": "subsystems/adc_to_uart",
+        "location": "J27_9"
+      },
+      {
+        "example": "subsystems/task_scheduler",
+        "location": "J27_9"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J27_9"
+    ],
+    "verifiedBoardHeader": "板载红灯 LED1 / J4 出厂已接通；PA0 为开漏"
+  },
+  {
+    "name": "PA1",
+    "number": 34,
+    "pincm": "2",
+    "analog": "",
+    "digital": "UART0_RX [2] / I2C0_SCL [3] / TIMA0_C1 [4] / TIMA_FAL2 [5] / TIMG8_IDX [6] / TIMG8_C0 [7] /(Default BSL I2C_SCL)",
+    "page": 11,
+    "type": "开漏 ODIO",
+    "rules": [
+      {
+        "label": "开漏输出",
+        "text": "5V 容忍开漏 IO；输出高需要外部上拉。板载 J20 选择上拉电压。不要以为该脚能像推挽输出一样主动拉高。",
+        "source": "datasheet",
+        "page": 76
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "VDD≥2.7V时，ODIO输入高电平阈值最低2.0V，低电平上限0.8V；其他供电条件见表。不要将门限值与推荐上拉电压混为一谈。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "ODIO切换特性按FM+、CL=20–100pF等条件给出；上升过程受上拉与负载影响。不能套用推挽GPIO的速度结论。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": true
+  },
+  {
+    "name": "PA28",
+    "number": 35,
+    "pincm": "3",
+    "analog": "",
+    "digital": "UART0_TX [2] / I2C0_SDA [3] / TIMA0_C3 [4] / TIMA_FAL0 [5] / TIMG7_C0 [6] / TIMA1_C0 [ 7]",
+    "page": 12,
+    "type": "高驱动 HDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 12
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "高驱动的冷门要求",
+        "text": "DRV=1高驱动配置时，官方要求串联电阻限制信号边沿速率。表中20mA等电流条件带有VDD/DRV/输出电平要求，不能当成任意负载的供电额定值。",
+        "source": "datasheet",
+        "page": 37
+      },
+      {
+        "label": "速度也有条件",
+        "text": "HDIO在VDD≥2.7V、CL=20pF时，表列端口输出频率20MHz；提高驱动强度不能无限提高信号频率。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.38（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J4.38"
+  },
+  {
+    "name": "PA29",
+    "number": 36,
+    "pincm": "4",
+    "analog": "",
+    "digital": "I2C1_SCL [2] / UART2_RTS [3] / TIMG8_C0 [4] / TIMG6_C0 [5]",
+    "page": 12,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 12
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J12.1（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "timg_qei_mode",
+        "location": "J12_1"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J12_1"
+    ],
+    "verifiedBoardHeader": "J12.1"
+  },
+  {
+    "name": "PA30",
+    "number": 37,
+    "pincm": "5",
+    "analog": "",
+    "digital": "I2C1_SDA [2] / UART2_CTS [3] / TIMG8_C1 [4] / TIMG6_C1 [5]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J12.2（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "timg_qei_mode",
+        "location": "J12_2"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J12_2"
+    ],
+    "verifiedBoardHeader": "J12.2"
+  },
+  {
+    "name": "NRST",
+    "number": 38,
+    "pincm": "N/A",
+    "analog": "",
+    "digital": "",
+    "page": 11,
+    "type": "电源/复位",
+    "rules": [
+      {
+        "label": "复位",
+        "text": "低有效复位。芯片启动要求 NRST 拉高至 VDD。复位信号和 BSL 触发信号共同影响启动过程。",
+        "source": "datasheet",
+        "page": 76
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": true
+  },
+  {
+    "name": "PA31",
+    "number": 39,
+    "pincm": "6",
+    "analog": "",
+    "digital": "UART0_RX [2] / I2C0_SCL [3] / TIMA0_C3N [4] / TIMG12_C1 [5] / CLK_OUT [6]/ TIMG7_C1 [7] / TIMA1_C1 [8]",
+    "page": 13,
+    "type": "高驱动 HDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "高驱动的冷门要求",
+        "text": "DRV=1高驱动配置时，官方要求串联电阻限制信号边沿速率。表中20mA等电流条件带有VDD/DRV/输出电平要求，不能当成任意负载的供电额定值。",
+        "source": "datasheet",
+        "page": 37
+      },
+      {
+        "label": "速度也有条件",
+        "text": "HDIO在VDD≥2.7V、CL=20pF时，表列端口输出频率20MHz；提高驱动强度不能无限提高信号频率。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.37（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J4.37"
+  },
+  {
+    "name": "VDD",
+    "number": 40,
+    "pincm": "N/A",
+    "analog": "",
+    "digital": "",
+    "page": 11,
+    "type": "电源/复位",
+    "rules": [
+      {
+        "label": "供电条件",
+        "text": "芯片推荐供电 1.62–3.6V；官方板外部 3.3V 电源接入要求另见板卡手册。USB 的 5V 与芯片 VDD 不是同一电源节点。",
+        "source": "datasheet",
+        "page": 25
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": true
+  },
+  {
+    "name": "VSS",
+    "number": 41,
+    "pincm": "N/A",
+    "analog": "",
+    "digital": "",
+    "page": 11,
+    "type": "电源/复位",
+    "rules": [
+      {
+        "label": "地参考",
+        "text": "芯片地。外部信号电平必须以适当的共同地参考判断；核对电源与信号连接图。",
+        "source": "datasheet",
+        "page": 76
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": true
+  },
+  {
+    "name": "PA2",
+    "number": 42,
+    "pincm": "7",
+    "analog": "ROSC",
+    "digital": "TIMG8_C1 [2] / SPI0_CS0 [3] / TIMG7_C1 [4] / SPI1_CS0 [5]",
+    "page": 11,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "时钟复用",
+        "text": "ROSC 用于频率校正回路 FCL 的外部参考电阻。未使用 FCL 时可以作数字 IO；使用前核对时钟方案和板上参考电阻连接。",
+        "source": "datasheet",
+        "page": 76
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J28_1"
+    ],
+    "locationRefs": [
+      {
+        "example": "spi_controller_internal_loopback_poll",
+        "location": "J28_1"
+      }
+    ],
+    "bookmark": true
+  },
+  {
+    "name": "PA3",
+    "number": 43,
+    "pincm": "8",
+    "analog": "LFXIN",
+    "digital": "TIMG8_C0 [2] / SPI0_CS1 [3] / UART2_CTS [4] / TIMA0_C2 [5] / COMP1_OUT [6] / TIMG7_C0 [7] / TIMA0_C1 [8] / I2C1_SDA [9]",
+    "page": 11,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "晶振复用",
+        "text": "LFXIN 复用。板载低频晶体电路会占用相关脚；启用 LFXT 时按官方晶体连接使用，不能同时接入相冲突的普通信号。",
+        "source": "board",
+        "page": 15
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": true
+  },
+  {
+    "name": "PA4",
+    "number": 44,
+    "pincm": "9",
+    "analog": "LFXOUT",
+    "digital": "TIMG8_C1 [2] / SPI0_POCI [3] / UART2_RTS [4] / TIMA0_C3 [5] / LFCLK_IN [6] / TIMG7_C1 [7] / TIMA0_C1N [8] / I2C1_SCL [9]",
+    "page": 11,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "晶振复用",
+        "text": "LFXOUT / LFCLK_IN 复用。使用低频晶体或外部时钟时先核对信号方向和板上电路。",
+        "source": "board",
+        "page": 15
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": true
+  },
+  {
+    "name": "PA5",
+    "number": 45,
+    "pincm": "10",
+    "analog": "HFXIN",
+    "digital": "TIMG8_C0 [2] / SPI0_PICO [3] / TIMA_FAL1 [4] / TIMG0_C0 [5] / TIMG6_C0 [6] / FCC_IN [7]",
+    "page": 11,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "晶振复用",
+        "text": "HFXIN 复用。官方 MCAN 示例可能使用板载高频晶体；先查 SysConfig 时钟源与晶体电路。",
+        "source": "board",
+        "page": 15
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J28_4"
+    ],
+    "locationRefs": [
+      {
+        "example": "mcan_loopback",
+        "location": "J28_4"
+      },
+      {
+        "example": "mcan_single_message_tx",
+        "location": "J28_4"
+      }
+    ],
+    "bookmark": true
+  },
+  {
+    "name": "PA6",
+    "number": 46,
+    "pincm": "11",
+    "analog": "HFXOUT",
+    "digital": "TIMG8_C1 [2] / SPI0_SCK [3] / TIMA_FAL0 [4] / TIMG0_C1 [5] / HFCLK_IN [6] / TIMG6_C1 [ 7] / TIMA0_C2N [8]",
+    "page": 11,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "晶振复用",
+        "text": "HFXOUT / HFCLK_IN 复用。晶体输出与外部数字时钟输入是不同用法，按所选时钟模式核对。",
+        "source": "board",
+        "page": 15
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J28_5"
+    ],
+    "locationRefs": [
+      {
+        "example": "mcan_loopback",
+        "location": "J28_5"
+      },
+      {
+        "example": "mcan_single_message_tx",
+        "location": "J28_5"
+      }
+    ],
+    "bookmark": true
+  },
+  {
+    "name": "PB0",
+    "number": 47,
+    "pincm": "12",
+    "analog": "",
+    "digital": "UART0_TX [2] / SPI1_CS2 [3] / TIMA1_C0 [4] / TIMA0_C2 [5]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J2.12（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J2.12"
+  },
+  {
+    "name": "PB1",
+    "number": 48,
+    "pincm": "13",
+    "analog": "",
+    "digital": "UART0_RX [2] / SPI1_CS3 [3] / TIMA1_C1 [4] / TIMA0_C2N [5]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.39（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J4.39"
+  },
+  {
+    "name": "PA7",
+    "number": 49,
+    "pincm": "14",
+    "analog": "",
+    "digital": "COMP0_OUT [2] / CLK_OUT [3] / TIMG8_C0 [4] / TIMA0_C2 [5] / TIMG8_IDX [6] / TIMG7_C1 [7] / TIMA0_C1 [8]",
+    "page": 11,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 11
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": false
+  },
+  {
+    "name": "PB2",
+    "number": 50,
+    "pincm": "15",
+    "analog": "",
+    "digital": "UART3_TX [2] / UART2_CTS [3] / I2C1_SCL [4] / TIMA0_C3 [5] / UART1_CTS [6] / TIMG6_C0 [ 7] / TIMA1_C0 [8]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J1.9（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "i2c_controller_rw_multibyte_fifo_poll",
+        "location": "J1_9"
+      },
+      {
+        "example": "i2c_controller_rw_repeated_start_fifo_interrupts",
+        "location": "J1_9"
+      },
+      {
+        "example": "i2c_target_rw_multibyte_fifo_poll",
+        "location": "J1_9"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J1_9"
+    ],
+    "verifiedBoardHeader": "J1.9"
+  },
+  {
+    "name": "PB3",
+    "number": 51,
+    "pincm": "16",
+    "analog": "",
+    "digital": "UART3_RX [2] / UART2_RTS [3] / I2C1_SDA [4] / TIMA0_C3N[5] / UART1_RTS [6] / TIMG6_C1 [7] / TIMA1_C1 [8]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J1.10（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "i2c_controller_rw_multibyte_fifo_poll",
+        "location": "J1_10"
+      },
+      {
+        "example": "i2c_controller_rw_repeated_start_fifo_interrupts",
+        "location": "J1_10"
+      },
+      {
+        "example": "i2c_target_rw_multibyte_fifo_poll",
+        "location": "J1_10"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J1_10"
+    ],
+    "verifiedBoardHeader": "J1.10"
+  },
+  {
+    "name": "PB4",
+    "number": 52,
+    "pincm": "17",
+    "analog": "",
+    "digital": "UART1_TX [2] / UART3_CTS [3] / TIMA1_C0 [4] / TIMA0_C2 [5] / TIMA1_C0N [6]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.40（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J4.40"
+  },
+  {
+    "name": "PB5",
+    "number": 53,
+    "pincm": "18",
+    "analog": "",
+    "digital": "UART1_RX [2] / UART3_RTS [3] / TIMA1_C1 [4] / TIMA0_C2N [5] / TIMA1_C1N [6]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": false
+  },
+  {
+    "name": "PA8",
+    "number": 54,
+    "pincm": "19",
+    "analog": "",
+    "digital": "UART1_TX [2] / SPI0_CS0 [3] / UART0_RTS [4] / TIMA0_C0 [5] / TIMA1_C0N [6]",
+    "page": 11,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 11
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": false
+  },
+  {
+    "name": "PA9",
+    "number": 55,
+    "pincm": "20",
+    "analog": "",
+    "digital": "UART1_RX [2] / SPI0_PICO [3] / UART0_CTS [4] / TIMA0_C1 [5] / RTC_OUT [6] / TIMA0_C0N [7] / TIMA1_C1N [8] / CLK_OUT [9]",
+    "page": 11,
+    "type": "高速 HSIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 11
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "HSIO在VDD≥2.7V、CL=20pF时，DRV=0/1对应表列32/40MHz；实际还要满足负载和信号完整性条件。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": false
+  },
+  {
+    "name": "PA10",
+    "number": 56,
+    "pincm": "21",
+    "analog": "",
+    "digital": "UART0_TX [2] / SPI0_POCI [3] / I2C0_SDA [4] / TIMA1_C0 [5] / TIMG12_C0 [6] / TIMA0_C2 [7] / I2C1_SDA [8] / CLK_OUT [9]/(Default BSL UART_TX)",
+    "page": 12,
+    "type": "高驱动 HDIO",
+    "rules": [
+      {
+        "label": "串口与 BSL 通信",
+        "text": "默认 BSL UART_TX，也是板载 XDS110 回传串口 TX。J21 1:2 选 XDS 通路；重用时先核对 J21、J101 和外部线路。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "高驱动的冷门要求",
+        "text": "DRV=1高驱动配置时，官方要求串联电阻限制信号边沿速率。表中20mA等电流条件带有VDD/DRV/输出电平要求，不能当成任意负载的供电额定值。",
+        "source": "datasheet",
+        "page": 37
+      },
+      {
+        "label": "速度也有条件",
+        "text": "HDIO在VDD≥2.7V、CL=20pF时，表列端口输出频率20MHz；提高驱动强度不能无限提高信号频率。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.34（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "uart_echo_interrupts_standby",
+        "location": "J4_34/J26_5"
+      },
+      {
+        "example": "uart_rw_multibyte_fifo_poll",
+        "location": "J4_34/J26_5"
+      },
+      {
+        "example": "uart_rx_multibyte_fifo_dma_interrupts",
+        "location": "J4_34/J26_5"
+      },
+      {
+        "example": "rtos/drivers/adc_singlechannel",
+        "location": "J4_34/J26_5"
+      },
+      {
+        "example": "rtos/drivers/uart_echo",
+        "location": "J4_34/J26_5"
+      },
+      {
+        "example": "subsystems/adc_to_uart",
+        "location": "J4_34/J26_5"
+      },
+      {
+        "example": "subsystems/pushbutton_change_pwm",
+        "location": "J4_34/J26_5"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J4_34/J26_5"
+    ],
+    "verifiedBoardHeader": "J4.34"
+  },
+  {
+    "name": "PA11",
+    "number": 57,
+    "pincm": "22",
+    "analog": "",
+    "digital": "UART0_RX [2] / SPI0_SCK [3] / I2C0_SCL [4] / TIMA1_C1 [5] / COMP0_OUT [6]/ TIMA0_C2N [7] / I2C1_SCL [8]/ (Default BSL UART_RX)",
+    "page": 12,
+    "type": "高驱动 HDIO",
+    "rules": [
+      {
+        "label": "串口与 BSL 通信",
+        "text": "默认 BSL UART_RX，也是板载 XDS110 回传串口 RX。J22 1:2 选 XDS 通路；它是数据接口脚，不是默认 BSL 触发脚。",
+        "source": "board",
+        "page": 6
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "高驱动的冷门要求",
+        "text": "DRV=1高驱动配置时，官方要求串联电阻限制信号边沿速率。表中20mA等电流条件带有VDD/DRV/输出电平要求，不能当成任意负载的供电额定值。",
+        "source": "datasheet",
+        "page": 37
+      },
+      {
+        "label": "速度也有条件",
+        "text": "HDIO在VDD≥2.7V、CL=20pF时，表列端口输出频率20MHz；提高驱动强度不能无限提高信号频率。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J4.33（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "uart_echo_interrupts_standby",
+        "location": "J4_33/J26_6"
+      },
+      {
+        "example": "uart_rw_multibyte_fifo_poll",
+        "location": "J4_33/J26_6"
+      },
+      {
+        "example": "uart_rx_multibyte_fifo_dma_interrupts",
+        "location": "J4_33/J26_6"
+      },
+      {
+        "example": "rtos/drivers/adc_singlechannel",
+        "location": "J4_33/J26_6"
+      },
+      {
+        "example": "rtos/drivers/uart_echo",
+        "location": "J4_33/J26_6"
+      },
+      {
+        "example": "subsystems/pushbutton_change_pwm",
+        "location": "J4_33/J26_6"
+      }
+    ],
+    "bookmark": true,
+    "legacyLocations": [
+      "J4_33/J26_6"
+    ],
+    "verifiedBoardHeader": "J4.33"
+  },
+  {
+    "name": "PB6",
+    "number": 58,
+    "pincm": "23",
+    "analog": "",
+    "digital": "UART1_TX [2] / SPI1_CS0 [3] / SPI0_CS1 [4] / TIMG8_C0 [5] / UART2_CTS [6] / TIMG6_C0 [7] / TIMA1_C0N [8]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J2.13（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "spi_controller_echo_interrupts",
+        "location": "J2_13"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J2_13"
+    ],
+    "verifiedBoardHeader": "J2.13"
+  },
+  {
+    "name": "PB7",
+    "number": 59,
+    "pincm": "24",
+    "analog": "",
+    "digital": "UART1_RX [2] / SPI1_POCI [3] / SPI0_CS2 [4] / TIMG8_C1 [5] / UART2_RTS [6] / TIMG6_C1 [7] / TIMA1_C1N [8]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J2.14（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "spi_controller_echo_interrupts",
+        "location": "J2_14"
+      },
+      {
+        "example": "spi_peripheral_echo_interrupts",
+        "location": "J2_14"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J2_14"
+    ],
+    "verifiedBoardHeader": "J2.14"
+  },
+  {
+    "name": "PB8",
+    "number": 60,
+    "pincm": "25",
+    "analog": "",
+    "digital": "UART1_CTS [2] / SPI1_PICO [3] / TIMA0_C0 [4] / COMP1_OUT [5]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J2.15（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "spi_controller_echo_interrupts",
+        "location": "J2_15"
+      },
+      {
+        "example": "spi_peripheral_echo_interrupts",
+        "location": "J2_15"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J2_15"
+    ],
+    "verifiedBoardHeader": "J2.15"
+  },
+  {
+    "name": "PB9",
+    "number": 61,
+    "pincm": "26",
+    "analog": "",
+    "digital": "UART1_RTS [2] / SPI1_SCK [3] / TIMA0_C1 [4] / TIMA0_C0N [5]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "本版板载接线核对",
+        "text": "LP板上PB9/SPI1 SCLK在J1.7，不能按SPI其他信号所在的J2推断孔号。本车用它作BIN2时，SPI1必须停用。",
+        "source": "board",
+        "page": 20
+      },
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J1.7（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [
+      {
+        "example": "spi_controller_echo_interrupts",
+        "location": "J1_7"
+      },
+      {
+        "example": "spi_peripheral_echo_interrupts",
+        "location": "J1_7"
+      }
+    ],
+    "bookmark": false,
+    "legacyLocations": [
+      "J1_7"
+    ],
+    "verifiedBoardHeader": "J1.7"
+  },
+  {
+    "name": "PB10",
+    "number": 62,
+    "pincm": "27",
+    "analog": "",
+    "digital": "TIMG0_C0 [2] / TIMG8_C0 [3] / COMP1_OUT [4] / TIMG6_C0 [5]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": false
+  },
+  {
+    "name": "PB11",
+    "number": 63,
+    "pincm": "28",
+    "analog": "",
+    "digital": "TIMG0_C1 [2] / TIMG8_C1 [3] / CLK_OUT [4] / TIMG6_C1 [5]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [],
+    "locationRefs": [],
+    "bookmark": false
+  },
+  {
+    "name": "PB12",
+    "number": 64,
+    "pincm": "29",
+    "analog": "",
+    "digital": "UART3_TX [2] / TIMA0_C2 [3] / TIMA_FAL1 [4] / TIMA0_C1 [5]",
+    "page": 13,
+    "type": "标准 SDIO",
+    "rules": [
+      {
+        "label": "已核对范围",
+        "text": "已核对表6-2的功能和IO类型。此卡未列专属禁用项；使用时仍须核对当前复用、电气条件、板上线路和适用勘误。",
+        "source": "datasheet",
+        "page": 13
+      },
+      {
+        "label": "电气范围",
+        "text": "按该 IO 类型的推荐条件和电气特性选择输入电压、输出电流。普通 GPIO 不可由“芯片含5V容忍IO”推断为可直接接5V；绝对最大值不是正常工作目标。",
+        "source": "datasheet",
+        "page": 25
+      },
+      {
+        "label": "同脚复用",
+        "text": "每脚同一时间只连接一个由 IOMUX 管理的数字功能。模拟/唤醒信号可能另行启用，必须核对是否冲突。",
+        "source": "datasheet",
+        "page": 14
+      },
+      {
+        "label": "数字输入门限",
+        "text": "普通数字输入门限按VIH≥0.7×VDD、VIL≤0.3×VDD判断；例如VDD=3.3V时分别为≥2.31V与≤0.99V。模拟输入和NRST有独立条件。",
+        "source": "datasheet",
+        "page": 35
+      },
+      {
+        "label": "速度也有条件",
+        "text": "标准SDIO在VDD≥2.7V、CL=20pF条件下，端口输出频率表列32MHz；供电降低时限值不同。CPU跑80MHz不代表GPIO能输出80MHz。",
+        "source": "datasheet",
+        "page": 38
+      }
+    ],
+    "locations": [
+      "J2.19（按SLAU873E第20页核对，连接条件保留在文字中）"
+    ],
+    "locationRefs": [],
+    "bookmark": false,
+    "legacyLocations": [],
+    "verifiedBoardHeader": "J2.19"
+  }
+]

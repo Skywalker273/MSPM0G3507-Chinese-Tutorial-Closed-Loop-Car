@@ -1,0 +1,11 @@
+{
+  "title": "第17关 编码器定距与急停",
+  "sources": [
+    "empty.c",
+    "../小车公共扩展_v1/encoder.c",
+    "../小车公共扩展_v1/motor.c",
+    "../小车公共扩展_v1/controller.c",
+    "../小车公共扩展_v1/logger.c"
+  ],
+  "defines": []
+}

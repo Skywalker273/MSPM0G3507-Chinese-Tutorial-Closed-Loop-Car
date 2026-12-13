@@ -1,0 +1,150 @@
+[
+  {
+    "id": "datasheet",
+    "title": "MSPM0G3507 数据手册",
+    "url": "https://www.ti.com/lit/ds/symlink/mspm0g3507.pdf",
+    "local": "/docs/datasheet.pdf",
+    "sha256": "0cba2418fd28709c77829d98168988d3577628aa7dbb26f16587545a64a6b636",
+    "bytes": 5351868,
+    "retrieved": "2026-10-25",
+    "version": "SLASEX6C / Rev.C / 2025-10",
+    "pages": 120
+  },
+  {
+    "id": "trm",
+    "title": "MSPM0 G-Series 技术参考手册",
+    "url": "https://www.ti.com/lit/pdf/SLAU846",
+    "local": "/docs/reference.pdf",
+    "sha256": "905e0133d6abd9e741009033bc3f04b8a02c509f767bfad55e775c51e34a30a9",
+    "bytes": 24624635,
+    "retrieved": "2026-10-25",
+    "version": "SLAU846E / Rev.E / 2026-07",
+    "pages": 2561
+  },
+  {
+    "id": "board",
+    "title": "LP-MSPM0G3507 开发板手册",
+    "url": "https://www.ti.com/lit/ug/slau873d/slau873d.pdf",
+    "local": "/docs/launchpad.pdf",
+    "sha256": "1b38137a5e569a2ac608df7f8371f53448cd01cda7914ee25c62f06239424957",
+    "bytes": 2717382,
+    "retrieved": "2026-10-25",
+    "version": "SLAU873E / Rev.E / 2026-09",
+    "pages": 40
+  },
+  {
+    "id": "hardware",
+    "title": "G-Series 硬件开发指南",
+    "url": "https://www.ti.com/lit/pdf/slaae76",
+    "local": "/docs/hardware.pdf",
+    "sha256": "e452409468ff3b64803e0dfe516db078a02f7cbdc22b6ca4dd78cf9cf23d6c44",
+    "bytes": 1720418,
+    "retrieved": "2026-10-25",
+    "version": "SLAAE76E / Rev.E",
+    "pages": 36
+  },
+  {
+    "id": "bsl",
+    "title": "MSPM0 Bootloader 用户指南",
+    "url": "https://www.ti.com/lit/ug/slau887/slau887.pdf",
+    "local": "/docs/bootloader.pdf",
+    "sha256": "2b4d4849f94c44615ba4f1c0f38aa2cba588ea35998a0709cc797bd03201fc01",
+    "bytes": 592251,
+    "retrieved": "2026-10-25",
+    "version": "SLAU887A / Rev.A / 2025-11",
+    "pages": 34
+  },
+  {
+    "id": "errata",
+    "title": "MSPM0G350x 芯片勘误",
+    "url": "https://www.ti.com/lit/pdf/SLAZ742",
+    "local": "/docs/errata.pdf",
+    "sha256": "140901042026bfaee5bf002c24f51146eb10a876c7cab43b090d9f490414fff8",
+    "bytes": 558771,
+    "retrieved": "2026-10-25",
+    "version": "SLAZ742H / Rev.H / 2026-08",
+    "pages": 41
+  },
+  {
+    "id": "ccs",
+    "title": "CCS 官方快速入门（含9张离线截图）",
+    "version": "MSPM0 SDK 2.11.00.07",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/quickstart_guides/doc_guide/doc_guide-srcs/quickstart_guide_ccs_theia.html",
+    "local": null
+  },
+  {
+    "id": "sdk",
+    "title": "SDK 官方示例指南",
+    "version": "2.11.00.07",
+    "url": "https://software-dl.ti.com/msp430/esd/MSPM0-SDK/2_11_00_07/docs/english/sdk_users_guide/doc_guide/doc_guide-srcs/examples_guide.html",
+    "local": null
+  },
+  {
+    "id": "ccs-download",
+    "title": "Code Composer Studio 官方安装入口",
+    "version": "安装时记录实际版本",
+    "url": "https://www.ti.com/tool/CCSTUDIO",
+    "local": null
+  },
+  {
+    "id": "sdk-download",
+    "title": "MSPM0 SDK 官方安装入口",
+    "version": "课程参照2.11.00.07",
+    "url": "https://www.ti.com/tool/MSPM0-SDK",
+    "local": null
+  },
+  {
+    "id": "example",
+    "title": "TexasInstruments 官方SDK源码",
+    "version": "20807db79aa17b49f87ab8ec87f6b6d63ee2cb32",
+    "url": "https://github.com/TexasInstruments/mspm0-sdk",
+    "local": null
+  },
+  {
+    "id": "tb6612",
+    "title": "Toshiba TB6612FNG 官方数据表",
+    "version": "2026-05-13 / 11页",
+    "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=10660&prodName=TB6612FNG",
+    "local": "/docs/tb6612.pdf",
+    "sha256": "fdea3a0bdfc09d4f09639affac8a56395dc066662641ecab31e1df83e450b966",
+    "bytes": 451529,
+    "pages": 11
+  },
+  {
+    "id": "wheeltec",
+    "title": "轮趣科技厂家下载中心（MG310具体电气参数仍待对应型号资料）",
+    "version": "不以第三方线序/线数补缺",
+    "url": "https://www.wheeltec.net/down/class/index.php",
+    "local": null
+  },
+  {
+    "id": "motor-control",
+    "title": "TI 官方MSPM0有感有刷直流电机控制应用笔记（C1104，仅借鉴原理）",
+    "url": "https://www.ti.com/lit/an/slaaem1/slaaem1.pdf",
+    "version": "官方PDF本地快照；不照搬其他MCU的引脚与驱动电路",
+    "local": "/docs/motor-control.pdf",
+    "sha256": "ffc9450d77f2ff7956f926171da65bc8df577b25694a3c6fdc3b0b9d443a7332",
+    "bytes": 1042339,
+    "pages": 12
+  },
+  {
+    "id": "pi-guide",
+    "title": "TI 官方PI控制器教学 Part I",
+    "url": "https://www.ti.com/lit/ta/ssztcg3/ssztcg3.pdf",
+    "version": "官方PDF本地快照；不照搬其他MCU的引脚与驱动电路",
+    "local": "/docs/pi-guide.pdf",
+    "sha256": "4e08b658419dd65b645d5a4cd95f010a7dcf2af8c579241a6efd0248fd9fcdd1",
+    "bytes": 453627,
+    "pages": 4
+  },
+  {
+    "id": "pi-guide-2",
+    "title": "TI 官方PI控制器教学 Part II",
+    "url": "https://www.ti.com/lit/ta/ssztcg4/ssztcg4.pdf",
+    "version": "官方PDF本地快照；不照搬其他MCU的引脚与驱动电路",
+    "local": "/docs/pi-guide-2.pdf",
+    "sha256": "32eb1cacdeffdbd2429e58474071b5cb1ed2678c5cb1cf5e113e04711c0971cf",
+    "bytes": 354217,
+    "pages": 6
+  }
+]

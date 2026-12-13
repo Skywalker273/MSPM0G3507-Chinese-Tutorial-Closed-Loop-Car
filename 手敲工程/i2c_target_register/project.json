@@ -1,0 +1,7 @@
+{
+  "title": "I2C寄存器目标机0x48",
+  "sources": [
+    "empty.c"
+  ],
+  "defines": []
+}

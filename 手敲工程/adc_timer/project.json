@@ -1,0 +1,12 @@
+{
+  "title": "adc_timer",
+  "sources": [
+    "empty.c",
+    "ti_msp_dl_config.c"
+  ],
+  "defines": [],
+  "officialExample": "adc12_triggered_by_timer_event",
+  "modifications": [
+    "增加中文逐句注释与本地GNU构建；保留TI原始许可证"
+  ]
+}

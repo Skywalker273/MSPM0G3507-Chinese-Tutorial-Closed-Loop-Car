@@ -1,0 +1,7 @@
+{
+  "title": "GPIO寄存器：PB22板载蓝灯",
+  "sources": [
+    "empty.c"
+  ],
+  "defines": []
+}

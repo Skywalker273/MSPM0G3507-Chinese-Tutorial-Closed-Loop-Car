@@ -1,0 +1,14 @@
+{
+  "title": "硬件I2C②：重复起始和中断读取GY-521六轴",
+  "sources": [
+    "empty.c",
+    "ti_msp_dl_config.c",
+    "hard_i2c.c",
+    "mpu6050.c"
+  ],
+  "defines": [
+    "MPU_HARD_I2C"
+  ],
+  "sourceExample": "i2c_controller_rw_repeated_start_fifo_interrupts",
+  "note": "教学改写工程，真实目标为GY-521；TI原始例程见实验工程"
+}

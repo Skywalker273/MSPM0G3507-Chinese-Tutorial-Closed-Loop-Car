@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>MSPM0G3507 LaunchPad · 实物导览</title>
+<style>
+:root{color-scheme:dark;--ink:#eaf7ff;--muted:#85a7ba;--cyan:#79e3ff;--line:#7bdcff35}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{font-family:Inter,"Segoe UI","Microsoft YaHei",sans-serif;background:#02060d;color:var(--ink);background-image:radial-gradient(ellipse at 68% 49%,#10283e 0%,#050e1c 42%,#02060d 76%)}button,a{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #8beaff;outline-offset:5px}
+#stage{position:absolute;inset:0}#stage canvas{display:block;width:100%;height:100%}.vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 60% 48%,transparent 35%,#02060d70 100%);z-index:1}.frame{position:absolute;inset:18px;border:1px solid #7ad6ff0b;pointer-events:none;z-index:2}.frame:before,.frame:after{content:"";position:absolute;width:27px;height:27px;border-color:#82c9e945;border-style:solid}.frame:before{left:-1px;top:-1px;border-width:1px 0 0 1px}.frame:after{right:-1px;bottom:-1px;border-width:0 1px 1px 0}
+.masthead{position:absolute;top:30px;left:4.5vw;right:4.5vw;display:flex;justify-content:space-between;align-items:center;z-index:4}.brand{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:2.5px;color:#bfd9e8}.brand-mark{width:24px;height:24px;display:grid;place-items:center;border:1px solid #79e3ff75;font-size:12px;color:var(--cyan);transform:rotate(-5deg)}.brand small{display:block;letter-spacing:1.9px;color:#6c94aa;margin-top:5px;font-size:9px}.pill{border:1px solid #7ac8e73b;background:#0c1b2ba6;backdrop-filter:blur(16px);color:#c8eaf5;border-radius:30px;padding:9px 16px;font-size:11px;letter-spacing:.5px}.pill:hover{border-color:#8eeaff9c;background:#153349}.embedded .masthead{display:none}
+.hero{position:absolute;z-index:3;left:5vw;top:31%;width:34vw;max-width:520px;pointer-events:none;opacity:0}.eyebrow{display:flex;align-items:center;gap:10px;font-size:10px;font-weight:600;letter-spacing:2.4px;color:var(--cyan);text-transform:uppercase}.eyebrow:before{content:"";width:25px;height:1px;background:var(--cyan)}h1{font-weight:450;letter-spacing:-1.8px;font-size:clamp(28px,3.7vw,62px);line-height:1.08;margin:22px 0 18px}h1 span{display:block;font-weight:300;color:#adccdc;letter-spacing:-.6px;margin-top:7px;font-size:.7em}.spec{color:#a0bfd0;font-size:12px;line-height:1.9;letter-spacing:.3px}.hero-foot{color:#5d8198;letter-spacing:1.3px;font-size:9px;margin-top:35px;display:flex;gap:20px}.hero-foot b{font-weight:500;color:#aec7d3;display:block;margin-bottom:5px;letter-spacing:.7px;font-size:13px}
+.telemetry{position:absolute;z-index:2;right:4.7vw;top:112px;display:flex;flex-direction:column;gap:7px;text-align:right;color:#5b8099;font:9px/1.6 Consolas,monospace;letter-spacing:1px;pointer-events:none}.telemetry b{font-weight:400;color:#9bbdcc}.telemetry i{display:inline-block;width:5px;height:5px;border-radius:50%;background:#70e2d1;box-shadow:0 0 9px #70e2d166;margin-right:8px}
+.annotation-layer{position:absolute;inset:0;z-index:5;pointer-events:none}.hotspot{position:absolute;left:0;top:0;max-width:390px;width:max-content;opacity:0;visibility:hidden;padding:15px 19px 16px 21px;background:linear-gradient(120deg,#0c2331ec,#07131fe8);border:1px solid #7adeff5e;border-radius:10px;box-shadow:0 16px 60px #0007,inset 0 1px #c5f5ff0b;backdrop-filter:blur(15px);will-change:transform,opacity}.hotspot:before{position:absolute;content:"";left:0;top:13px;bottom:13px;width:3px;background:#7ee8ff;box-shadow:0 0 15px #7ee8ff66}.hotspot .ref{color:#7ed8ec;font:9px/1.2 Consolas,monospace;letter-spacing:1.7px;margin-bottom:7px}.hotspot h2{font-size:15px;font-weight:550;letter-spacing:.2px;margin:0 0 7px}.hotspot p{font-size:11px;line-height:1.7;color:#b4d0de;margin:0;white-space:normal}.pin-dot{position:absolute;width:9px;height:9px;left:0;top:0;background:#c9f9ff;border-radius:50%;box-shadow:0 0 0 5px #67deff22,0 0 22px #85eeff99;opacity:0}.connector{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.connector path{fill:none;stroke:#87e8ff8a;stroke-width:1}.connector circle{fill:#a5f1ff}
+.bottom{position:absolute;z-index:6;bottom:max(30px,env(safe-area-inset-bottom));left:4.7vw;right:4.7vw}.scene-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:17px}.scene-kicker{font:9px/1.5 Consolas,monospace;letter-spacing:2px;color:#6fa6be}.scene-name{font-size:16px;font-weight:400;letter-spacing:.5px;margin-top:7px}.clock{font:11px/1.4 Consolas,monospace;letter-spacing:1px;color:#86b2c6;white-space:nowrap}.clock b{color:#d2eff8;font-weight:400}.progress{height:2px;background:#6f9db025;position:relative;overflow:hidden}.progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,#2683ae,#a8f3ff);box-shadow:0 0 15px #68ceff;transform:scaleX(0);transform-origin:left}.transport{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:18px}.chapters{display:flex;gap:23px;align-items:center}.chapter{border:0;padding:0;background:transparent;display:flex;gap:7px;align-items:center;color:#567f96;font-size:10px;line-height:1.5;transition:color .2s}.chapter span{font:9px Consolas,monospace;color:#52798f}.chapter[aria-current=true],.chapter[aria-current=true] span{color:#b8f2ff}.chapter:hover{color:#a6dbea}.controls{display:flex;align-items:center;gap:10px}.controls button{background:transparent;border:1px solid #6da5be38;color:#b5d8e6;padding:7px 12px;font-size:10px;border-radius:6px;white-space:nowrap}.controls button:hover{border-color:#83e3ff7a;background:#0d2636}.controls .primary{background:#a7ecf0;color:#08202d;border-color:#a7ecf0}.controls .primary:hover{background:#dbfeff;color:#08202d}
+.source{position:absolute;z-index:9;right:4.7vw;top:71px;text-align:right;color:#5d859d;font-size:9px;max-width:min(420px,86vw)}.embedded .source{top:73px}summary{cursor:pointer;list-style:none;font-size:9px;letter-spacing:.5px}summary::-webkit-details-marker{display:none}summary:after{content:" +";color:#9ec9d9}.source[open] summary:after{content:" −"}.source p{text-align:left;background:#081625f5;border:1px solid #77d6ff38;padding:15px;border-radius:8px;color:#a7c3d2;font-size:11px;line-height:1.8;box-shadow:0 14px 50px #0008}.source a{color:#9fe5f1;text-decoration:none}.source a:hover{text-decoration:underline}
+.loading{position:absolute;z-index:8;inset:0;display:grid;place-content:center;text-align:center;background:#030a14;color:#a3c8d8;transition:opacity .45s;pointer-events:none}.loading .loader{width:34px;height:34px;border:1px solid #75dfff25;border-top-color:#8be7ff;border-radius:50%;margin:0 auto 21px;animation:spin 1.2s linear infinite}.loading p{font-size:11px;letter-spacing:2px}.loading small{color:#4d7a94;font:9px Consolas,monospace;letter-spacing:1.4px}.loading.done{opacity:0;visibility:hidden}.error{position:absolute;z-index:10;inset:0;background:#030a14;display:none;place-content:center;text-align:center;padding:30px}.error p{color:#98bece;font-size:13px;line-height:1.8;max-width:500px}.error img{width:min(580px,85vw);max-height:53vh;object-fit:contain}.error button{justify-self:center;margin-top:15px}.flash{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse at 70% 40%,#a9e9ff12,transparent 65%);opacity:0}.reduced .loader{animation:none}@keyframes spin{to{transform:rotate(360deg)}}
+.annotation-layer{overflow:hidden}
+@media(max-width:950px){.hero{width:38vw}h1{font-size:37px}.chapters{gap:14px}.chapter{font-size:9px}.chapter span{display:none}.telemetry{font-size:8px}.hero-foot{gap:15px;font-size:8px}.hotspot{max-width:340px}.hotspot h2{font-size:14px}}
+@media(max-width:640px){.frame{inset:10px}.masthead{top:24px;left:22px;right:22px}.brand{font-size:9px;letter-spacing:1.4px}.brand small{font-size:8px}.brand-mark{width:21px;height:21px}.pill{padding:8px 12px;font-size:10px}.hero{left:24px;top:16%;width:calc(100% - 48px);max-width:none}.eyebrow{font-size:8px;letter-spacing:1.8px}h1{font-size:32px;margin:14px 0 10px;letter-spacing:-1px}h1 span{display:inline;margin-left:8px;font-size:.55em}.spec{font-size:10px}.hero-foot{display:none}.telemetry{right:24px;top:92px;font-size:7px;gap:3px}.telemetry .detail{display:none}.source{right:24px;top:71px;font-size:8px}.bottom{left:24px;right:24px;bottom:max(24px,env(safe-area-inset-bottom))}.scene-name{font-size:14px}.scene-kicker{font-size:8px}.scene-meta{margin-bottom:12px}.transport{margin-top:14px;gap:12px;align-items:flex-start}.chapters{gap:13px;flex-wrap:wrap;max-width:220px}.chapter{font-size:8px}.controls{gap:6px}.controls button{font-size:9px;padding:6px 9px}.hotspot{max-width:calc(100vw - 40px);padding:12px 15px 13px 18px}.hotspot h2{font-size:13px}.hotspot p{font-size:10px}.hotspot .ref{font-size:8px;margin-bottom:6px}.clock{font-size:9px}.source p{font-size:10px}.embedded .hero{top:17%}}
+@media(max-height:530px){.hero{top:23%}h1{font-size:30px;margin:12px 0}.hero-foot{display:none}.telemetry{top:85px}.bottom{bottom:20px}.scene-meta{margin-bottom:10px}.transport{margin-top:10px}.hotspot{padding:10px 15px}.hotspot h2{font-size:12px}.hotspot p{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.loader{animation:none}.chapter{transition:none}}
+__PIN_EXPLORER_CSS__
+.docking .hero,.docking .telemetry,.docking .bottom,.docking .source,.docking #annotations,.docking .flash{visibility:hidden!important}
+</style>
+<style>__IMAGE_VIEWER_CSS__</style><script>__IMAGE_VIEWER_JS__</script>
+</head>
+<body>
+<div id="stage" aria-label="TI官方实物纹理、真实元件布局和物理材质构成的立体主板导览"></div>
+<div class="vignette"></div><div class="frame"></div><div class="flash" id="flash"></div>
+<header class="masthead"><div class="brand"><span class="brand-mark">M</span><div>HARDWARE / IN FOCUS<small>LP-MSPM0G3507 · LAUNCHPAD</small></div></div><button class="pill" id="skip">进入引脚页面 ↗</button></header>
+<section class="hero" id="hero"><div class="eyebrow">Meet your LaunchPad</div><h1>MSPM0G3507<span>LaunchPad</span></h1><div class="spec">Arm Cortex-M0+ · 80 MHz · 128 KB Flash</div><div class="hero-foot"><div><b>58.42 × 106.553</b>PCB NOMINAL / mm</div><div><b>40 PIN</b>BOOSTERPACK</div></div></section>
+<aside class="telemetry" aria-hidden="true"><div><i></i><b id="side-label">TOP / COMPONENT SIDE</b></div><div class="detail">OFFICIAL PHOTO / PHYSICAL MATERIAL</div><div class="detail">PCB REV A / MCU098A</div></aside>
+<details class="source" id="source-info"><summary>实物材质 · 来源</summary><p>采用<a href="https://www.ti.com/tool/LP-MSPM0G3507" target="_blank" rel="noopener noreferrer">TI 官方实物照片</a>的实际丝印与颜色，结合<a href="https://www.ti.com/lit/zip/SLAR172" target="_blank" rel="noopener noreferrer">Rev A PCB数据</a>、本地板卡参考模型和封装图，补出通孔、芯片引脚与接插件层次。红色阻焊、金属焊盘、塑料分别响应灯光。<br>缺失STEP占位块不作为器件显示；部分接口细节依据照片及封装资料复原，非精密扫描或光学实测。接口说明依据<a href="https://www.ti.com/lit/pdf/slau873" target="_blank" rel="noopener noreferrer">官方用户手册</a>。</p></details>
+<div class="annotation-layer" id="annotations"></div>
+<footer class="bottom"><div class="scene-meta"><div><div class="scene-kicker" id="scene-kicker">01 / 07 · OVERVIEW</div><div class="scene-name" id="scene-name" aria-live="polite">从一块真实的开发板开始。</div></div><div class="clock"><b id="elapsed">00.0</b> / 16.0 s</div></div><div class="progress" role="progressbar" aria-label="主板导览进度" aria-valuemin="0" aria-valuemax="16" aria-valuenow="0" id="progress"><span id="progress-fill"></span></div><div class="transport"><nav class="chapters" id="chapters" aria-label="选择导览镜头"></nav><div class="controls"><button id="pause" type="button" aria-label="暂停导览">Ⅱ 暂停</button><button id="replay" type="button">↻ 重播</button><button id="finish" class="primary" type="button" hidden>查看引脚 ↗</button></div></div></footer>
+<div class="loading" id="loading"><div class="loader"></div><p>正在点亮你的 LaunchPad</p><small>OFFICIAL BOARD / CINEMATIC TOUR</small></div>
+<div class="error" id="error"><img id="fallback-photo" role="button" tabindex="0" aria-label="放大TI官方LP-MSPM0G3507实物板卡" alt="TI官方LP-MSPM0G3507实物板卡"><p id="error-message">暂时无法播放导览。你仍可以继续查看引脚与限制。</p><button class="pill" id="error-continue">继续查看引脚 →</button></div>
+<!-- 数据和原始照片全部内嵌；单独保存这一个HTML即可运行，不依赖外部模型或图片。 -->
+<script type="application/json" id="tour-data">__TOUR_DATA_JSON__</script>
+<script type="application/json" id="vendor-data">__VENDOR_JSON__</script>
+<script>
+__RELIEF_SOURCE__
+__PIN_EXPLORER_JS__
+(async function () {
+'use strict';
+const data = JSON.parse(document.getElementById('tour-data').textContent);
+const vendorData = JSON.parse(document.getElementById('vendor-data').textContent);
+const params = new URLSearchParams(location.search);
+const embedded = params.get('embed') === '1' && window.parent !== window;
+const token = params.get('token') || '';
+const reduced = params.get('reduceMotion') === '1' || matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.body.classList.toggle('embedded', embedded);
+document.body.classList.toggle('reduced', reduced);
+const $ = id => document.getElementById(id);
+const cleanups = [], pendingScripts = new Set(), resources = new Set();
+let disposed = false, failed = false, timeline, renderer, scene, camera, raf = 0, userPaused = false, hostPaused = false, complete = false;
+let THREE, gsap, starfield, glow, activeHotspot = null, aim, modelCamera, annotationDirty = true;
+let updatePlayback = () => {}, explorer = null, pendingBrowse = null, settleTween = null, renderScene = () => {}, resizeScene = () => {};
+let width = innerWidth, height = innerHeight, lastTick = 0, heartbeat = -1, progressLast = '';
+function listen(target, type, handler, options) { target.addEventListener(type, handler, options); cleanups.push(() => target.removeEventListener(type, handler, options)); }
+function post(type, extra = {}) { if (embedded && !disposed) window.parent.postMessage({ type: 'launchpad-tour:' + type, token, ...extra }, location.origin); }
+function browse(selection=null, requestId=0) {
+  if(failed)return;
+  if(!explorer){pendingBrowse={selection,requestId};return;}
+  settleTween?.kill();timeline?.pause();cancelAnimationFrame(raf);raf=0;complete=true;
+  explorer.finishDock();resizeScene();document.body.classList.remove('docking');explorer.enter(selection,requestId);
+}
+// 独立文件进入默认PA18档案，使用深链接避免把同一段开场再播放一次。
+function continueToPins() { if (embedded) post('skip'); else if (location.protocol === 'file:') location.href = 'http://127.0.0.1:4337/#pins/PA18'; else location.href = '/#pins/PA18'; }
+listen($('skip'), 'click', continueToPins); listen($('finish'), 'click', continueToPins); listen($('error-continue'), 'click', continueToPins);
+function fail(message) {
+  if (disposed) return;
+  failed=true;explorer?.exit();
+  $('loading').classList.add('done'); $('fallback-photo').src = data.photos.top.data;
+  $('error-message').textContent = message || '当前设备暂时无法播放导览，可以继续查看引脚与限制。';
+  $('error').style.display = 'grid'; post('error');
+  timeline?.pause(); cancelAnimationFrame(raf);
+}
+// 优先加载指定CDN；1秒内未响应则使用内嵌的相同版本原版发行文件，保证双击和离线可用。
+function library(name, globalName) {
+  return new Promise((resolve, reject) => {
+    if (disposed) return resolve();
+    const spec = vendorData[name], script = document.createElement('script');
+    let finished = false;
+    const stop = () => { clearTimeout(timer); script.onload = script.onerror = null; script.remove(); pendingScripts.delete(cancel); };
+    const cancel = () => { if (finished) return; finished = true; stop(); resolve(); };
+    const fallback = () => {
+      if (finished) return; finished = true; stop();
+      if (disposed) return resolve();
+      try { const inline = document.createElement('script'); inline.textContent = spec.source; document.head.appendChild(inline); inline.remove(); if (!window[globalName]) throw Error(name + ' unavailable'); resolve(); } catch (e) { reject(e); }
+    };
+    const timer = setTimeout(fallback, navigator.onLine ? 1000 : 0);
+    pendingScripts.add(cancel);
+    if(location.protocol==='file:'||params.get('offline')==='1'){fallback();return;}
+    script.src = spec.url; script.async = true;
+    script.onload = () => { if (finished) return; if (!window[globalName]) return fallback(); finished = true; stop(); resolve(); };
+    script.onerror = fallback; document.head.appendChild(script);
+  });
+}
+function resource(value) { resources.add(value); return value; }
+function dispose() {
+  if (disposed) return; disposed = true;
+  pendingScripts.forEach(cancel => cancel()); pendingScripts.clear();
+  timeline?.kill(); if (gsap) gsap.killTweensOf(['#hero', '#flash']); cancelAnimationFrame(raf);
+  settleTween?.kill();explorer?.dispose();
+  cleanups.splice(0).forEach(fn => fn()); resources.forEach(r => r.dispose?.()); resources.clear();
+  renderer?.renderLists?.dispose(); renderer?.dispose(); renderer?.forceContextLoss(); renderer?.domElement.remove();
+  scene?.clear(); annotationViews.length = 0;
+}
+listen(window, 'pagehide', dispose);
+listen(window, 'message', event => {
+  if (!embedded || event.source !== window.parent || event.origin !== location.origin || event.data?.token !== token) return;
+  if (event.data.type === 'launchpad-tour:dispose') dispose();
+  if(failed)return;
+  if (event.data.type === 'launchpad-tour:browse') browse(event.data.selection,event.data.requestId);
+  if (event.data.type === 'launchpad-tour:select') {if(explorer?.active)explorer.select(event.data.selection,event.data.requestId);else pendingBrowse={selection:event.data.selection,requestId:event.data.requestId};}
+  if (event.data.type === 'launchpad-tour:replay' && timeline) {explorer?.exit();settleTween?.kill();document.body.classList.remove('docking');complete=false;userPaused=false;hostPaused=false;timeline.restart();updatePlayback();if(reduced)browse();}
+  if (event.data.type === 'launchpad-tour:settle') {
+    document.body.classList.add('docking');
+    if(explorer&&aim){timeline.pause();cancelAnimationFrame(raf);raf=0;explorer.dock(aim,event.data.duration);}
+  }
+  if(event.data.type==='launchpad-tour:dock-frame'&&Number.isFinite(event.data.progress)&&event.data.viewport?.w>0&&event.data.viewport?.h>0)explorer?.dockFrame(event.data.progress,event.data.viewport);
+  if (event.data.type === 'launchpad-tour:pause') { hostPaused = true; updatePlayback(); }
+  if (event.data.type === 'launchpad-tour:resume') { hostPaused = false; updatePlayback(); }
+  if (event.data.type === 'launchpad-tour:pause') explorer?.setSuspended(true);
+  if (event.data.type === 'launchpad-tour:resume') explorer?.setSuspended(false);
+});
+const annotationViews = [], chapterButtons = [], stageStarts = [0];
+try {
+  await Promise.all([library('three', 'THREE'), library('gsap', 'gsap')]);
+  if (disposed) return;
+  THREE = window.THREE; gsap = window.gsap;
+  if (THREE.REVISION !== '160' || gsap.version !== '3.12.5') throw Error('Library version mismatch');
+  scene = new THREE.Scene();
+  camera = new THREE.PerspectiveCamera(45, width / height, .03, 180);
+  renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.8)); renderer.setSize(width, height);
+  renderer.setClearColor(0x02060d, 0); renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  // The board and lights never move: compute the shadow atlas once, reuse it
+  // while orbiting or docking instead of rendering 2048px shadows every frame.
+  renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;
+  $('stage').appendChild(renderer.domElement);
+  listen(renderer.domElement, 'webglcontextlost', event => { event.preventDefault(); fail('图形渲染已中断，请继续查看引脚与限制。'); });
+  const key = new THREE.DirectionalLight(0xfff8ef, 1.6); key.position.set(-6, 12, 7);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.camera.left=key.shadow.camera.bottom=-7;key.shadow.camera.right=key.shadow.camera.top=7;key.shadow.camera.near=.1;key.shadow.camera.far=28;key.shadow.normalBias=.003;key.shadow.bias=-.00005;key.shadow.radius=3;scene.add(key);
+  const rim = new THREE.DirectionalLight(0xb1e5ff, .4); rim.position.set(8, 3, -7); scene.add(rim);
+  const lowerFill=new THREE.DirectionalLight(0xe7e7e7,2.1);lowerFill.position.set(-3,-7,5);scene.add(lowerFill);
+  scene.add(new THREE.HemisphereLight(0xe5e5e5, 0x2c2525, .45));
+  // CAD坐标XY（毫米）→场景XZ，保持各方向相同比例；真实板顶Y=0、厚度1.6mm。
+  const S = data.scale;
+  const cadToWorld = (x, y, z = 0) => new THREE.Vector3(-y * S, z * S, -x * S);
+  async function loadPhoto(spec) {
+    const img = new Image(); img.src = spec.data;
+    await img.decode();
+    if (disposed) return null;
+    const texture = resource(new THREE.Texture(img)); texture.colorSpace = THREE.SRGBColorSpace;
+    texture.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); texture.needsUpdate = true;
+    return texture;
+  }
+  const [topTexture, bottomTexture] = await Promise.all([loadPhoto(data.photos.top), loadPhoto(data.photos.bottom)]);
+  if (disposed) return;
+  const boardRelief=buildLaunchpadRelief({THREE,renderer,scene,data,resource,topTexture,bottomTexture});
+  // 柔和蓝色投影与真实材质分开，保持PCB红色与金属的自然反射。
+  const glowCanvas = document.createElement('canvas'); glowCanvas.width = glowCanvas.height = 256;
+  const ctx = glowCanvas.getContext('2d'), grad = ctx.createRadialGradient(128,128,2,128,128,128);
+  grad.addColorStop(0,'rgba(37,149,255,.36)'); grad.addColorStop(.4,'rgba(14,92,207,.15)'); grad.addColorStop(1,'rgba(0,30,90,0)');
+  ctx.fillStyle=grad; ctx.fillRect(0,0,256,256);
+  const glowTexture=resource(new THREE.CanvasTexture(glowCanvas));
+  glow = new THREE.Mesh(resource(new THREE.PlaneGeometry(20,15)),resource(new THREE.MeshBasicMaterial({map:glowTexture,transparent:true,depthWrite:false,depthTest:false,side:THREE.DoubleSide,blending:THREE.AdditiveBlending})));
+  glow.rotation.x=-Math.PI/2;glow.position.y=-.5;glow.renderOrder=-2;scene.add(glow);
+  const particles = new Float32Array(110*3); let seed=3507;
+  const rand=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296;};
+  for(let i=0;i<particles.length;i+=3){particles[i]=(rand()-.5)*35;particles[i+1]=(rand()-.5)*20;particles[i+2]=(rand()-.5)*30;}
+  const pg=resource(new THREE.BufferGeometry());pg.setAttribute('position',new THREE.BufferAttribute(particles,3));
+  starfield=new THREE.Points(pg,resource(new THREE.PointsMaterial({color:0x78adc9,size:.019,transparent:true,opacity:.5,depthWrite:false})));scene.add(starfield);
+  // hotspots是唯一分镜数据源：位置来自官方器件坐标，修改或添加端口只需编辑数组。
+  const hotspots = data.hotspots;
+  const initial = { x:6.6,y:11.2,z:10.4 }, overview = { x:5.3,y:9,z:9 };
+  modelCamera = {...initial}; aim=new THREE.Vector3(0,0,0);
+  const framing={panorama:1};
+  const vec = a=>({x:a[0],y:a[1],z:a[2]});
+  for (const [index,h] of hotspots.entries()) {
+    const label=document.createElement('div');label.className='hotspot';label.id='hotspot-'+h.id;
+    const ref=document.createElement('div');ref.className='ref';ref.textContent=`0${index+2} / ${h.refs.join(' · ')}`;
+    const title=document.createElement('h2');title.textContent=h.title;
+    const desc=document.createElement('p');desc.textContent=h.desc;label.append(ref,title,desc);
+    const dot=document.createElement('div');dot.className='pin-dot';
+    const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.classList.add('connector');svg.setAttribute('aria-hidden','true');svg.style.opacity='0';
+    const line=document.createElementNS('http://www.w3.org/2000/svg','path');svg.appendChild(line);
+    const markers=h.refs.length>1?h.refs.map(ref=>{
+      const component=data.components.find(c=>c.ref===ref), group=document.createElementNS('http://www.w3.org/2000/svg','g');
+      const circle=document.createElementNS('http://www.w3.org/2000/svg','circle');circle.setAttribute('r','11');circle.style.fill='none';circle.style.stroke='#b5f3ff';circle.style.strokeWidth='1';
+      const text=document.createElementNS('http://www.w3.org/2000/svg','text');text.textContent=ref;text.setAttribute('y','-17');text.setAttribute('text-anchor','middle');text.style.cssText='font:9px Consolas,monospace;fill:#d6faff;stroke:#06131c;stroke-width:3px;paint-order:stroke;letter-spacing:.5px';
+      group.append(circle,text);svg.appendChild(group);
+      return {group,anchor:cadToWorld(component.xy[0],component.xy[1],h.side==='bottom'?-10.11:Math.max(.15,Math.min(3.5,component.heightMm||.4)))};
+    }):[];
+    $('annotations').append(svg,dot,label);
+    annotationViews.push({h,label,dot,svg,line,markers,anchor:new THREE.Vector3(...h.anchor)});
+  }
+  const names=['整板全景',...hotspots.map(h=>h.short),'进入引脚'];
+  names.forEach((name,index)=>{
+    const b=document.createElement('button');b.className='chapter';b.type='button';b.innerHTML=`<span>0${index+1}</span>`;
+    const text=document.createTextNode(name);b.append(text);b.setAttribute('aria-label','镜头'+(index+1)+'：'+name);
+    $('chapters').appendChild(b);chapterButtons.push(b);
+    listen(b,'click',()=>seekStage(index));
+  });
+  let elapsed=2;hotspots.forEach(h=>{stageStarts.push(elapsed);elapsed+=h.duration;});stageStarts.push(elapsed);
+  function stage(index) {
+    activeHotspot=index>0&&index<=hotspots.length?annotationViews[index-1]:null;
+    chapterButtons.forEach((b,i)=>b.setAttribute('aria-current',String(i===index)));
+    $('scene-kicker').textContent=`0${index+1} / 07 · ${index===0?'OVERVIEW':index===6?'PIN ATLAS':'IN FOCUS'}`;
+    $('scene-name').textContent=index===0?'从一块真实的开发板开始。':index===6?'认识主板，继续探索每一只引脚。':hotspots[index-1].title;
+    $('side-label').textContent=index===2?'BOTTOM / BOOSTERPACK SOCKETS':'TOP / COMPONENT SIDE';
+    $('annotations').dataset.active=activeHotspot?.h.id||''; annotationDirty=true;
+  }
+  function timelineTimeUpdate() {
+    const t=timeline.time(); const index=stageStarts.findLastIndex(v=>t>=v);
+    if (heartbeat!==index){heartbeat=index;stage(index);}
+    const value=t.toFixed(1);if(value!==progressLast){progressLast=value;$('elapsed').textContent=value.padStart(4,'0');$('progress').setAttribute('aria-valuenow',value);}
+    $('progress-fill').style.transform=`scaleX(${Math.min(1,t/data.durationSeconds)})`;
+  }
+  timeline=gsap.timeline({paused:true,defaults:{ease:'power2.inOut'},onUpdate:timelineTimeUpdate,onComplete:()=>{
+    complete=true;$('pause').textContent='▶ 播放';$('pause').setAttribute('aria-label','重新播放导览');$('finish').hidden=embedded;
+    renderFrame(performance.now());
+    post('complete');
+  }});
+  // 镜头1：开场全景，2秒；以真实板卡为主角，不改动照片颜色或元件布局。
+  timeline.fromTo('#hero',{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.65,ease:'power2.out'},0);
+  timeline.to(modelCamera,{...overview,duration:2},0);
+  timeline.to('#hero',{autoAlpha:0,y:-10,duration:.3},1.7);
+  timeline.to(framing,{panorama:0,duration:.85},2);
+  let cursor=2;
+  // 镜头2：XDS110 调试口特写；镜头3：背面40-pin母座横移扫视。
+  // 镜头4：用户LED与按键；镜头5：光/温度传感器；镜头6：真实J101隔离接口。
+  // 每个阶段同时缓动摄像机position和lookAt目标，循环渲染时精确camera.lookAt(aim)。
+  hotspots.forEach((h,index)=>{
+    const view=annotationViews[index], start=cursor, entry=Math.min(.85,h.duration*.38);
+    timeline.to(modelCamera,{...vec(h.cameraPos),duration:entry,ease:'power3.inOut'},start);
+    timeline.to(aim,{...vec(h.lookAt),duration:entry,ease:'power3.inOut'},start);
+    timeline.to(modelCamera,{...vec(h.endCameraPos||h.cameraPos),duration:h.duration-entry,ease:'sine.inOut'},start+entry);
+    timeline.to(aim,{...vec(h.endLookAt||h.lookAt),duration:h.duration-entry,ease:'sine.inOut'},start+entry);
+    timeline.fromTo(view.label,{autoAlpha:0},{autoAlpha:1,duration:.26},start+.35);
+    timeline.fromTo([view.dot,view.svg],{opacity:0},{opacity:1,duration:.26},start+.4);
+    timeline.to(view.label,{autoAlpha:0,duration:.24},start+h.duration-.25);
+    timeline.to([view.dot,view.svg],{opacity:0,duration:.24},start+h.duration-.25);
+    cursor+=h.duration;
+  });
+  // 镜头7：2秒回归全景并定格；父页面收到完成通知后淡入现有“引脚与限制”。
+  timeline.to(modelCamera,{...overview,duration:2,ease:'power2.inOut'},cursor);
+  timeline.to(aim,{x:0,y:0,z:0,duration:2},cursor);
+  timeline.to(framing,{panorama:1,duration:1.5},cursor);
+  timeline.fromTo('#hero',{autoAlpha:0,y:12},{autoAlpha:1,y:0,duration:.6},cursor+1.2);
+  timeline.to('#flash',{opacity:.4,duration:.5},cursor+1.5);
+  timeline.call(()=>{if(embedded&&!reduced)post('dock');},[],cursor);
+  function seekStage(index) {
+    if(disposed)return;complete=false;$('finish').hidden=!reduced||embedded;userPaused=reduced;
+    const time=stageStarts[index]+.9;
+    timeline.seek(time);timelineTimeUpdate();updatePlayback();renderFrame(performance.now());
+  }
+  function restart() {
+    if(disposed)return;complete=false;userPaused=false;$('finish').hidden=true;heartbeat=-1;
+    if(reduced){userPaused=true;$('finish').hidden=embedded;timeline.seek(1.2);timelineTimeUpdate();updatePlayback();renderFrame(performance.now());return;}
+    timeline.restart();updatePlayback();
+  }
+  listen($('replay'),'click',restart);
+  listen($('pause'),'click',()=>{if(complete){restart();return;}userPaused=!userPaused;updatePlayback();});
+  listen(document,'visibilitychange',updatePlayback);
+  listen(document,'keydown',event=>{
+    if(explorer?.active)return;
+    if(event.code==='Space'&&!/BUTTON|SUMMARY|A|INPUT|TEXTAREA/.test(event.target.tagName)){event.preventDefault();$('pause').click();}
+    if(event.key==='Escape')continueToPins();
+  });
+  updatePlayback = function () {
+    if(!timeline||disposed)return;
+    if(explorer?.active){explorer.setSuspended(hostPaused||document.hidden);return;}
+    const paused=userPaused||hostPaused||document.hidden||complete;
+    if(paused){timeline.pause();cancelAnimationFrame(raf);raf=0;}
+    else{timeline.play();if(!raf)raf=requestAnimationFrame(animate);}
+    $('pause').textContent=paused?'▶ 播放':'Ⅱ 暂停';$('pause').setAttribute('aria-label',paused?'播放导览':'暂停导览');
+    if(!complete)post(paused?'paused':'playing');
+  };
+  // 标签投影：HTML div叠在canvas上，通过Vector3.project(camera)追踪真实器件锚点。
+  // 标签约束到安全区域，窄屏在下方排布，引线仍准确连接板上位置。
+  function projectLabels() {
+    for (const view of annotationViews) {
+      if (view!==activeHotspot) {view.dot.style.visibility='hidden';view.svg.style.visibility='hidden';continue;}
+      const p=view.anchor.clone().project(camera), x=(p.x*.5+.5)*width, y=(-p.y*.5+.5)*height;
+      const labelWidth=view.label.offsetWidth, labelHeight=view.label.offsetHeight;
+      const mobile=width<=640, safe=mobile?20:35, minY=mobile?110:125, maxY=height-(mobile?175:160)-labelHeight;
+      let lx=mobile?(width-labelWidth)/2:x-labelWidth-55, ly=mobile?Math.max(height*.67,minY):y-labelHeight-35;
+      if(!mobile&&lx<safe)lx=x+55;
+      lx=Math.max(safe,Math.min(width-labelWidth-safe,lx));ly=Math.max(minY,Math.min(Math.max(minY,maxY),ly));
+      view.label.style.transform=`translate(${lx.toFixed(1)}px,${ly.toFixed(1)}px)`;
+      const visible=p.z>-1&&p.z<1&&x>-20&&x<width+20&&y>-20&&y<height+20;
+      view.dot.style.visibility=view.svg.style.visibility=visible?'visible':'hidden';
+      view.dot.style.transform=`translate(${(x-4.5).toFixed(1)}px,${(y-4.5).toFixed(1)}px)`;
+      const ex=Math.max(lx+8,Math.min(lx+labelWidth-8,x)), ey=ly>y?ly:ly+labelHeight;
+      view.line.setAttribute('d',`M${x.toFixed(1)},${y.toFixed(1)} L${x.toFixed(1)},${((y+ey)/2).toFixed(1)} L${ex.toFixed(1)},${ey.toFixed(1)}`);
+      view.markers.forEach(marker=>{
+        const q=marker.anchor.clone().project(camera), mx=(q.x*.5+.5)*width, my=(-q.y*.5+.5)*height;
+        marker.group.style.visibility=q.z>-1&&q.z<1&&mx>12&&mx<width-12&&my>100&&my<height-145?'visible':'hidden';
+        marker.group.setAttribute('transform',`translate(${mx.toFixed(1)},${my.toFixed(1)})`);
+      });
+    }
+    annotationDirty=false;
+  }
+  function renderFrame(now) {
+    if(explorer?.active){explorer.updateCamera();renderer.render(scene,camera);explorer.updateLabel();return;}
+    const factor=width<=640?Math.max(1.15,(.68+.24*framing.panorama)/(width/height)):1;
+    // 移动端扩大与lookAt的距离，保留45°fov和真实板卡长宽比。
+    camera.position.set(aim.x+(modelCamera.x-aim.x)*factor,aim.y+(modelCamera.y-aim.y)*factor,aim.z+(modelCamera.z-aim.z)*factor);
+    const offset=width>950?-.11*width:0;
+    camera.setViewOffset(width,height,offset,0,width,height);
+    camera.lookAt(aim);camera.updateMatrixWorld();
+    if(starfield&&!reduced){starfield.rotation.y=now*.000012;starfield.position.y=Math.sin(now*.0002)*.05;}
+    renderer.render(scene,camera);projectLabels();
+  }
+  function animate(now) {
+    raf=0;if(disposed||document.hidden||hostPaused||userPaused||complete)return;
+    // 低功耗设备限制到约45fps；照片不做虚构的元件闪烁。
+    if(now-lastTick>=21){renderFrame(now);lastTick=now;}
+    raf=requestAnimationFrame(animate);
+  }
+  let bufferWidth=width,bufferHeight=height,bufferRatio=renderer.getPixelRatio(),resizeCount=0;
+  resizeScene=()=>{
+    if(disposed)return;const ratio=Math.min(devicePixelRatio||1,1.8);width=innerWidth;height=innerHeight;
+    if(width===bufferWidth&&height===bufferHeight&&ratio===bufferRatio)return;
+    bufferWidth=width;bufferHeight=height;bufferRatio=ratio;
+    camera.aspect=width/height;camera.updateProjectionMatrix();renderer.setDrawingBufferSize(width,height,ratio);
+    renderer.domElement.style.width=width+'px';renderer.domElement.style.height=height+'px';renderer.domElement.dataset.resizes=String(++resizeCount);
+    explorer?.resize();renderFrame(performance.now());
+  };
+  listen(window,'resize',resizeScene);
+  explorer=createLaunchpadExplorer({THREE,gsap,camera,renderer,data,listen,post,render:()=>renderFrame(performance.now()),reduced});
+  renderScene=()=>renderFrame(performance.now());
+  renderFrame(performance.now());$('loading').classList.add('done');post('ready');
+  if(params.get('mode')==='browse'||pendingBrowse){const p=pendingBrowse;pendingBrowse=null;browse(p?.selection,p?.requestId);}
+  else if(reduced&&embedded){browse();post('complete');}
+  else if(reduced){timeline.seek(data.durationSeconds);complete=true;userPaused=true;$('finish').hidden=embedded;$('pause').hidden=true;$('replay').textContent='↻ 全景';timelineTimeUpdate();stage(6);renderFrame(performance.now());post('complete');}
+  else{timeline.play(0);updatePlayback();}
+} catch(error) { console.error('LaunchPad tour:',error);fail('当前设备无法启动实物导览。可以继续查看引脚与限制。'); }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "title": "qei_hardware",
+  "sources": [
+    "empty.c",
+    "ti_msp_dl_config.c"
+  ],
+  "defines": [],
+  "officialExample": "timg_qei_mode",
+  "modifications": [
+    "增加中文逐句注释与本地GNU构建；保留TI原始许可证"
+  ]
+}

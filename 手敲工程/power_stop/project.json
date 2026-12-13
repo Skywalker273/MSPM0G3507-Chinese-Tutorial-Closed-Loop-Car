@@ -1,0 +1,12 @@
+{
+  "title": "power_stop",
+  "sources": [
+    "empty.c",
+    "ti_msp_dl_config.c"
+  ],
+  "defines": [],
+  "officialExample": "sysctl_power_policy_sleep_to_stop",
+  "modifications": [
+    "增加中文逐句注释与本地GNU构建；保留TI原始许可证"
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "f03": [
+    {
+      "src": "/assets/lesson-wiring/lesson-03-f03.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "第一次 USB 连接：先看到设备 · 接线示意图",
+      "lessonNumber": 3
+    }
+  ],
+  "f06": [
+    {
+      "src": "/assets/lesson-wiring/lesson-06-f06.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "第一次下载与断点调试 · 接线示意图",
+      "lessonNumber": 6
+    }
+  ],
+  "f10": [
+    {
+      "src": "/assets/lesson-wiring/lesson-07-f10.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "程序不启动？理解 BSL 与复位 · 接线示意图",
+      "lessonNumber": 7
+    }
+  ],
+  "z01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-08-z01.svg",
+      "width": 1506.0,
+      "height": 985.0,
+      "title": "接线示意图",
+      "alt": "从位掩码到GPIO寄存器：亲手点亮PB22 · 接线示意图",
+      "lessonNumber": 8
+    }
+  ],
+  "f07": [
+    {
+      "src": "/assets/lesson-wiring/lesson-09-f07.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "让 RGB 闪烁：读懂第一段代码 · 接线示意图",
+      "lessonNumber": 9
+    }
+  ],
+  "f09": [
+    {
+      "src": "/assets/lesson-wiring/lesson-10-f09.svg",
+      "width": 1506.0,
+      "height": 985.0,
+      "title": "接线示意图",
+      "alt": "按键输入：按下为什么是低 · 接线示意图",
+      "lessonNumber": 10
+    }
+  ],
+  "g01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-11-g01.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "GPIO中断：从不停检查到事件触发 · 接线示意图",
+      "lessonNumber": 11
+    }
+  ],
+  "g02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-12-g02.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "定时器：每500ms翻转一次 · 接线示意图",
+      "lessonNumber": 12
+    }
+  ],
+  "g03": [
+    {
+      "src": "/assets/lesson-wiring/lesson-13-g03.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "SysTick：理解内核节拍 · 接线示意图",
+      "lessonNumber": 13
+    }
+  ],
+  "g04": [
+    {
+      "src": "/assets/lesson-wiring/lesson-14-g04.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "PWM：看懂频率与占空比 · 接线示意图",
+      "lessonNumber": 14
+    }
+  ],
+  "g05": [
+    {
+      "src": "/assets/lesson-wiring/lesson-15-g05.svg",
+      "width": 1506.0,
+      "height": 985.0,
+      "title": "接线示意图",
+      "alt": "输入捕获：测周期与占空比 · 接线示意图",
+      "lessonNumber": 34
+    }
+  ],
+  "g06": [
+    {
+      "src": "/assets/lesson-wiring/lesson-16-g06.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "QEI：从两相信号理解方向 · 接线示意图",
+      "lessonNumber": 17
+    }
+  ],
+  "a01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-17-a01.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "ADC单次转换：数字码从哪里来 · 接线示意图",
+      "lessonNumber": 48
+    }
+  ],
+  "a02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-18-a02.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "内部参考：换参考以后读数为何变 · 接线示意图",
+      "lessonNumber": 49
+    }
+  ],
+  "a03": [
+    {
+      "src": "/assets/lesson-wiring/lesson-19-a03.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "定时器触发ADC：让采样有节奏 · 接线示意图",
+      "lessonNumber": 50
+    }
+  ],
+  "a04": [
+    {
+      "src": "/assets/lesson-wiring/lesson-20-a04.svg",
+      "width": 1506.0,
+      "height": 985.0,
+      "title": "接线示意图",
+      "alt": "DAC：让数字变成电压 · 接线示意图",
+      "lessonNumber": 51
+    }
+  ],
+  "a05": [
+    {
+      "src": "/assets/lesson-wiring/lesson-21-a05.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "比较器：只回答高于还是低于 · 接线示意图",
+      "lessonNumber": 52
+    }
+  ],
+  "a06": [
+    {
+      "src": "/assets/lesson-wiring/lesson-22-a06.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "接线示意图",
+      "alt": "OPA：缓冲与模拟连接 · 接线示意图",
+      "lessonNumber": 53
+    },
+    {
+      "src": "/assets/lesson-wiring/lesson-22-a06-feedback.svg",
+      "width": 1506.0,
+      "height": 984.0,
+      "title": "反馈连接局部图",
+      "alt": "OPA：缓冲与模拟连接 · 反馈连接局部图",
+      "lessonNumber": 53
+    }
+  ],
+  "u02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-23-u02.svg",
+      "width": 1535.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "UART必学① / 底层：让板子发出第一个 U · 接线示意图",
+      "lessonNumber": 15
+    }
+  ],
+  "f08": [
+    {
+      "src": "/assets/lesson-wiring/lesson-24-f08.svg",
+      "width": 1535.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "UART必学② / 应用：回显字符并查询按键数据 · 接线示意图",
+      "lessonNumber": 16
+    }
+  ],
+  "u01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-25-u01.svg",
+      "width": 1535.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "选修：用GPIO逐位发送UART字符 · 接线示意图",
+      "lessonNumber": 35
+    }
+  ],
+  "u04": [
+    {
+      "src": "/assets/lesson-wiring/lesson-26-u04.svg",
+      "width": 1535.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "选修：软件UART接收与位中心采样 · 接线示意图",
+      "lessonNumber": 36
+    }
+  ],
+  "c01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-27-c01.svg",
+      "width": 1535.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "UART进阶：看懂FIFO空满与发送完成 · 接线示意图",
+      "lessonNumber": 37
+    }
+  ],
+  "u03": [
+    {
+      "src": "/assets/lesson-wiring/lesson-28-u03.svg",
+      "width": 1535.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "选修：UART中断接收与环形队列 · 接线示意图",
+      "lessonNumber": 38
+    }
+  ],
+  "c02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-29-c02.svg",
+      "width": 1535.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "UART＋DMA：固定长度接收，从触发到搬完 · 接线示意图",
+      "lessonNumber": 55
+    }
+  ],
+  "i01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-30-i01.svg",
+      "width": 1530.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "软件I²C①：亲手拉低和释放，找到GY-521的ACK · 接线示意图",
+      "lessonNumber": 39
+    }
+  ],
+  "i02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-31-i02.svg",
+      "width": 1530.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "软件I²C②：从GY-521读出器件ID和六轴原始值 · 接线示意图",
+      "lessonNumber": 40
+    }
+  ],
+  "c03": [
+    {
+      "src": "/assets/lesson-wiring/lesson-32-c03.svg",
+      "width": 1530.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "硬件I²C①：用外设读取同一块GY-521 · 接线示意图",
+      "lessonNumber": 41
+    }
+  ],
+  "c04": [
+    {
+      "src": "/assets/lesson-wiring/lesson-33-c04.svg",
+      "width": 1530.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "硬件I²C②：重复起始连续读取GY-521 · 接线示意图",
+      "lessonNumber": 42
+    }
+  ],
+  "s01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-34-s01.svg",
+      "width": 1530.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "软件SPI：逐位读取W25Q64的JEDEC ID · 接线示意图",
+      "lessonNumber": 43
+    }
+  ],
+  "c05": [
+    {
+      "src": "/assets/lesson-wiring/lesson-35-c05.svg",
+      "width": 1530.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "硬件SPI①：用SPI1读取同一块W25Q64 · 接线示意图",
+      "lessonNumber": 44
+    }
+  ],
+  "c06": [
+    {
+      "src": "/assets/lesson-wiring/lesson-36-c06.svg",
+      "width": 1530.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "硬件SPI②：在W25Q64指定测试扇区写入并读回 · 接线示意图",
+      "lessonNumber": 45
+    }
+  ],
+  "c07": [
+    {
+      "src": "/assets/lesson-wiring/lesson-37-c07.svg",
+      "width": 1535.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "MCAN底层：帧、消息RAM、过滤器与内部回环 · 接线示意图",
+      "lessonNumber": 46
+    }
+  ],
+  "c08": [
+    {
+      "src": "/assets/lesson-wiring/lesson-38-c08.svg",
+      "width": 1535.0,
+      "height": 1003.0,
+      "title": "接线示意图",
+      "alt": "外部CAN：收发器、终端和真实ACK · 接线示意图",
+      "lessonNumber": 47
+    }
+  ],
+  "d01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-39-d01.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "接线示意图",
+      "alt": "DMA块搬运：16个32位数，地址与计数手工推导 · 接线示意图",
+      "lessonNumber": 54
+    }
+  ],
+  "d02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-40-d02.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "接线示意图",
+      "alt": "时钟树：从复位32MHz到受控的PLL配置 · 接线示意图",
+      "lessonNumber": 56
+    }
+  ],
+  "d03": [
+    {
+      "src": "/assets/lesson-wiring/lesson-41-d03.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "功能验证接线",
+      "alt": "低功耗：SLEEP0到STOP0，时钟和电流分别验 · 功能验证接线",
+      "lessonNumber": 57
+    },
+    {
+      "src": "/assets/lesson-wiring/lesson-41-d03-current.svg",
+      "width": 1377.0,
+      "height": 491.0,
+      "title": "电流测量接线",
+      "alt": "低功耗：SLEEP0到STOP0，时钟和电流分别验 · 电流测量接线",
+      "lessonNumber": 57
+    }
+  ],
+  "d04": [
+    {
+      "src": "/assets/lesson-wiring/lesson-42-d04.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "接线示意图",
+      "alt": "窗口看门狗①：300ms喂狗，MCU应持续正常运行 · 接线示意图",
+      "lessonNumber": 58
+    }
+  ],
+  "d05": [
+    {
+      "src": "/assets/lesson-wiring/lesson-43-d05.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "接线示意图",
+      "alt": "Flash写入：先确认地址归谁 · 接线示意图",
+      "lessonNumber": 61
+    }
+  ],
+  "w01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-44-w01.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "接线示意图",
+      "alt": "窗口看门狗②：约50ms过早喂狗 · 接线示意图",
+      "lessonNumber": 59
+    }
+  ],
+  "w02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-45-w02.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "接线示意图",
+      "alt": "窗口看门狗③：约700ms来不及喂狗 · 接线示意图",
+      "lessonNumber": 60
+    }
+  ],
+  "r01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-46-r01.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "接线示意图",
+      "alt": "两个任务，通过一条队列协作 · 接线示意图",
+      "lessonNumber": 62
+    }
+  ],
+  "r02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-47-r02.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "接线示意图",
+      "alt": "队列长度、元素大小与阻塞 · 接线示意图",
+      "lessonNumber": 63
+    }
+  ],
+  "r03": [
+    {
+      "src": "/assets/lesson-wiring/lesson-48-r03.svg",
+      "width": 821.0,
+      "height": 487.0,
+      "title": "接线示意图",
+      "alt": "按节拍等待：让CPU有机会做别的事 · 接线示意图",
+      "lessonNumber": 64
+    }
+  ],
+  "p02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-49-p02.svg",
+      "width": 1375.0,
+      "height": 598.0,
+      "title": "接线示意图",
+      "alt": "综合一：ADC采样，通过UART发到电脑 · 接线示意图",
+      "lessonNumber": 65
+    }
+  ],
+  "p03": [
+    {
+      "src": "/assets/lesson-wiring/lesson-50-p03.svg",
+      "width": 1375.0,
+      "height": 721.0,
+      "title": "接线示意图",
+      "alt": "综合二：按键消抖，改变PWM周期与占空比 · 接线示意图",
+      "lessonNumber": 66
+    }
+  ],
+  "p04": [
+    {
+      "src": "/assets/lesson-wiring/lesson-51-p04.svg",
+      "width": 1375.0,
+      "height": 822.0,
+      "title": "接线示意图",
+      "alt": "综合三：ADC → FIR滤波 → DAC · 接线示意图",
+      "lessonNumber": 67
+    }
+  ],
+  "p05": [
+    {
+      "src": "/assets/lesson-wiring/lesson-52-p05.svg",
+      "width": 1375.0,
+      "height": 626.0,
+      "title": "接线示意图",
+      "alt": "综合四：不用RTOS的任务调度器 · 接线示意图",
+      "lessonNumber": 68
+    }
+  ],
+  "car01": [
+    {
+      "src": "/assets/lesson-wiring/lesson-54-car01.svg",
+      "width": 1190.0,
+      "height": 631.0,
+      "title": "接线示意图",
+      "alt": "小车 01 / 认清六根线、三条电源路径 · 接线示意图",
+      "lessonNumber": 18
+    }
+  ],
+  "car02": [
+    {
+      "src": "/assets/lesson-wiring/lesson-55-car02.svg",
+      "width": 1190.0,
+      "height": 631.0,
+      "title": "接线示意图",
+      "alt": "小车 02 / TB6612真值表：转动、短刹车、滑行、待机 · 接线示意图",
+      "lessonNumber": 19
+    }
+  ],
+  "car03": [
+    {
+      "src": "/assets/lesson-wiring/lesson-56-car03.svg",
+      "width": 1190.0,
+      "height": 631.0,
+      "title": "接线示意图",
+      "alt": "小车 03 / 冻结资源：这辆车只认这一张引脚表 · 接线示意图",
+      "lessonNumber": 20
+    }
+  ],
+  "car04": [
+    {
+      "src": "/assets/lesson-wiring/lesson-57-car04.svg",
+      "width": 1190.0,
+      "height": 1511.0,
+      "title": "接线示意图",
+      "alt": "小车 04 / 先GPIO、后VM：用仪表确认安全初值 · 接线示意图",
+      "lessonNumber": 21
+    }
+  ],
+  "car05": [
+    {
+      "src": "/assets/lesson-wiring/lesson-58-car05.svg",
+      "width": 1190.0,
+      "height": 1511.0,
+      "title": "接线示意图",
+      "alt": "小车 05 / 双PWM示波器验收：20kHz、25%与50% · 接线示意图",
+      "lessonNumber": 22
+    }
+  ],
+  "car06": [
+    {
+      "src": "/assets/lesson-wiring/lesson-59-car06.svg",
+      "width": 1190.0,
+      "height": 1511.0,
+      "title": "接线示意图",
+      "alt": "小车 06 / 单电机架空：低占空比、方向和三种停机 · 接线示意图",
+      "lessonNumber": 23
+    }
+  ],
+  "car07": [
+    {
+      "src": "/assets/lesson-wiring/lesson-60-car07.svg",
+      "width": 1190.0,
+      "height": 1511.0,
+      "title": "接线示意图",
+      "alt": "小车 07 / 封装TB6612驱动：两轮独立、停机共用 · 接线示意图",
+      "lessonNumber": 24
+    }
+  ],
+  "car08": [
+    {
+      "src": "/assets/lesson-wiring/lesson-61-car08.svg",
+      "width": 1190.0,
+      "height": 1911.0,
+      "title": "接线示意图",
+      "alt": "小车 08 / 一只霍尔编码器：先用手转，看AB相 · 接线示意图",
+      "lessonNumber": 25
+    }
+  ],
+  "car09": [
+    {
+      "src": "/assets/lesson-wiring/lesson-62-car09.svg",
+      "width": 1190.0,
+      "height": 1911.0,
+      "title": "接线示意图",
+      "alt": "小车 09 / 四倍频查表：16格状态转移，不猜非法方向 · 接线示意图",
+      "lessonNumber": 26
+    }
+  ],
+  "car10": [
+    {
+      "src": "/assets/lesson-wiring/lesson-63-car10.svg",
+      "width": 1190.0,
+      "height": 2101.0,
+      "title": "接线示意图",
+      "alt": "小车 10 / 第二编码器与符号统一：两轮向前都计正 · 接线示意图",
+      "lessonNumber": 27
+    }
+  ],
+  "car11": [
+    {
+      "src": "/assets/lesson-wiring/lesson-64-car11.svg",
+      "width": 1190.0,
+      "height": 2101.0,
+      "title": "接线示意图",
+      "alt": "小车 11 / 标定每圈计数、轮径：不靠猜减速比 · 接线示意图",
+      "lessonNumber": 28
+    }
+  ],
+  "car12": [
+    {
+      "src": "/assets/lesson-wiring/lesson-65-car12.svg",
+      "width": 1190.0,
+      "height": 2101.0,
+      "title": "接线示意图",
+      "alt": "小车 12 / 10ms测速与100ms日志：控制不能等串口 · 接线示意图",
+      "lessonNumber": 29
+    }
+  ],
+  "car13": [
+    {
+      "src": "/assets/lesson-wiring/lesson-66-car13.svg",
+      "width": 1190.0,
+      "height": 2101.0,
+      "title": "接线示意图",
+      "alt": "小车 13 / 单轮P控制：先让误差方向正确 · 接线示意图",
+      "lessonNumber": 30
+    }
+  ],
+  "car14": [
+    {
+      "src": "/assets/lesson-wiring/lesson-67-car14.svg",
+      "width": 1190.0,
+      "height": 2101.0,
+      "title": "接线示意图",
+      "alt": "小车 14 / 双轮PI：积分、限幅、抗饱和和爬坡 · 接线示意图",
+      "lessonNumber": 31
+    }
+  ],
+  "car15": [
+    {
+      "src": "/assets/lesson-wiring/lesson-68-car15.svg",
+      "width": 1190.0,
+      "height": 2101.0,
+      "title": "接线示意图",
+      "alt": "小车 15 / 编码器走直线：速度内环＋累计距离差外环 · 接线示意图",
+      "lessonNumber": 32
+    }
+  ],
+  "car16": [
+    {
+      "src": "/assets/lesson-wiring/lesson-69-car16.svg",
+      "width": 1190.0,
+      "height": 2101.0,
+      "title": "接线示意图",
+      "alt": "小车 16 / 完整工程验收：故障停机、复位与重新开始 · 接线示意图",
+      "lessonNumber": 33
+    }
+  ]
+}

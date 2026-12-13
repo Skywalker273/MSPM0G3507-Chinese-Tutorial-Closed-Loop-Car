@@ -1,0 +1,558 @@
+{
+  "at": "2026-11-05T09:01:51.991498",
+  "projects": [
+    {
+      "project": "adc_poll",
+      "originalEntry": "adc12_single_conversion.c",
+      "newEntry": "empty.c",
+      "sha256": "89cfd710ea5c3b61af9efc453cb947fd15df7b15575faa9bf46f05f2f73727df",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "adc_reference",
+      "originalEntry": "adc12_single_conversion_vref_internal.c",
+      "newEntry": "empty.c",
+      "sha256": "42070d48d91ee94abf049a20a46f1d10d05cdc90f2f7ae7bf23c7b10ba38482d",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "adc_timer",
+      "originalEntry": "adc12_triggered_by_timer_event.c",
+      "newEntry": "empty.c",
+      "sha256": "cfb6c47831035d17996d3b8fbd42765083e3ca78f48daa50f9a5d0b76447128e",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "can_bus",
+      "originalEntry": "mcan_single_message_tx.c",
+      "newEntry": "empty.c",
+      "sha256": "e0eebf431a78ef04d408f3d2d0b6047f89f824b0a5e2f1055b62aee0515283de",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "can_loopback",
+      "originalEntry": "mcan_loopback.c",
+      "newEntry": "empty.c",
+      "sha256": "946218655c96169cb93de46ae07b8f0030ae1e50a0328fca7ff2f4cdeebd34c4",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "car01",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "0099f475b45dbf5cd54537d0f62e9136ca0a69593fd6860cbcd3ea38ee65aaf5",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car02",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "f3646314f0a54f8500885b5641cc681068bccdb3c141be0fc14a814b404c4409",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car03",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "f9f241c0e761d51ef5c64f324103ee2abb73bb0340bc97ffe6c4d85204cf095b",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car04",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "296bb19abce4627fea87bb56cd128655ad9d4f7079cc2f2b4b80430697ebacbb",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car05",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "ecd1b679d10f18076f40862a19b5ef1a7b7dfba5d807712ec834b00a7a46c023",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car06",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "3d43cd71b6cfbfaf0f04e3498219211ff32c69f0efd23dca599c3f5f6b7e79e9",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car07",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "186f62ce72e7ff87b791e66cc26afe0b0905c2954b60c78dbea25c6dbbce1e57",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car08",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "2952498da8aa05013610097253bdb97d99142e1eed0634ea41e63b3f07c51afd",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car09",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "5a60c58aa8fc10ee4f3ac66029e5f70447dc02c1567dca3fe34595078c9c267f",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car10",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "3c1e13149cd51b06cc5212de822afc419af96d9a4cbe07a0fec4f207f66b7d89",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car11",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "861cede009844284553f2b4c9054ebf649066c9238ce36b80016b338c89819d9",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car12",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "374b0685e71b6ac8363454dfb5fe53d6526aaebf2fe14920eb9220014d7df33a",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car13",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "f16f08720186806e5b92629878b6a6476fa3b46c6d3a4ecf877dc1228df1369a",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car14",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "085e2eaf1aca159b8e6faf6bcb3e80631833e0ec0f2288eb8961cd51838c3b86",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car15",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "2b8648dfd5a2f7162e0271bbb1ddf5745cb9aa85e0971b4900df484b858b749c",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car16",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "60a473420f18dcd427a8fe71c6f73dd8691300ee38da95695ad1d6f5f2e613fe",
+      "supportingSources": [
+        "../小车公共/motor.c",
+        "../小车公共/encoder.c",
+        "../小车公共/controller.c",
+        "../小车公共/logger.c"
+      ]
+    },
+    {
+      "project": "car17",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "befaf11f16cec65118bcb1c5f17734e9f7dec5d5d5bde262f411cdd7e94a8bc7",
+      "supportingSources": [
+        "../小车公共扩展_v1/encoder.c",
+        "../小车公共扩展_v1/motor.c",
+        "../小车公共扩展_v1/controller.c",
+        "../小车公共扩展_v1/logger.c"
+      ]
+    },
+    {
+      "project": "clock_pll",
+      "originalEntry": "sysctl_mclk_syspll.c",
+      "newEntry": "empty.c",
+      "sha256": "4ad4655457e7acb5c6bf5a99080064aa44ee8e760a08c318e8d038b3c8a3afca",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "comparator",
+      "originalEntry": "comp_lp_dac_vref_internal.c",
+      "newEntry": "empty.c",
+      "sha256": "2f5e4aac66922caba6d9753147e141cbf7934874b1ee3c9ccc454f736f960e21",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "dac_voltage",
+      "originalEntry": "dac12_fixed_voltage_vref_internal.c",
+      "newEntry": "empty.c",
+      "sha256": "09dfea9d9782fb0fd1fe74d79010638614acbc31451829874a2621bc31d622c3",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "dma_block",
+      "originalEntry": "dma_block_transfer.c",
+      "newEntry": "empty.c",
+      "sha256": "7de5721436eaa828c6b60aeaa07985f67d312e54cc368881b837dbd778cd4e13",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "flash_write",
+      "originalEntry": "flashctl_multiple_size_write.c",
+      "newEntry": "empty.c",
+      "sha256": "dfe0e35c486859001f47b63bd41ee54b3c9b6f24bc20653dcda08c149bb5f82f",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "gpio_interrupt",
+      "originalEntry": "gpio_input_capture.c",
+      "newEntry": "empty.c",
+      "sha256": "97f846a079f593713c897e1fbd0bae0024451fbd93adb3a2a14a3f693816bd57",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "gpio_register",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "72e706753364bb31c3ffd1dad5a5655cd2fe15104180eae5a9cbd766068b9746",
+      "supportingSources": []
+    },
+    {
+      "project": "i2c_bitbang",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "945402ffbbe000010d7ea58e470b467fa4845ab5d9b2d12432a93eb409126229",
+      "supportingSources": [
+        "soft_i2c.c"
+      ]
+    },
+    {
+      "project": "i2c_controller",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "e01275c24a213914d12fb16f674a2bd444f3f9768b89b88bc0f60e656d4a8bba",
+      "supportingSources": [
+        "ti_msp_dl_config.c",
+        "hard_i2c.c",
+        "mpu6050.c"
+      ]
+    },
+    {
+      "project": "i2c_one_board",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "7c0e9823f7314d33a0119a222ef0f37dc0930c60b034d41ad63c6816784d162c",
+      "supportingSources": [
+        "soft_i2c.c",
+        "mpu6050.c"
+      ]
+    },
+    {
+      "project": "i2c_repeat_start",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "bbfa33ee15470b55248aaf82a6ff1bcec6d8f62eebd16685be838525f9544370",
+      "supportingSources": [
+        "ti_msp_dl_config.c",
+        "hard_i2c.c",
+        "mpu6050.c"
+      ]
+    },
+    {
+      "project": "i2c_target",
+      "originalEntry": "i2c_target_rw_multibyte_fifo_poll.c",
+      "newEntry": "empty.c",
+      "sha256": "7210ce576b4eccb7958d9ead7dd68faee30b63b5024c059758bd391e7cd5f2bd",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "i2c_target_register",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "cfc30f05a86b704fa5716160f593d90ea96e263bb1b596a954b34d99a8681373",
+      "supportingSources": []
+    },
+    {
+      "project": "opa_buffer",
+      "originalEntry": "opa_general_purpose_rri.c",
+      "newEntry": "empty.c",
+      "sha256": "1ac0f1bbe0ad01c6cfab9d38d09917a5c32bd708ca31b1da630bba3f10f8a28d",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "power_stop",
+      "originalEntry": "sysctl_power_policy_sleep_to_stop.c",
+      "newEntry": "empty.c",
+      "sha256": "73727b3e981bf120aac098fdd872e4137bb57600fe3217cc0e16523fda32dbcb",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "pwm_scope",
+      "originalEntry": "timx_timer_mode_pwm_edge_sleep.c",
+      "newEntry": "empty.c",
+      "sha256": "c5e884ab1d80fa55ed963859c72c1d0a6cbff53af29f5d832ad903fb8ac551b0",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "qei_hardware",
+      "originalEntry": "timg_qei_mode.c",
+      "newEntry": "empty.c",
+      "sha256": "43777c4976d71e053446e2c45a7ce4d1f3d54d763d40d88f815c0db2090f6e3b",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "rgb_toggle",
+      "originalEntry": "gpio_toggle_output.c",
+      "newEntry": "empty.c",
+      "sha256": "e04d3b92898d388e61802ba414555e3a3695b6eb88d384d5b1eb70a70ad9c327",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "spi_bitbang",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "f1d90deee69c5050ab673a5f285b75ab83bf60ff526efc265c0e2c48dadad5a3",
+      "supportingSources": [
+        "soft_spi.c",
+        "w25q64.c"
+      ]
+    },
+    {
+      "project": "spi_controller",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "019def53d115f4641cbe036acf4638ec0e5977e899c68a8d056bbe68b9ad923e",
+      "supportingSources": [
+        "ti_msp_dl_config.c",
+        "hard_spi.c",
+        "w25q64.c"
+      ]
+    },
+    {
+      "project": "spi_register",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "fb657dc436277412e6b73e85968c3f316fa05a43fa8add256766d3779362b890",
+      "supportingSources": [
+        "ti_msp_dl_config.c",
+        "hard_spi.c",
+        "w25q64.c"
+      ]
+    },
+    {
+      "project": "spi_target",
+      "originalEntry": "spi_peripheral_echo_interrupts.c",
+      "newEntry": "empty.c",
+      "sha256": "b43d88594ec4af35bc51ea5d0345a426c4811965693cc61000f542aa16689085",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "systick_ticks",
+      "originalEntry": "systick_periodic_timer.c",
+      "newEntry": "empty.c",
+      "sha256": "6e68165dd9e50e7c737edf996fee446067aa3e05b4e3f4667c25f318de038ed5",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "timer_capture",
+      "originalEntry": "timx_timer_mode_capture_duty_and_period.c",
+      "newEntry": "empty.c",
+      "sha256": "1c9a7db2669b8245b00de876cf72d2ec12c6bf9ad3d4c577171cd2c2ca90e7fb",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "timer_periodic",
+      "originalEntry": "timx_timer_mode_periodic_sleep.c",
+      "newEntry": "empty.c",
+      "sha256": "1e281d2d59986fb3d5c55af27115b4eb1cc647061502215d91d39a6b936e6ce5",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "uart_bitbang",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "4dc946e0636800dc7867e949ad4c4bcb2ba866d8761101a70d83fd665e42f03c",
+      "supportingSources": []
+    },
+    {
+      "project": "uart_bitbang_echo",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "115d647e6872f4d5db8ce3377f7bc4dd29b79cc5253310530e88b1685711b3c9",
+      "supportingSources": []
+    },
+    {
+      "project": "uart_dma",
+      "originalEntry": "uart_rx_multibyte_fifo_dma_interrupts.c",
+      "newEntry": "empty.c",
+      "sha256": "d18dbbc289b6bfae90e3e8257ad4a1fbfa8e098eb3ee33955bf03d42aefe4563",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "uart_echo",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "6ec52bbd0771d1d97e24c3f3a9ab53f5185e9d12be7b900cc5765bef23d0ec25",
+      "supportingSources": []
+    },
+    {
+      "project": "uart_irq_ring",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "9a0e97daea9aab0292c27f7edd3abf230e539cc5cf97929c1ada51a0b7d4c1c8",
+      "supportingSources": []
+    },
+    {
+      "project": "uart_register",
+      "originalEntry": "main.c",
+      "newEntry": "empty.c",
+      "sha256": "4b7ec64b37fefd44ddbbbca7c89196aa75f323725a984cc0d11b8d6ec6c0e8dd",
+      "supportingSources": [
+        "uart0_basic.c"
+      ]
+    },
+    {
+      "project": "wwdt_early",
+      "originalEntry": "wwdt_window_mode_periodic_reset.c",
+      "newEntry": "empty.c",
+      "sha256": "15a44924cc2516448774b6d1d8f4f6b69d35e959e30308c148d9a0bfbb72878e",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "wwdt_healthy",
+      "originalEntry": "wwdt_window_mode_periodic_reset.c",
+      "newEntry": "empty.c",
+      "sha256": "15a44924cc2516448774b6d1d8f4f6b69d35e959e30308c148d9a0bfbb72878e",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    },
+    {
+      "project": "wwdt_late",
+      "originalEntry": "wwdt_window_mode_periodic_reset.c",
+      "newEntry": "empty.c",
+      "sha256": "15a44924cc2516448774b6d1d8f4f6b69d35e959e30308c148d9a0bfbb72878e",
+      "supportingSources": [
+        "ti_msp_dl_config.c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "source": "Official SLAR172A BOM + PnP + Altium ASCII, SLAU873E user guide",
+  "mapping": "threeXZmm=[centeredCADx,-centeredCADy]. For 3D anchor insert component top height as Y; board top Y=0.",
+  "parts": [
+    {
+      "id": "USB2",
+      "title": "XDS110-ET · Micro USB",
+      "desc": "供电、程序下载、调试与回传串口",
+      "centerXYmm": [
+        11.4323114,
+        102.88620519999999
+      ],
+      "centeredCADxyMm": [
+        -17.7776886,
+        49.60970519999999
+      ],
+      "threeXZmm": [
+        -17.7776886,
+        -49.60970519999999
+      ],
+      "refId": 55,
+      "partNumber": "1051640001",
+      "layer": "TOP",
+      "footprint": "Molex_1051640001"
+    },
+    {
+      "id": "MSP1",
+      "title": "MSPM0G3507 主控",
+      "desc": "Arm Cortex-M0+ · 80 MHz · 128 KB Flash",
+      "centerXYmm": [
+        31.369,
+        40.5892
+      ],
+      "centeredCADxyMm": [
+        2.158999999999999,
+        -12.6873
+      ],
+      "threeXZmm": [
+        2.158999999999999,
+        12.6873
+      ],
+      "refId": 42,
+      "partNumber": "MSPM0G3507SPM",
+      "layer": "TOP",
+      "footprint": "PM0064A-MFG"
+    },
+    {
+      "id": "XDS1",
+      "title": "板载 XDS110-ET 调试器",
+      "desc": "MSP432E401Y 调试控制器",
+      "centerXYmm": [
+        16.4592,
+        84.5312
+      ],
+      "centeredCADxyMm": [
+        -12.750800000000002,
+        31.2547
+      ],
+      "threeXZmm": [
+        -12.750800000000002,
+        -31.2547
+      ],
+      "refId": 45,
+      "partNumber": "MSP432E401YTPDTR",
+      "layer": "TOP",
+      "footprint": "PDT0128A"
+    },
+    {
+      "id": "J101",
+      "title": "J101 隔离跳线",
+      "desc": "电源、UART、SWD 与 BSL 信号连接",
+      "centerXYmm": [
+        21.717,
+        66.929
+      ],
+      "centeredCADxyMm": [
+        -7.493000000000002,
+        13.652500000000003
+      ],
+      "threeXZmm": [
+        -7.493000000000002,
+        -13.652500000000003
+      ],
+      "refId": 174,
+      "partNumber": "PEC09DAAN",
+      "layer": "TOP",
+      "footprint": "Sullins_PxC09DAAN"
+    },
+    {
+      "id": "J1/J3",
+      "title": "J1 / J3 BoosterPack",
+      "desc": "40针标准扩展接口的左侧20针",
+      "centerXYmm": [
+        7.62,
+        43.18
+      ],
+      "centeredCADxyMm": [
+        -21.59,
+        -10.096499999999999
+      ],
+      "threeXZmm": [
+        -21.59,
+        10.096499999999999
+      ],
+      "refId": 48,
+      "partNumber": "SSQ-110-03-T-D",
+      "layer": "BOTTOM",
+      "footprint": "BoosterPack_40pin_J1J3"
+    },
+    {
+      "id": "J2/J4",
+      "title": "J2 / J4 BoosterPack",
+      "desc": "40针标准扩展接口的右侧20针",
+      "centerXYmm": [
+        50.8,
+        43.18
+      ],
+      "centeredCADxyMm": [
+        21.589999999999996,
+        -10.096499999999999
+      ],
+      "threeXZmm": [
+        21.589999999999996,
+        10.096499999999999
+      ],
+      "refId": 47,
+      "partNumber": "SSQ-110-03-T-D",
+      "layer": "BOTTOM",
+      "footprint": "BoosterPack_40pin_J2J4"
+    },
+    {
+      "id": "S1",
+      "title": "用户按键 S1",
+      "desc": "PA18 · 用户输入与BSL调用",
+      "centerXYmm": [
+        2.5122124,
+        61.8419896
+      ],
+      "centeredCADxyMm": [
+        -26.6977876,
+        8.5654896
+      ],
+      "threeXZmm": [
+        -26.6977876,
+        -8.5654896
+      ],
+      "refId": 72,
+      "partNumber": "1188E-1K2-V-TR",
+      "layer": "TOP",
+      "footprint": "SW_1188E"
+    },
+    {
+      "id": "S2",
+      "title": "用户按键 S2",
+      "desc": "PB21 · 用户输入",
+      "centerXYmm": [
+        55.902199599999996,
+        61.8236
+      ],
+      "centeredCADxyMm": [
+        26.692199599999995,
+        8.5471
+      ],
+      "threeXZmm": [
+        26.692199599999995,
+        -8.5471
+      ],
+      "refId": 71,
+      "partNumber": "1188E-1K2-V-TR",
+      "layer": "TOP",
+      "footprint": "SW_1188E"
+    },
+    {
+      "id": "S3",
+      "title": "复位按键 S3",
+      "desc": "MSPM0 NRST 硬件复位",
+      "centerXYmm": [
+        46.608999999999995,
+        104.11139959999998
+      ],
+      "centeredCADxyMm": [
+        17.398999999999994,
+        50.834899599999986
+      ],
+      "threeXZmm": [
+        17.398999999999994,
+        -50.834899599999986
+      ],
+      "refId": 70,
+      "partNumber": "1188E-1K2-V-TR",
+      "layer": "TOP",
+      "footprint": "SW_1188E"
+    },
+    {
+      "id": "LED1",
+      "title": "LED1 红色用户指示灯",
+      "desc": "PA0 · 状态指示",
+      "centerXYmm": [
+        30.1951898,
+        9.4996
+      ],
+      "centeredCADxyMm": [
+        0.9851898000000006,
+        -43.7769
+      ],
+      "threeXZmm": [
+        0.9851898000000006,
+        43.7769
+      ],
+      "refId": 172,
+      "partNumber": "BR1111C-TR",
+      "layer": "TOP",
+      "footprint": "1111C_Red"
+    },
+    {
+      "id": "LED2",
+      "title": "LED2 RGB 用户指示灯",
+      "desc": "PB26 红 / PB27 绿 / PB22 蓝",
+      "centerXYmm": [
+        25.8064,
+        10.7188
+      ],
+      "centeredCADxyMm": [
+        -3.403600000000001,
+        -42.5577
+      ],
+      "threeXZmm": [
+        -3.403600000000001,
+        42.5577
+      ],
+      "refId": 171,
+      "partNumber": "19-337/R6GHBHC-A01/2T",
+      "layer": "TOP",
+      "footprint": "19-337_RGB"
+    },
+    {
+      "id": "RT1",
+      "title": "TMP61 热敏电阻",
+      "desc": "TMP6131DECT · 模拟温度采集（PTC）",
+      "centerXYmm": [
+        13.969999999999999,
+        27.0383
+      ],
+      "centeredCADxyMm": [
+        -15.240000000000002,
+        -26.2382
+      ],
+      "threeXZmm": [
+        -15.240000000000002,
+        26.2382
+      ],
+      "refId": 73,
+      "partNumber": "TMP6131DECT",
+      "layer": "TOP",
+      "footprint": "DEC0002A"
+    },
+    {
+      "id": "D1",
+      "title": "光电二极管 D1",
+      "desc": "VEMD4110X01 · 光信号采集演示",
+      "centerXYmm": [
+        48.625607599999995,
+        10.4018842
+      ],
+      "centeredCADxyMm": [
+        19.415607599999994,
+        -42.8746158
+      ],
+      "threeXZmm": [
+        19.415607599999994,
+        42.8746158
+      ],
+      "refId": 201,
+      "partNumber": "VEMD4110X01",
+      "layer": "TOP",
+      "footprint": "FP-VEMD4110X01_0805-MFG"
+    }
+  ]
+}
